@@ -1,6 +1,154 @@
 {
-"updated": "2026-11-29 02:13",
+"updated": "2026-11-29 05:31",
 "papers": [
+{
+"id": "10.1016_j.jece.2026.126129",
+"t": "Microplastics in Water and Food Systems: Analytical Methods, Treatment Technologies, and Regulatory Perspectives",
+"j": "Journal of Environmental Chemical Engineering",
+"f": [
+"mp"
+],
+"d": "2026-11-28",
+"doi": "10.1016/j.jece.2026.126129",
+"x": "2026-11-29 05:17"
+},
+{
+"id": "10.1016_j.est.2026.125894",
+"t": "Evidence-bounded selection of alternative battery chemistries for transportation and grid storage",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-other"
+],
+"d": "2026-11-28",
+"doi": "10.1016/j.est.2026.125894",
+"x": "2026-11-29 05:17"
+},
+{
+"id": "10.1016_j.est.2026.126000",
+"t": "Achieving superior high-temperature capacitive energy storage enabled by all-organic laminated nanocomposites with carboxylated cellulose nanocrystals",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-sc"
+],
+"d": "2026-11-28",
+"doi": "10.1016/j.est.2026.126000",
+"x": "2026-11-29 05:17"
+},
+{
+"id": "10.1016_j.est.2026.126075",
+"t": "Gas-phase combustion kinetics, flame instability and hazards of thermal runaway vent gases from lithium-ion and sodium-ion batteries",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-beyond"
+],
+"d": "2026-11-28",
+"doi": "10.1016/j.est.2026.126075",
+"x": "2026-11-29 05:17"
+},
+{
+"id": "10.1016_j.ijhydene.2026.158747",
+"t": "Process-Level Thermodynamic Analysis of the CoFe2O4 Redox Cycle for Solar Thermochemical CO2 Splitting with Implications for H2O Splitting",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"cl-h2"
+],
+"d": "2026-11-28",
+"doi": "10.1016/j.ijhydene.2026.158747",
+"x": "2026-11-29 05:17"
+},
+{
+"id": "10.1016_j.ijhydene.2026.158945",
+"t": "High-Entropy Oxides as Durable and Active Air Electrodes for Solid Oxide Cells: Advances, Mechanisms, and Perspectives",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"ec-fc"
+],
+"d": "2026-11-28",
+"doi": "10.1016/j.ijhydene.2026.158945",
+"x": "2026-11-29 05:17"
+},
+{
+"id": "10.1021_jacs.6c16261",
+"t": "AI-Driven Development of Near-Surface-Reconstructed M–O(H)/High-Entropy Prussian Blue Analogue Composite Cathodes",
+"j": "Journal of the American Chemical Society",
+"f": [
+"ec-other"
+],
+"d": "2026-11-28",
+"doi": "10.1021/jacs.6c16261",
+"x": "2026-11-29 05:17",
+"hb": 1
+},
+{
+"id": "10.1016_j.apenergy.2026.129386",
+"t": "Degradation-mode-constrained dynamic parameterization with full internal-state inheritance for full-lifecycle Lithium-ion battery aging modeling",
+"j": "Applied Energy",
+"f": [
+"ec-li"
+],
+"d": "2026-11-28",
+"doi": "10.1016/j.apenergy.2026.129386",
+"x": "2026-11-29 05:17"
+},
+{
+"id": "10.1016_j.fuel.2026.142415",
+"t": "Deep eutectic solvent swelling coupled with air carbonization of coal toward defect-rich hierarchical porous carbons for flexible zinc-ion hybrid capacitors",
+"j": "Fuel",
+"f": [
+"ec-beyond",
+"ec-sc"
+],
+"d": "2026-11-28",
+"doi": "10.1016/j.fuel.2026.142415",
+"x": "2026-11-29 05:17"
+},
+{
+"id": "10.1016_j.fuel.2026.142424",
+"t": "Upcycling spent battery-derived manganese into CuMn2O4 nanoparticles for efficient ethanol electrooxidation",
+"j": "Fuel",
+"f": [
+"ec-other"
+],
+"d": "2026-11-28",
+"doi": "10.1016/j.fuel.2026.142424",
+"x": "2026-11-29 05:17"
+},
+{
+"id": "10.1007_s00604-026-08607-1",
+"t": "Using terbium metal organic framework-based molecularly imprinted polymer as a magnetic and fluorescent adsorbent to remove aristolochic acids from the Aristlolochiaceae plants",
+"j": "Microchimica Acta",
+"f": [
+"mip-sensor",
+"mip-sep"
+],
+"d": "2026-11-28",
+"doi": "10.1007/s00604-026-08607-1",
+"x": "2026-11-29 05:17"
+},
+{
+"id": "10.1002_rar2.70734",
+"t": "Defect–Assisted Phytic Acid Modification of Titania Arrays for Boosting Photoelectrochemical Sensing Performance",
+"j": "Rare Metals",
+"f": [
+"ec-sensor"
+],
+"d": "2026-11-28",
+"doi": "10.1002/rar2.70734",
+"x": "2026-11-29 05:17",
+"hb": 1
+},
+{
+"id": "10.1002_rar2.70735",
+"t": "Zn‐Mediated Interfacial Regulation Enables Controlled Electrodeposition of Corrosion‐Resistant FeCoNiMoZn High‐Entropy Alloy Coatings",
+"j": "Rare Metals",
+"f": [
+"ec-corr"
+],
+"d": "2026-11-28",
+"doi": "10.1002/rar2.70735",
+"x": "2026-11-29 05:17",
+"hb": 1
+},
 {
 "id": "10.1021_acsami.6c18020",
 "t": "High-Entropy P2-Type Layered Oxide Cathodes for Fast and Durable Sodium-Ion Batteries",
@@ -30407,103 +30555,6 @@
 "doi": "10.1016/j.aca.2026.346577",
 "x": "2026-11-22 10:51",
 "tz": "快速且高度选择性的荧光识别复杂水环境中聚丙烯微塑料——基于AIE活性分子旋转体的方法"
-},
-{
-"id": "10.1016_j.seppur.2026.141017",
-"t": "Flow-induced piezo-triboelectric Janus ceramic membrane for deep dewatering and recycling of high-viscosity water-in-oil lubricant emulsions",
-"j": "Separation and Purification Technology",
-"f": [
-"ceramic",
-"oil-water"
-],
-"d": "2026-11-21",
-"doi": "10.1016/j.seppur.2026.141017",
-"x": "2026-11-22 04:14",
-"tz": "流诱导压电-triboelectric 约旦陶瓷膜用于高粘度水包油润滑乳化液的深度脱水与回收"
-},
-{
-"id": "10.1016_j.seppur.2026.141031",
-"t": "High-loading HOF/polyimide mixed matrix membranes with improved interfacial compatibility for blood oxygenation",
-"j": "Separation and Purification Technology",
-"f": [
-"gas-sep"
-],
-"d": "2026-11-21",
-"doi": "10.1016/j.seppur.2026.141031",
-"x": "2026-11-22 04:14",
-"tz": "高负载HOF/聚酰亚胺混合矩阵膜及其改善的界面相容性用于血液氧合"
-},
-{
-"id": "10.1016_j.est.2026.125781",
-"t": "Evidence-gated evaluation of cross-dataset battery state-of-health transfer with a diagnostic state-of-charge proxy",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-other"
-],
-"d": "2026-11-21",
-"doi": "10.1016/j.est.2026.125781",
-"x": "2026-11-22 04:14",
-"tz": "基于证据门控的跨数据集电池健康状态转移评估：诊断状态荷电的代理指标"
-},
-{
-"id": "10.1016_j.est.2026.125748",
-"t": "Investigation and analysis of phase transformations in transition metal oxides and Lithium recovery via combined metallurgy of spent Lithium-ion batteries",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-other"
-],
-"d": "2026-11-21",
-"doi": "10.1016/j.est.2026.125748",
-"x": "2026-11-22 04:14",
-"tz": "过渡金属氧化物相变研究及废旧锂离子电池锂回收的冶金联合方法分析"
-},
-{
-"id": "10.1016_j.apenergy.2026.129294",
-"t": "Model-based prediction of temperature evolution in solid-state batteries with minimal experimental data: A case study on composite cathodes under thermal ramp",
-"j": "Applied Energy",
-"f": [
-"ec-ss"
-],
-"d": "2026-11-21",
-"doi": "10.1016/j.apenergy.2026.129294",
-"x": "2026-11-22 04:14",
-"tz": "基于模型的固态电池温度演变预测：热梯度下复合正极的案例研究"
-},
-{
-"id": "10.1016_j.apenergy.2026.129297",
-"t": "State of temperature estimation for cylindrical lithium-ion batteries: challenges and solutions",
-"j": "Applied Energy",
-"f": [
-"ec-li"
-],
-"d": "2026-11-21",
-"doi": "10.1016/j.apenergy.2026.129297",
-"x": "2026-11-22 04:14",
-"tz": "圆柱形锂离子电池温度估计状态：挑战与解决方案"
-},
-{
-"id": "10.1016_j.fuel.2026.142214",
-"t": "Simultaneous photo- and magnetic-field-assisted enhanced hydrogen evolution reaction of Ag-Doped MoS2 nanosheets",
-"j": "Fuel",
-"f": [
-"ec-water"
-],
-"d": "2026-11-21",
-"doi": "10.1016/j.fuel.2026.142214",
-"x": "2026-11-22 04:14",
-"tz": "光场和磁场辅助下银掺杂MoS2纳米片的增强析氢反应"
-},
-{
-"id": "10.1016_j.energy.2026.143072",
-"t": "Ice-Based Carnot Batteries: A Discharge-Cycle Design Framework for High-Performance Energy Storage",
-"j": "Energy",
-"f": [
-"ec-other"
-],
-"d": "2026-11-21",
-"doi": "10.1016/j.energy.2026.143072",
-"x": "2026-11-22 04:14",
-"tz": "基于冰的卡诺电池：高性能能量存储的放电循环设计框架"
 }
 ]
 }

@@ -1,6 +1,3961 @@
 {
-"updated": "2026-12-02 13:14",
+"updated": "2026-12-03 02:21",
 "papers": [
+{
+"id": "10.1016_j.memsci.2026.126484",
+"t": "High Performance AOPIM-1 based Thin-Film Composite Membranes Enabled by Ceramic Interfacial Engineering for Efficient CO2/N2 Separation",
+"j": "Journal of Membrane Science",
+"f": [
+"gas-sep"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.memsci.2026.126484",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1016_j.seppur.2026.141155",
+"t": "Sulfur-coordinated Fe single-atom catalysts enable robust wastewater purification via selective high-valent iron-oxo species mediated peroxymonosulfate activation",
+"j": "Separation and Purification Technology",
+"f": [
+"sac",
+"aop-water"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.seppur.2026.141155",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1016_j.cej.2026.184865",
+"t": "Voltage-dependent methane production and biofilm development in a vanillin-fed bioelectrochemical system",
+"j": "Chemical Engineering Journal",
+"f": [
+"ec-env"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.cej.2026.184865",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1021_acs.est.6c13768",
+"t": "Chemical-Free Electrochemical Recovery of Nickel and Nitrogen from Acidic Nickel-Plating Wastewater",
+"j": "Environmental Science & Technology",
+"f": [
+"ec-env"
+],
+"d": "2026-12-02",
+"doi": "10.1021/acs.est.6c13768",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1021_acs.est.5c08123",
+"t": "The Benefits of a kWh: Where Do Batteries Most Efficiently Decarbonize Light-Duty Vehicles?",
+"j": "Environmental Science & Technology",
+"f": [
+"ec-other"
+],
+"d": "2026-12-02",
+"doi": "10.1021/acs.est.5c08123",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1016_j.jece.2026.126170",
+"t": "Coal fly ash-supported CrOx catalysts for CO2-assisted oxidative dehydrogenation of propane: Linking support properties to catalytic performance",
+"j": "Journal of Environmental Chemical Engineering",
+"f": [
+"aop-gas"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.jece.2026.126170",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1016_j.electacta.2026.150553",
+"t": "Bifunctional Glycine Intercalation for Stabilizing Layered Vanadium Oxide Cathodes in Zinc Metal Batteries",
+"j": "Electrochimica Acta",
+"f": [
+"ec-other"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.electacta.2026.150553",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1016_j.ensm.2026.105695",
+"t": "Silicon-Based Anodes for All-Solid-State Batteries: From Particle-Size Effects to Multiscale Size Matching",
+"j": "Energy Storage Materials",
+"f": [
+"ec-li",
+"ec-ss"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.ensm.2026.105695",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1002_aenm.71766",
+"t": "Chemical Ex‐Solution of Bi 3‐x TaO 7 Support for Electrical Integration at the Interface With Ir─Bi Alloy Electrocatalysts in Acidic Oxygen Evolution Reaction (Adv. Energy Mater. 45/2026)",
+"j": "Advanced Energy Materials",
+"f": [
+"ec-water"
+],
+"d": "2026-12-02",
+"doi": "10.1002/aenm.71766",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1016_j.nanoen.2026.112678",
+"t": "Directionally Constructed V2O4·2H2O via Strengthening d-p Orbital Hybridization Enables High-Performance Aqueous Zinc-Ion Batteries at 2.1V",
+"j": "Nano Energy",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.nanoen.2026.112678",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1038_s41560-026-02165-9",
+"t": "Texture engineering of layered dielectrics via mixed stackings for high-efficiency capacitive energy storage",
+"j": "Nature Energy",
+"f": [
+"ec-sc"
+],
+"d": "2026-12-02",
+"doi": "10.1038/s41560-026-02165-9",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1016_j.jechem.2026.11.037",
+"t": "Construction of an inorganic-rich cathode-electrolyte interphase for high-voltage lithium-ion batteries",
+"j": "Journal of Energy Chemistry",
+"f": [
+"ec-li"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.jechem.2026.11.037",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1016_j.jechem.2026.09.090",
+"t": "Application-oriented sodium-ion battery cathodes: performance boundaries and prospects for multi-cathode synergy",
+"j": "Journal of Energy Chemistry",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.jechem.2026.09.090",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1016_j.jechem.2026.11.036",
+"t": "Tuning oxygen-mediated ruthenium-support interactions on disposable woodware-derived carbon for alkaline hydrogen evolution",
+"j": "Journal of Energy Chemistry",
+"f": [
+"ec-water"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.jechem.2026.11.036",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1016_j.est.2026.125862",
+"t": "Regulation of CoNi2S4 nanostructures with cetyltrimethylammonium bromide for high-performance supercapacitors",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-sc"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.est.2026.125862",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1016_j.est.2026.125995",
+"t": "Adaptive transfer learning for online battery health prediction under varying operating conditions",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-other"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.est.2026.125995",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1016_j.est.2026.126143",
+"t": "Lithium bis(trimethylsilyl)amide as a multifunctional electrolyte additive for high-voltage SiOx-graphite||LiNi0.8Co0.1Mn0.1O2 lithium ion batteries",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-li"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.est.2026.126143",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1016_j.est.2026.126156",
+"t": "Facilitating Zn2+ separation and transfer through amplified internal electric field in poly (vinylidene fluoride-co-hexafluoropropylene)/halloysite nanotubes (PVDF-HFP/HNTs) solid-state zinc batteries",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.est.2026.126156",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1016_j.est.2026.126014",
+"t": "Corrosion-induced failure in marine-exposed Li-ion batteries: Electrochemical-structural degradation under salt spray and impact",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-li",
+"ec-corr"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.est.2026.126014",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1016_j.est.2026.126029",
+"t": "Research and design of non-planar cell structures for high power density flow batteries",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.est.2026.126029",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1016_j.esci.2026.100686",
+"t": "ZIF-8-based membranes with near-bulk ion diffusion enabling high-power-density zinc-based flow batteries",
+"j": "eScience",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.esci.2026.100686",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1016_j.ijhydene.2026.158861",
+"t": "The Effect of Cathode Hydration on Anion Exchange Membrane Water Electrolysis",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"ec-water"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.ijhydene.2026.158861",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1016_j.ijhydene.2026.158944",
+"t": "Effect of Membrane Design of Direct Contact Membrane Distillation on Waste-Heat-Driven Freshwater Production in Large-Scale Hydrogen–Water Nexus Systems",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"md",
+"mem-process"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.ijhydene.2026.158944",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1021_acsami.6c16153",
+"t": "Controlled Fabrication of Uniform Columnar Porous GaN Architectures by Electrochemical Etching",
+"j": "ACS Applied Materials &amp; Interfaces",
+"f": [
+"ec-other"
+],
+"d": "2026-12-02",
+"doi": "10.1021/acsami.6c16153",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1021_acsami.6c16553",
+"t": "Carbon Layer Orientation and Closed-Pore Construction Achieving Ultralow Specific Surface Area Hard Carbon for Na-Ion Storage",
+"j": "ACS Applied Materials &amp; Interfaces",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-02",
+"doi": "10.1021/acsami.6c16553",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_smll.76983",
+"t": "Lattice‐Oxygen‐Regulated Dual‐Conductive Coating Layer for 4.5 V Ni‐Rich Cathodes toward Sulfide‐Based All‐Solid‐State Batteries",
+"j": "Small",
+"f": [
+"ec-li",
+"ec-ss"
+],
+"d": "2026-12-02",
+"doi": "10.1002/smll.76983",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77031",
+"t": "A Rational Design of InN/In 2 O 3– CNT Interlayer for Record‑High Critical Current Density in Halide‐Based Lithium Metal Batteries",
+"j": "Small",
+"f": [
+"ec-li"
+],
+"d": "2026-12-02",
+"doi": "10.1002/smll.77031",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.79857",
+"t": "Synergistic Engineering of Interfacial Water Orientation and Directional Proton Transfer for Efficient Ammonia Electrosynthesis from Low‐Concentration Nitric Oxide",
+"j": "Advanced Functional Materials",
+"f": [
+"ec-n",
+"ec-synth"
+],
+"d": "2026-12-02",
+"doi": "10.1002/adfm.79857",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.79950",
+"t": "Entropy‐Driven Phase Trapping of Metastable Amorphous Ruthenium Clusters for High‐Power and Durable Anion Exchange Membrane Fuel Cells",
+"j": "Advanced Functional Materials",
+"f": [
+"ec-fc"
+],
+"d": "2026-12-02",
+"doi": "10.1002/adfm.79950",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.79923",
+"t": "Rational D‐Band Broadening via Coordination Modulation Toward High‐Performance Capacitive Deionization",
+"j": "Advanced Functional Materials",
+"f": [
+"ec-env"
+],
+"d": "2026-12-02",
+"doi": "10.1002/adfm.79923",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.80024",
+"t": "Steric Spacing Triggers a Brittle‐to‐Ductile Transition in a Polymer Binder for Highly Reversible Silicon/Carbon Anode",
+"j": "Advanced Functional Materials",
+"f": [
+"ec-other"
+],
+"d": "2026-12-02",
+"doi": "10.1002/adfm.80024",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.80090",
+"t": "Anion‐Philic, Solvent‐Phobic Conducting Polymer Interlayer Directing Anion‐Derived Solid Electrolyte Interphase Evolution for High‐Areal‐Capacity Silicon Anodes",
+"j": "Advanced Functional Materials",
+"f": [
+"ec-li",
+"ec-ss"
+],
+"d": "2026-12-02",
+"doi": "10.1002/adfm.80090",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.80070",
+"t": "Active‐Phase Selection as a Design Principle for Copper‐Ion‐Mediated Chalcogen Batteries",
+"j": "Advanced Functional Materials",
+"f": [
+"ec-other"
+],
+"d": "2026-12-02",
+"doi": "10.1002/adfm.80070",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.80015",
+"t": "Triad of Interlayer‐Restraint, Lattice‐Rearrangement and Delocalized‐Electron‐Networks Suppressing the Jahn‐Teller Effect to Achieve Highly Reversible δ‐Gd(III)MnO 2 Cathode",
+"j": "Advanced Functional Materials",
+"f": [
+"ec-other"
+],
+"d": "2026-12-02",
+"doi": "10.1002/adfm.80015",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.80081",
+"t": "Interfacial Co─O─Ni Bond‐Modulated Electrocatalytic Hydrogen Evolution in Co 3 O 4 /NiO Heterostructures",
+"j": "Advanced Functional Materials",
+"f": [
+"ec-water"
+],
+"d": "2026-12-02",
+"doi": "10.1002/adfm.80081",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.80035",
+"t": "Epitaxial Solidification of Ultrathin Molten Lithium on MXenes With Compressive Stress Regulating Crystallographic Orientation and SEI for Lithium Metal Batteries",
+"j": "Advanced Functional Materials",
+"f": [
+"ec-li"
+],
+"d": "2026-12-02",
+"doi": "10.1002/adfm.80035",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.80011",
+"t": "Orientation‐Entropy‐Mediated Multi‐Site Ru‐Based Catalysts toward Enhanced Acidic Oxygen Evolution Reaction",
+"j": "Advanced Functional Materials",
+"f": [
+"ec-water"
+],
+"d": "2026-12-02",
+"doi": "10.1002/adfm.80011",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.79934",
+"t": "A Self‐Cleaning Photocatalytic Curtain for Sustainable Indoor Air Pollution Control",
+"j": "Advanced Functional Materials",
+"f": [
+"aop-gas"
+],
+"d": "2026-12-02",
+"doi": "10.1002/adfm.79934",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.80057",
+"t": "Lithiation‐Passive Interfacial FeP Nanodomains Enable Stable High‐Rate Lithium Storage in Black Phosphorus Anodes",
+"j": "Advanced Functional Materials",
+"f": [
+"ec-other"
+],
+"d": "2026-12-02",
+"doi": "10.1002/adfm.80057",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.79915",
+"t": "Laser‐Textured Periodic Microchannels Coupled with CuIn Alloy Synergistically Enable Dendrite‐Free Deposition for Long‐Life Zinc Metal Batteries",
+"j": "Advanced Functional Materials",
+"f": [
+"ec-other"
+],
+"d": "2026-12-02",
+"doi": "10.1002/adfm.79915",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.80010",
+"t": "Unraveling the Buried‐Interface Chemistry of Glycinamide Hydrochloride: A Molecular Blueprint for Highly Efficient and Stable Perovskite Solar Cells",
+"j": "Advanced Functional Materials",
+"f": [
+"psc-stab",
+"psc-int",
+"psc-module"
+],
+"d": "2026-12-02",
+"doi": "10.1002/adfm.80010",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_adma.75930",
+"t": "Electronic Spatial Confinement Stabilizing Lithium Metal Interfaces in Low‐Pressure Sulfide‐Based Solid‐State Batteries",
+"j": "Advanced Materials",
+"f": [
+"ec-ss"
+],
+"d": "2026-12-02",
+"doi": "10.1002/adma.75930",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_adma.75970",
+"t": "Construction of Low Iridium‐Loading Anodes via Complementary Catalyst Building Blocks With Strong Interfacial Electronic Coupling for Durable Acidic Water Electrolyzers",
+"j": "Advanced Materials",
+"f": [
+"ec-water"
+],
+"d": "2026-12-02",
+"doi": "10.1002/adma.75970",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_adma.75961",
+"t": "Engineering Flexible Manufacturing for Scaling Sulfide All‐Solid‐State Batteries",
+"j": "Advanced Materials",
+"f": [
+"ec-ss"
+],
+"d": "2026-12-02",
+"doi": "10.1002/adma.75961",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_anie.4014003",
+"t": "Interfacial Water‐Network Dynamic Connectivity Regulates OH − ‐to‐*OH Conversion in Electrocatalytic Plastic Upgrading",
+"j": "Angewandte Chemie International Edition",
+"f": [
+"ec-other"
+],
+"d": "2026-12-02",
+"doi": "10.1002/anie.4014003",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_anie.3424879",
+"t": "Spatial Asymmetry and Spin‐Polarization Engineering in Triatomic Sites for Cryogenic Quasi‐Solid‐State Zinc–Air Batteries",
+"j": "Angewandte Chemie International Edition",
+"f": [
+"ec-ss",
+"ec-lis"
+],
+"d": "2026-12-02",
+"doi": "10.1002/anie.3424879",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1021_jacs.6c12757",
+"t": "Lagged Conversion Reaction to Upgrade Cycling Stability of Fluoride Cathodes Using a Prelithiation Strategy",
+"j": "Journal of the American Chemical Society",
+"f": [
+"ec-other"
+],
+"d": "2026-12-02",
+"doi": "10.1021/jacs.6c12757",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1039_d6ta07775g",
+"t": "Ultra-stable high-index faceted PtNi nanowires for the oxygen reduction reaction catalysis: the synergistic effects of surface-doped metal and Pt skin",
+"j": "Journal of Materials Chemistry A",
+"f": [
+"ec-fc"
+],
+"d": "2026-12-02",
+"doi": "10.1039/d6ta07775g",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1039_d6ta05942b",
+"t": "Fe-Assisted Synthesis of Mesoporous Two-Dimensional Co–P/FeO x Assemblies for Alkaline Oxygen Evolution",
+"j": "Journal of Materials Chemistry A",
+"f": [
+"ec-water"
+],
+"d": "2026-12-02",
+"doi": "10.1039/d6ta05942b",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1039_d6ta06468j",
+"t": "Acid-neutralization engineering enables the synthesis of efficient Ru-loaded lignin-derived porous carbon catalysts for alkaline hydrogen evolution",
+"j": "Journal of Materials Chemistry A",
+"f": [
+"ec-water"
+],
+"d": "2026-12-02",
+"doi": "10.1039/d6ta06468j",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1039_d6ta06134f",
+"t": "Effect of La–Sr–Ce Ternary Cation Substitution at the A-Site of La 2 Ni 0.5 Mn 0.5 Fe 0.5 Co 0.5 O 6 Double Perovskite as an ORR/OER Bifunctional Catalyst for Li–O 2 Batteries",
+"j": "Journal of Materials Chemistry A",
+"f": [
+"ec-water",
+"ec-fc"
+],
+"d": "2026-12-02",
+"doi": "10.1039/d6ta06134f",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1021_acs.analchem.6c05498",
+"t": "Machine Learning-Assisted Multicondition Voltammetric Sensing of Chemical Threats: A Data-Driven Workflow Demonstrated for Illicit Drugs",
+"j": "Analytical Chemistry",
+"f": [
+"ec-sensor"
+],
+"d": "2026-12-02",
+"doi": "10.1021/acs.analchem.6c05498",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1016_j.corsci.2026.114466",
+"t": "Insight into the corrosion mechanism of TiZrHfVNb refractory high entropy alloy in liquid PbLi environments",
+"j": "Corrosion Science",
+"f": [
+"ec-corr"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.corsci.2026.114466",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1002_advs.78690",
+"t": "Self‐Adhesive Electrode Arrays Fabricated via Electric‐Field‐Assisted Growth for Human–Machine Interfaces",
+"j": "Advanced Science",
+"f": [
+"ec-other"
+],
+"d": "2026-12-02",
+"doi": "10.1002/advs.78690",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1016_j.apenergy.2026.129364",
+"t": "Mechanism-guided reduced-order prediction of hydrogen-in‑oxygen from limited steady-state data in alkaline water electrolysis",
+"j": "Applied Energy",
+"f": [
+"ec-water"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.apenergy.2026.129364",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1016_j.enconman.2026.122489",
+"t": "Solar-assisted waste-to-energy multigeneration with microplastic removal: A comparative siting study for Adana, Türkiye",
+"j": "Energy Conversion and Management",
+"f": [
+"mp"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.enconman.2026.122489",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1007_s00604-026-08603-5",
+"t": "Determination of thalidomide with next-generation green electrochemical sensors based on 3D-CrB Mbene-supported molecularly imprinted polymers",
+"j": "Microchimica Acta",
+"f": [
+"ec-sensor",
+"mip-sensor"
+],
+"d": "2026-12-02",
+"doi": "10.1007/s00604-026-08603-5",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1007_s00604-026-08601-7",
+"t": "Phosphohydrolase-like nanozyme for dual-mode colorimetric and electrochemical detection of parathion",
+"j": "Microchimica Acta",
+"f": [
+"ec-sensor"
+],
+"d": "2026-12-02",
+"doi": "10.1007/s00604-026-08601-7",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1088_1748-9326_aec0b7",
+"t": "Supercharged flood hazard potential fueled by compounding trends in climate and irrigation",
+"j": "Environmental Research Letters",
+"f": [
+"flood"
+],
+"d": "2026-12-02",
+"doi": "10.1088/1748-9326/aec0b7",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1038_s41545-026-00652-w",
+"t": "Mapping global groundwater microplastics: spatial drivers and implications for water security",
+"j": "npj Clean Water",
+"f": [
+"mp"
+],
+"d": "2026-12-02",
+"doi": "10.1038/s41545-026-00652-w",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1007_s11104-026-09213-z",
+"t": "Mangrove vegetation modulates N2O responses to PBDEs and polystyrene microplastics",
+"j": "Plant and Soil",
+"f": [
+"mp"
+],
+"d": "2026-12-02",
+"doi": "10.1007/s11104-026-09213-z",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.3390_biology15232242",
+"t": "Are Terricolous (soil-inhabiting) and Epiphytic (tree-inhabiting) Fruticose Lichens Equally Suitable for Monitoring the Deposition of Airborne Potentially Toxic Elements and Microplastics?",
+"j": "Biology",
+"f": [
+"mp"
+],
+"d": "2026-12-02",
+"doi": "10.3390/biology15232242",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1039_d6cc06000e",
+"t": "Cobalt Substitution and MXene Coupling Enable High-Performance Potassium Storage in In 2.77 S 4 Anode",
+"j": "Chemical Communications",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-02",
+"doi": "10.1039/d6cc06000e",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1021_acs.langmuir.6c05996",
+"t": "A Zn2+-Bridged Sodium Alginate/Lignosulfonate Self-Assembled Gradient Interphase for Stabilizing Zinc Anodes in Aqueous Zinc-Ion Batteries",
+"j": "Langmuir",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-02",
+"doi": "10.1021/acs.langmuir.6c05996",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1063_5.0357867",
+"t": "Flow and heat transfer enhancement characteristics of flexible helical-electrode electrohydrodynamic pumps for electronics cooling",
+"j": "Physics of Fluids",
+"f": [
+"ec-other"
+],
+"d": "2026-12-02",
+"doi": "10.1063/5.0357867",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1021_acscatal.6c06783",
+"t": "Microenvironment-Regulated Tandem Catalysis for Selective Bicarbonate-to-C2+ Conversion in Membrane Electrode Assemblies",
+"j": "ACS Catalysis",
+"f": [
+"cat-mem",
+"ec-fc"
+],
+"d": "2026-12-02",
+"doi": "10.1021/acscatal.6c06783",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1016_j.jmst.2026.11.050",
+"t": "Unveiling electronic regulation in crystalline Co-Ni2P/amorphous Co-NiPOx heterointerface nanoarrays for efficient anion exchange membrane water electrolysis",
+"j": "Journal of Materials Science &amp; Technology",
+"f": [
+"ec-water"
+],
+"d": "2026-12-02",
+"doi": "10.1016/j.jmst.2026.11.050",
+"x": "2026-12-03 02:01"
+},
+{
+"id": "10.1002_aenm.71920",
+"t": "Thermodynamic and Microstructural Signatures of Battery Degradation Under Electric Flight Missions",
+"j": "Advanced Energy Materials",
+"f": [
+"ec-other"
+],
+"d": "2026-12-01",
+"doi": "10.1002/aenm.71920",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_aenm.71904",
+"t": "Unlocking Bond‐Order Stabilization for High‐Performance Wide‐Voltage NASICON Cathodes",
+"j": "Advanced Energy Materials",
+"f": [
+"ec-ss"
+],
+"d": "2026-12-01",
+"doi": "10.1002/aenm.71904",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_aenm.71915",
+"t": "Interfacial Kinetic Matching Resolves the Activity–Coking Trade‐Off in Hydrocarbon Electrooxidation",
+"j": "Advanced Energy Materials",
+"f": [
+"ec-other"
+],
+"d": "2026-12-01",
+"doi": "10.1002/aenm.71915",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_aenm.71858",
+"t": "Hydrogen Spillover for Electrocatalytic Wastewater Treatment and Resource Recovery",
+"j": "Advanced Energy Materials",
+"f": [
+"ec-other"
+],
+"d": "2026-12-01",
+"doi": "10.1002/aenm.71858",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77021",
+"t": "Click Post‐Modification of Covalent Organic Framework Anion Exchange Membranes",
+"j": "Small",
+"f": [
+"iem-ed",
+"2d-mem"
+],
+"d": "2026-12-01",
+"doi": "10.1002/smll.77021",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77036",
+"t": "Multidentate Citrate Regulation of Trivalent Indium Enables Highly Reversible Aqueous Indium–Iodine Soft‐Gel Electrode Batteries",
+"j": "Small",
+"f": [
+"ec-other"
+],
+"d": "2026-12-01",
+"doi": "10.1002/smll.77036",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77030",
+"t": "Microwave‐Irradiated Synthesis of InSnCoMoPt High‐Entropy Alloy Nanoparticles Anchored on Multiwalled Carbon Nanotubes for Enhanced Acidic Electrocatalytic Hydrogen Evolution Performance",
+"j": "Small",
+"f": [
+"ec-water"
+],
+"d": "2026-12-01",
+"doi": "10.1002/smll.77030",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77009",
+"t": "Selective Electrochemical Nitrate Reduction to Ammonia Over Oxide‐Derived Cobalt Catalysts",
+"j": "Small",
+"f": [
+"ec-n"
+],
+"d": "2026-12-01",
+"doi": "10.1002/smll.77009",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_smll.76964",
+"t": "Adsorption‐Solvation Coupled Feedback Loop Directs Zn(101) Crystallographic Evolution for Highly Reversible Zn Metal Anodes",
+"j": "Small",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-01",
+"doi": "10.1002/smll.76964",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_adma.75909",
+"t": "Synergistic Structural‐Electronic Buffering of Jahn–Teller Distortion for Durable Industrial‐Scale Oxygen Evolution",
+"j": "Advanced Materials",
+"f": [
+"ec-water"
+],
+"d": "2026-12-01",
+"doi": "10.1002/adma.75909",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_adma.75885",
+"t": "Boundary‐Guided Interlayer‐Transgressive Electrodeposition for Stabilizing Interphases in All‐Solid‐State Lithium Batteries",
+"j": "Advanced Materials",
+"f": [
+"ec-li",
+"ec-ss",
+"ec-corr"
+],
+"d": "2026-12-01",
+"doi": "10.1002/adma.75885",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_advs.79066",
+"t": "High‐Entropy Nanozymes Enable Environment‐Dependent Catalytic Pathway Redistribution",
+"j": "Advanced Science",
+"f": [
+"heo"
+],
+"d": "2026-12-01",
+"doi": "10.1002/advs.79066",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_advs.79052",
+"t": "Tetracarboxylate‐Functionalized Viologens as Low‐Permeability, High‐Capacity and Stable Anolytes for Aqueous Organic Redox Flow Batteries",
+"j": "Advanced Science",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-01",
+"doi": "10.1002/advs.79052",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1002_advs.79058",
+"t": "Linking Monolayer Composition to Buried‐Interface Formation and Photovoltaic Losses in Wide‐Bandgap Perovskite Solar Cells",
+"j": "Advanced Science",
+"f": [
+"psc-int"
+],
+"d": "2026-12-01",
+"doi": "10.1002/advs.79058",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.3390_agronomy16232426",
+"t": "Beyond Biodegradability: Linking Mulch-Film Degradation and Microplastic Formation to Soil Health and Crop Responses",
+"j": "Agronomy",
+"f": [
+"mp"
+],
+"d": "2026-12-01",
+"doi": "10.3390/agronomy16232426",
+"x": "2026-12-03 02:01",
+"au": [
+"Rafiq Ahmad",
+"Muhammad Abdul Wajid Ali",
+"Chengcheng Si"
+],
+"hb": 1,
+"a": [
+"Hainan University",
+"Zhejiang A & F University"
+],
+"c": [
+"Hainan University"
+],
+"kw": [],
+"tp": [
+"Microplastics and Plastic Pollution",
+"Pollution"
+]
+},
+{
+"id": "10.1016_j.carbon.2026.122387",
+"t": "High Configurational-Entropy Heteroatom-doped Porous Carbon for Durable Aqueous Zinc–Iodine Batteries",
+"j": "Carbon",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-01",
+"doi": "10.1016/j.carbon.2026.122387",
+"x": "2026-12-03 02:01",
+"au": [
+"Dewei Wang",
+"Yingjun Wei",
+"Xinyang Zhang",
+"Chunping Hou",
+"Yuhong Chen"
+],
+"a": [
+"North Minzu University"
+],
+"c": [
+"North Minzu University"
+],
+"kw": [],
+"tp": [
+"Aqueous and Flow Batteries",
+"Electrical and Electronic Engineering"
+]
+},
+{
+"id": "10.1021_acssuschemeng.6c10534",
+"t": "In Situ Integration of Cyclodextrin with PAF-1 for Differentiated Regulation of Iodine Species in Aqueous Zinc−Iodine Batteries",
+"j": "ACS Sustainable Chemistry &amp; Engineering",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-01",
+"doi": "10.1021/acssuschemeng.6c10534",
+"x": "2026-12-03 02:01",
+"au": [
+"Junfang Hu",
+"Ayesha Javaid",
+"Mohammad Azad Malik",
+"Talal Ahmad",
+"Xiaoyuan Shi",
+"Yuyang Tian",
+"Guangshan Zhu"
+],
+"hb": 1,
+"a": [
+"Northeast Normal University",
+"Qilu Hospital of Shandong University"
+],
+"c": [
+"Northeast Normal University"
+],
+"kw": [],
+"tp": [
+"Aqueous and Flow Batteries",
+"Electrical and Electronic Engineering"
+]
+},
+{
+"id": "10.1016_j.jallcom.2026.192826",
+"t": "Fabrication of a cavity anode for lithium/sodium-ion batteries using the sol-gel method in conjunction with the Kirkendall effect",
+"j": "Journal of Alloys and Compounds",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-01",
+"doi": "10.1016/j.jallcom.2026.192826",
+"x": "2026-12-03 02:01",
+"au": [
+"Zhao Gao",
+"Qingshuang Wang",
+"Chun Wang",
+"Zhaomin Wang",
+"Limin Wang",
+"Yong Cheng",
+"Jianguang Yuan"
+],
+"a": [
+"Changchun University of Science and Technology",
+"Chinese Academy of Sciences",
+"Changchun Institute of Applied Chemistry",
+"State Key Laboratory of Rare Earth Resources Utilization"
+],
+"c": [
+"Changchun University of Science and Technology",
+"Chinese Academy of Sciences",
+"Changchun Institute of Applied Chemistry",
+"State Key Laboratory of Rare Earth Resources Utilization"
+],
+"kw": [],
+"tp": [
+"Lithium- and Sodium-Ion Battery Electrodes",
+"Electrical and Electronic Engineering"
+]
+},
+{
+"id": "10.1016_j.jallcom.2026.192859",
+"t": "Self-templated construction of an interface-coupled CuZIF-67/MoS₂ p-n heterojunction for photo-assisted zinc-air batteries",
+"j": "Journal of Alloys and Compounds",
+"f": [
+"ec-lis",
+"ec-water",
+"ec-fc"
+],
+"d": "2026-12-01",
+"doi": "10.1016/j.jallcom.2026.192859",
+"x": "2026-12-03 02:01",
+"au": [
+"Xiangyu Liang",
+"Yang Li",
+"Yuanyuan Li",
+"Mengmeng Zhang",
+"Sailong Wang",
+"Hang Yin",
+"Yuting Wang"
+],
+"a": [
+"Anhui University of Science and Technology"
+],
+"c": [
+"Anhui University of Science and Technology"
+],
+"kw": [
+"oxygen evolution reaction",
+"p-n heterojunction",
+"oxygen reduction reaction",
+"MoS2",
+"built-in electric field",
+"bifunctional electrocatalysts"
+],
+"tp": [
+"Electrocatalysts for Energy Conversion",
+"Renewable Energy, Sustainability and the Environment"
+]
+},
+{
+"id": "10.1016_j.psep.2026.109963",
+"t": "Comparative Evaluation of Anode-Cathode Combinations in the Electroperoxone Process for Synthetic and Real Textile Wastewater Treatment",
+"j": "Process Safety and Environmental Protection",
+"f": [
+"ec-env"
+],
+"d": "2026-12-01",
+"doi": "10.1016/j.psep.2026.109963",
+"x": "2026-12-03 02:01",
+"au": [
+"Anju Anna John",
+"Volga Muthukumar",
+"Aiswarya P.B",
+"Sai Sugitha Sasidharan",
+"Kannan A",
+"Indumathi Manivannan Nambi"
+],
+"a": [
+"Indian Institute of Technology Madras"
+],
+"c": [
+"Indian Institute of Technology Madras"
+],
+"kw": [
+"sulfate radicals",
+"phytotoxicity",
+"boron-doped diamond anode",
+"disinfection by-product precursors",
+"mineralization",
+"COD removal"
+],
+"tp": [
+"Advanced oxidation water treatment",
+"Water Science and Technology"
+]
+},
+{
+"id": "10.1016_j.carbon.2026.122290",
+"t": "GRAPHENE-ENCASED HARD CARBON AS A HIGH-PERFORMANCE ANODE FOR SODIUM-ION BATTERIES",
+"j": "Carbon",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-01",
+"doi": "10.1016/j.carbon.2026.122290",
+"x": "2026-12-03 02:01",
+"au": [
+"Yunxuan Zhang",
+"Weidong Xiang",
+"Ying Xue",
+"Canming Zhai",
+"Rui Wang",
+"Jun Jin",
+"Yansheng Gong",
+"Weiwei Zhou",
+"Huanwen Wang"
+],
+"a": [
+"China University of Geosciences",
+"Shenzhen Research Institute of China University of Geosciences",
+"Harbin Institute of Technology",
+"Tarim University"
+],
+"kw": [],
+"tp": [
+"Lithium- and Sodium-Ion Battery Electrodes",
+"Electrical and Electronic Engineering"
+]
+},
+{
+"id": "10.1016_j.carbon.2026.122293",
+"t": "NITROGEN-DOPED CARBON NANOTUBE FOAMS PREPARED BY A MODIFIED MAGNESIOTHERMIC REDUCTION REACTION FOR ZINC-ION HYBRID SUPERCAPACITORS",
+"j": "Carbon",
+"f": [
+"ec-beyond",
+"ec-sc"
+],
+"d": "2026-12-01",
+"doi": "10.1016/j.carbon.2026.122293",
+"x": "2026-12-03 02:01",
+"au": [
+"Zhichao Ji",
+"Hongxu Jin",
+"Zhenyuan Wang",
+"Xinying Cui",
+"Yajun Zhao",
+"Zihan He",
+"Tianzhen Chen",
+"Yuan Shengwang",
+"Lei Wang",
+"Haibin Sun"
+],
+"a": [
+"Xinyang Normal University"
+],
+"kw": [],
+"tp": [
+"Supercapacitor Materials and Fabrication",
+"Electronic, Optical and Magnetic Materials"
+]
+},
+{
+"id": "10.1002_smtd.71239",
+"t": "Free‐Standing Multimetal Nitride Electrocatalyst for Fully Non‐Noble Based Anion Exchange Water Electrolysis (AEMWE)",
+"j": "Small Methods",
+"f": [
+"ec-water"
+],
+"d": "2026-12-01",
+"doi": "10.1002/smtd.71239",
+"x": "2026-12-03 02:01",
+"hb": 1
+},
+{
+"id": "10.1039_d6gc05825f",
+"t": "A lanthanum fluoride electrocatalyst for efficient CO2 reduction through a lanthanum–oxygen coordination pathway",
+"j": "Green Chemistry",
+"f": [
+"ec-co2"
+],
+"d": "2026-12-01",
+"doi": "10.1039/d6gc05825f",
+"x": "2026-12-03 02:01",
+"au": [
+"Weiqi Liu",
+"Chuangchuang Yang",
+"Shilin Wei",
+"Haoquan Wang",
+"Shiyong Xu",
+"Lang Xu"
+],
+"hb": 1,
+"a": [],
+"kw": [],
+"tp": [
+"CO2 Reduction Techniques and Catalysts",
+"Renewable Energy, Sustainability and the Environment"
+]
+},
+{
+"id": "10.1016_j.jallcom.2026.192798",
+"t": "PEDOT:PSS-coated NiCoFe-LDH/nickel foam electrocatalyst for high-performance oxygen evolution reaction",
+"j": "Journal of Alloys and Compounds",
+"f": [
+"ec-water"
+],
+"d": "2026-12-01",
+"doi": "10.1016/j.jallcom.2026.192798",
+"x": "2026-12-03 02:01",
+"au": [
+"Tajmin Sultana",
+"Sakibul Islam",
+"Md. Romzan Ali",
+"Md. Ikram Hossain",
+"Alif Hossain",
+"Sheikh Abdullah Al Mamun",
+"Mohamed Aly Saad Aly",
+"Md. Zaved Hossain Khan"
+],
+"hb": 1,
+"a": [
+"Jashore University of Science and Technology",
+"Khulna University of Engineering and Technology",
+"Georgia Institute of Technology"
+],
+"c": [
+"Georgia Institute of Technology",
+"Jashore University of Science and Technology"
+],
+"kw": [],
+"tp": [
+"Electrocatalysts for Energy Conversion",
+"Renewable Energy, Sustainability and the Environment"
+]
+},
+{
+"id": "10.1039_d6qi02259f",
+"t": "Synergistic radical–nonradical oxidation via Fe 2 O 3 /CeO 2 S-scheme heterojunctions for photocatalytic PMS activation toward antibiotic remediation",
+"j": "Inorganic Chemistry Frontiers",
+"f": [
+"aop-water"
+],
+"d": "2026-12-01",
+"doi": "10.1039/d6qi02259f",
+"x": "2026-12-03 02:01",
+"au": [
+"Jiani Qin",
+"Yanchu Liu",
+"Shuhui Wang",
+"Shimeng Yang",
+"Yufen Lv",
+"Yuhao Guo",
+"Tingjiang Yan",
+"Chuanyi Wang",
+"Bao Pan"
+],
+"hb": 1,
+"a": [
+"Shaanxi University of Science and Technology",
+"Qinghai Normal University",
+"Chulalongkorn University",
+"Anhui University of Technology"
+],
+"kw": [],
+"tp": [
+"Advanced oxidation water treatment",
+"Water Science and Technology"
+]
+},
+{
+"id": "10.1007_s11269-026-04949-w",
+"t": "Floodplain Mapping and Flood Damage Assessment Using Integrated HEC-RAS and GIS-Based Modelling",
+"j": "Water Resources Management",
+"f": [
+"flood"
+],
+"d": "2026-12-01",
+"doi": "10.1007/s11269-026-04949-w",
+"x": "2026-12-03 02:01",
+"au": [
+"Rewa Bochare",
+"Ruchi Kumre",
+"Rakesh Shrivastava"
+],
+"a": [
+"Shri Govindram Seksaria Institute of Technology and Science"
+],
+"kw": [],
+"tp": [
+"Flood Risk Assessment and Management",
+"Global and Planetary Change"
+]
+},
+{
+"id": "10.20517_energymater.2026.341",
+"t": "Ion-exchange-induced ultralow loading of Ru single atoms on leaf-like Co&lt;sub&gt;3&lt;/sub&gt;O&lt;sub&gt;4&lt;/sub&gt; for alkaline water splitting",
+"j": "Energy Materials",
+"f": [
+"ec-water"
+],
+"d": "2026-11-30",
+"doi": "10.20517/energymater.2026.341",
+"x": "2026-12-03 02:01",
+"au": [
+"Xin Zhou",
+"Mengying Wang",
+"Rong Hua",
+"Xuezhen Si",
+"Limin Song",
+"Yuxing Ma",
+"Jiayi Li",
+"Wei Zhang",
+"Haoquan Zheng"
+],
+"hb": 1,
+"a": [],
+"kw": [
+"hydrogen evolution reaction",
+"oxygen evolution reaction",
+"ruthenium single atoms",
+"anion exchange membrane water electrolyzer",
+"bifunctional electrocatalysts",
+"single-atom catalysts"
+],
+"tp": [
+"Electrocatalysts for Energy Conversion",
+"Renewable Energy, Sustainability and the Environment"
+]
+},
+{
+"id": "10.1021_acs.langmuir.6c05390",
+"t": "In Situ Interfacial Growth of Bimetallic NiCo Metal–Organic Framework on V4C3 MXene for Asymmetric Coin Cell Supercapacitors",
+"j": "Langmuir",
+"f": [
+"ec-sc"
+],
+"d": "2026-11-30",
+"doi": "10.1021/acs.langmuir.6c05390",
+"x": "2026-12-03 02:01",
+"au": [
+"Keerthana Sahadevan",
+"Fathima Nasreen",
+"Mari Vinoba",
+"Margandan Bhagiyalakshmi"
+],
+"hb": 1,
+"a": [
+"Central University of Kerala",
+"Kuwait Institute for Scientific Research"
+],
+"kw": [
+"cycling stability",
+"interfacial electron transfer",
+"PVA-KOH gel electrolyte",
+"rate capability",
+"coin cell supercapacitors",
+"asymmetric supercapacitor"
+],
+"tp": [
+"Supercapacitor Materials and Fabrication",
+"Electronic, Optical and Magnetic Materials"
+]
+},
+{
+"id": "10.1016_j.porgcoat.2026.110802",
+"t": "Condensation-regulated MXene@SiO2 hybrid architecture enables durable corrosion protection and tribological stability in epoxy coatings",
+"j": "Progress in Organic Coatings",
+"f": [
+"ec-corr"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.porgcoat.2026.110802",
+"x": "2026-12-03 02:01",
+"au": [
+"黄家琪",
+"Jianyu Wang",
+"王红林",
+"Xueying Hua",
+"Meiping Wu",
+"Xiaojin Miao"
+],
+"a": [
+"Jiangnan University"
+],
+"c": [
+"Jiangnan University"
+],
+"kw": [
+"epoxy coatings",
+"MXene",
+"corrosion protection",
+"condensation",
+"self-healing coatings",
+"silica"
+],
+"tp": [
+"Corrosion Behavior and Inhibition",
+"Materials Chemistry"
+]
+},
+{
+"id": "10.1016_j.jobab.2026.100323",
+"t": "Lignocellulose-Based Technologies for Microplastic Decontamination: Treatment Mechanisms, Modification Strategies and Real-World Applications",
+"j": "Journal of Bioresources and Bioproducts",
+"f": [
+"mp"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.jobab.2026.100323",
+"x": "2026-12-03 02:01",
+"au": [
+"Peiwen Wu",
+"Song Bing",
+"Li Shuai"
+],
+"hb": 1,
+"a": [
+"Fujian Agriculture and Forestry University",
+"Bioeconomy Science Institute"
+],
+"c": [
+"Fujian Agriculture and Forestry University"
+],
+"kw": [
+"microplastics",
+"lignocellulosic biomass",
+"surface modification",
+"therapeutic mechanisms",
+"biopolymers",
+"biodegradation"
+],
+"tp": [
+"Microplastics and Plastic Pollution",
+"Pollution"
+]
+},
+{
+"id": "10.1021_acs.chemmater.6c01188",
+"t": "Revisiting the Hydrogen Oxidation Reaction on Gold: The Role of Trace Impurities",
+"j": "Chemistry of Materials",
+"f": [
+"ec-fc"
+],
+"d": "2026-11-30",
+"doi": "10.1021/acs.chemmater.6c01188",
+"x": "2026-12-03 02:01",
+"au": [
+"Johannes M. Hermann",
+"Mohamed M. Elnagar",
+"Federico Loi",
+"Ludwig A. Kibler",
+"Štefan Vajda",
+"Timo Jacob"
+],
+"hb": 1,
+"a": [
+"Universität Ulm",
+"Karlsruhe Institute of Technology",
+"Helmholtz-Institute Ulm",
+"Czech Academy of Sciences"
+],
+"kw": [
+"hydrogen oxidation",
+"trace impurities",
+"sputtered gold films",
+"Heyrovsky step",
+"electrochemical cycling",
+"bifunctional catalysis"
+],
+"tp": [
+"Electrocatalysts for Energy Conversion",
+"Renewable Energy, Sustainability and the Environment"
+]
+},
+{
+"id": "10.1016_j.jallcom.2026.192803",
+"t": "Ultralow-content Au incorporation of hierarchical NiTe nanoarrays for electrocatalytic ethylene glycol oxidation coupled to green hydrogen production",
+"j": "Journal of Alloys and Compounds",
+"f": [
+"ec-other"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.jallcom.2026.192803",
+"x": "2026-12-03 02:01",
+"au": [
+"Hugang Zhang",
+"Yulong Wang",
+"Kesheng Liu",
+"Ruo Wang",
+"Zhikang Bao",
+"Xiaoying Qian",
+"Junhua Zhao",
+"Haoming Ren"
+],
+"a": [
+"Quzhou University"
+],
+"c": [
+"Quzhou University"
+],
+"kw": [
+"electrocatalysis",
+"green hydrogen production",
+"ethylene glycol oxidation",
+"nanoarrays",
+"nickel telluride",
+"hierarchical nanostructures"
+],
+"tp": [
+"Electrocatalysts for Energy Conversion",
+"Renewable Energy, Sustainability and the Environment"
+]
+},
+{
+"id": "10.1016_j.jphotochem.2026.117913",
+"t": "In situ construction of TiO₂–COF S-scheme heterostructures for enhanced selective photocatalytic oxidation of cyclohexanol to cyclohexanone",
+"j": "Journal of Photochemistry and Photobiology A: Chemistry",
+"f": [
+"cof"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.jphotochem.2026.117913",
+"x": "2026-12-03 02:01",
+"au": [
+"Wenxin Yang",
+"Jincheng Liu",
+"Lei Li",
+"Yang Liang",
+"Wentao Fu",
+"Yanxiong Fang"
+],
+"a": [
+"Guangdong University of Technology"
+],
+"c": [
+"Guangdong University of Technology"
+],
+"kw": [
+"cyclohexanone",
+"S-scheme heterojunction",
+"cyclohexanol oxidation",
+"in situ fabrication",
+"covalent organic frameworks",
+"titanium dioxide"
+],
+"tp": [
+"Advanced Photocatalysis Techniques",
+"Renewable Energy, Sustainability and the Environment"
+]
+},
+{
+"id": "10.1016_j.surfcoat.2026.134209",
+"t": "Elaboration of a Ti-based coating with long-term oxidation resistance and electrical conductivity in fuel cell environments",
+"j": "Surface and Coatings Technology",
+"f": [
+"ec-fc",
+"ec-corr"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.surfcoat.2026.134209",
+"x": "2026-12-03 02:01",
+"au": [
+"Viktoriya Podhurska",
+"Oleksandr Kuprin",
+"Roman Chepil",
+"Elena Reshetnyak",
+"V.S. Goltvyanytsya",
+"Cristian M. Radu",
+"Yaroslav Shchur",
+"Anatoliy Andrushchak",
+"Yuliia Tyshyk",
+"Orest P. Ostash"
+],
+"a": [
+"National Academy of Sciences of Ukraine",
+"G.V. Karpenko Physical-Mechanical Institute",
+"Kharkiv Institute of Physics and Technology",
+"National University Zaporizhzhia Polytechnic",
+"National Institute of Materials Physics",
+"Yukhnovskii Institute for Condensed Matter Physics of the National Academy of Sciences of Ukraine",
+"Lviv Polytechnic National University"
+],
+"c": [
+"National Academy of Sciences of Ukraine",
+"G.V. Karpenko Physical-Mechanical Institute"
+],
+"kw": [
+"electrical conductivity",
+"titanium-based coatings",
+"oxidation resistance",
+"corrosion protection",
+"coating development"
+],
+"tp": [
+"Advancements in Solid Oxide Fuel Cells",
+"Materials Chemistry"
+]
+},
+{
+"id": "10.1016_j.colsurfa.2026.142492",
+"t": "High-Surface-Area Three-Dimensional Porous Corn Stalk Pith Biochar via Hydrothermal Pretreatment and Nitrogen Doping for Tetracycline Adsorption and Peroxymonosulfate-Assisted Oxidation",
+"j": "Colloids and Surfaces A: Physicochemical and Engineering Aspects",
+"f": [
+"aop-water"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.colsurfa.2026.142492",
+"x": "2026-12-03 02:01",
+"au": [
+"Yu Zhang",
+"Weiguang Wang",
+"Wenbiao Xu",
+"Junming Xu",
+"Xiangyu Li"
+],
+"a": [
+"Beihua University",
+"Institute of Chemical Industry of Forest Products",
+"Chinese Academy of Forestry"
+],
+"c": [
+"Beihua University"
+],
+"kw": [
+"nitrogen doping",
+"biochar",
+"tetracycline adsorption",
+"peroxymonosulfate",
+"hydrothermal pretreatment",
+"high surface area"
+],
+"tp": [
+"Adsorption and biosorption for pollutant removal",
+"Water Science and Technology"
+]
+},
+{
+"id": "10.1021_acs.langmuir.6c05807",
+"t": "Effect of the Incorporation of Pyridinols into Resorcinol-Formaldehyde Semiconducting Resins on Photocatalytic Production of Hydrogen Peroxide",
+"j": "Langmuir",
+"f": [
+"aop-gas"
+],
+"d": "2026-11-30",
+"doi": "10.1021/acs.langmuir.6c05807",
+"x": "2026-12-03 02:01",
+"au": [
+"Yasuhiro Shiraishi",
+"Tomoaki Jono",
+"Kazuki Miyata",
+"Shunsuke Tanaka",
+"Satoshi Ichikawa",
+"Takayuki Hirai"
+],
+"hb": 1,
+"a": [
+"The University of Osaka",
+"Kansai University",
+"Osaka Ibaraki High School",
+"Ibaraki University"
+],
+"c": [
+"The University of Osaka"
+],
+"kw": [
+"resorcinol-formaldehyde resin",
+"metal-free photocatalyst",
+"photocatalytic hydrogen peroxide production",
+"hydrothermal synthesis",
+"band gap tuning",
+"O2 reduction"
+],
+"tp": [
+"Advanced Photocatalysis Techniques",
+"Renewable Energy, Sustainability and the Environment"
+]
+},
+{
+"id": "10.1016_j.microc.2026.120485",
+"t": "Biomolecule-engineered sustainable photocatalysts for multifaceted contaminant remediation: Insights from electrochemical and photocatalytic studies",
+"j": "Microchemical Journal",
+"f": [
+"ec-other"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.microc.2026.120485",
+"x": "2026-12-03 02:01",
+"au": [
+"Amany E. Ayad",
+"Amr Mohamed Beltagi",
+"Ibrahim M. El‐Mehasseb",
+"Gamal K. Gomaa",
+"Mustafa Shukry",
+"B M Alotaibi",
+"Nagi M. El‐Shafai"
+],
+"a": [
+"Kafrelsheikh University",
+"King Faisal University",
+"Princess Nourah bint Abdulrahman University"
+],
+"c": [
+"Kafrelsheikh University"
+],
+"kw": [
+"contaminant remediation",
+"photocatalytic degradation",
+"electrochemical studies",
+"biomolecule immobilization"
+],
+"tp": [
+"Advanced Photocatalysis Techniques",
+"Renewable Energy, Sustainability and the Environment"
+]
+},
+{
+"id": "10.1016_j.applthermaleng.2026.134174",
+"t": "Performance assessment of a three-channel serpentine cooling plate for a liquid-cooled battery box",
+"j": "Applied Thermal Engineering",
+"f": [
+"ec-other"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.applthermaleng.2026.134174",
+"x": "2026-12-03 02:01",
+"au": [
+"Zhiyong Zhang",
+"Yu Liu",
+"Jian Zhang",
+"Lin Hu",
+"Yanwen He"
+],
+"a": [
+"Changsha University of Science and Technology",
+"Geely (China)"
+],
+"c": [
+"Changsha University of Science and Technology"
+],
+"kw": [
+"battery thermal management",
+"local hot spots",
+"cell temperature uniformity",
+"pressure drop"
+],
+"tp": [
+"Battery Modeling and Management",
+"Automotive Engineering"
+]
+},
+{
+"id": "10.1016_j.jma.2026.102397",
+"t": "Ca-microalloying-induced I-phase modification mitigates micro-galvanic corrosion in ultralight Mg-8Li-6Zn-1Y-xCa alloys",
+"j": "Journal of Magnesium and Alloys",
+"f": [
+"ec-corr"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.jma.2026.102397",
+"x": "2026-12-03 02:01",
+"au": [
+"Wanqing Chang",
+"Shidong Wang",
+"Chuanqiang Li",
+"Daokui Xu",
+"Yinmin Du",
+"Shuo Wang",
+"Yuxi Qi",
+"Bolv Xiao",
+"Z.Y. Ma"
+],
+"hb": 1,
+"a": [
+"University of Science and Technology of China",
+"Chinese Academy of Sciences",
+"Institute of Metal Research",
+"Shenyang National Laboratory for Materials Science",
+"Guangdong University of Technology",
+"Northeastern University"
+],
+"c": [
+"University of Science and Technology of China",
+"Chinese Academy of Sciences",
+"Institute of Metal Research",
+"Shenyang National Laboratory for Materials Science"
+],
+"kw": [
+"micro-galvanic corrosion",
+"first-principles calculations",
+"microstructure refinement",
+"Volta potential difference",
+"corrosion resistance"
+],
+"tp": [
+"Magnesium Alloys: Properties and Applications",
+"Biomaterials"
+]
+},
+{
+"id": "10.1016_j.susmat.2026.e02367",
+"t": "Closed-loop upcycling of spent Ni-rich battery black mass: simultaneous graphite restoration and NCM811 regeneration",
+"j": "Sustainable Materials and Technologies",
+"f": [
+"ec-li"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.susmat.2026.e02367",
+"x": "2026-12-03 02:01",
+"au": [
+"Xuepeng Qi",
+"Yiran Yang",
+"Xu Xinying",
+"Lisha Li",
+"Li Zhao",
+"Changsong Dai"
+],
+"a": [
+"Harbin Institute of Technology"
+],
+"c": [
+"Harbin Institute of Technology"
+],
+"kw": [
+"oxalate co-precipitation",
+"solvent extraction",
+"flotation",
+"closed-loop recycling",
+"organic acid leaching",
+"hydrometallurgy"
+],
+"tp": [
+"Extraction and Separation Processes",
+"Metals and Alloys"
+]
+},
+{
+"id": "10.1016_j.jcsr.2026.110865",
+"t": "Corrosion evolution and tensile performance degradation of bolt-ball joints in indoor natatoriums",
+"j": "Journal of Constructional Steel Research",
+"f": [
+"ec-corr"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.jcsr.2026.110865",
+"x": "2026-12-03 02:01",
+"au": [
+"Xudong Zhi",
+"Renjie Liu",
+"Feng Qiu",
+"Huajie Wang",
+"Junbao Dong",
+"Shijin Chen",
+"Feng Fan"
+],
+"a": [
+"Harbin Institute of Technology",
+"Ministry of Industry and Information Technology",
+"Jilin University"
+],
+"c": [
+"Harbin Institute of Technology",
+"Ministry of Industry and Information Technology"
+],
+"kw": [
+"internal corrosion",
+"bolt size",
+"corrosion depth"
+],
+"tp": [
+"Structural Integrity and Reliability Analysis",
+"Mechanical Engineering"
+]
+},
+{
+"id": "10.1016_j.porgcoat.2026.110789",
+"t": "Electrochemical method for simultaneously assessing cathodic and anodic behaviour of a waterborne coating applied on carbon steel",
+"j": "Progress in Organic Coatings",
+"f": [
+"ec-other"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.porgcoat.2026.110789",
+"x": "2026-12-03 02:01",
+"au": [
+"Aránzazu Pintos",
+"B. Díaz",
+"A. Diéguez",
+"Xosé Ramón Nóvoa",
+"C. Pérez"
+],
+"hb": 1,
+"a": [
+"Universidade de Vigo"
+],
+"c": [
+"Universidade de Vigo"
+],
+"kw": [
+"anodic behavior",
+"carbon steel",
+"mass transfer",
+"waterborne epoxy coatings",
+"coating porosity",
+"electrolyte uptake"
+],
+"tp": [
+"Corrosion Behavior and Inhibition",
+"Materials Chemistry"
+]
+},
+{
+"id": "10.1016_j.checat.2026.101942",
+"t": "Evaluating trade-offs in electrochemical syngas production from direct air capture",
+"j": "Chem Catalysis",
+"f": [
+"ec-co2"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.checat.2026.101942",
+"x": "2026-12-03 02:01",
+"au": [
+"Anush Venkataraman",
+"Hanwoong Kim",
+"Olivia T. Vulpin",
+"Savyasachi Shrikhande",
+"Yaguang Zhu",
+"Hakhyeon Song",
+"Claudio A. Ruiz Torres",
+"Kelsey B. Hatzell",
+"Marta C. Hatzell",
+"Sankar Nair"
+],
+"a": [
+"Georgia Institute of Technology",
+"University of Oregon",
+"Oregon Center For Applied Science (United States)",
+"Princeton University"
+],
+"c": [
+"Georgia Institute of Technology"
+],
+"kw": [
+"direct air capture",
+"life cycle emissions",
+"techno-economic analysis",
+"membrane durability",
+"CO2 electrolysis",
+"capital costs"
+],
+"tp": [
+"CO2 Reduction Techniques and Catalysts",
+"Renewable Energy, Sustainability and the Environment"
+]
+},
+{
+"id": "10.1016_j.microc.2026.120479",
+"t": "Component-resolved Ba@CuO–SiO2–ERGO interface for electrochemical methotrexate determination",
+"j": "Microchemical Journal",
+"f": [
+"ec-sensor"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.microc.2026.120479",
+"x": "2026-12-03 02:01",
+"au": [
+"Wenhao Shao",
+"Yujie Xiao",
+"Jiaqi Kong",
+"Kaigang Guo",
+"Min Zhao",
+"Jing Zhang",
+"Mingyang Xu",
+"Chenmin Liu",
+"Zhaorong Che",
+"Xia Cui",
+"Pengqi Guo"
+],
+"a": [
+"Ministry of Education of the People's Republic of China",
+"Shaanxi Provincial People's Hospital"
+],
+"c": [
+"Shaanxi Provincial People's Hospital",
+"Ministry of Education of the People's Republic of China"
+],
+"kw": [
+"silica",
+"electrochemical biosensor",
+"electrostatic interactions",
+"charge transfer",
+"electrochemical impedance"
+],
+"tp": [
+"Electrochemical sensors and biosensors",
+"Analytical Chemistry"
+]
+},
+{
+"id": "10.1016_j.microc.2026.120482",
+"t": "Triethylamine-modulated IRMOF-1/α-Fe2O3 nanocomposites for enhanced electrochemical hydrogen storage behavior",
+"j": "Microchemical Journal",
+"f": [
+"ec-other"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.microc.2026.120482",
+"x": "2026-12-03 02:01",
+"au": [
+"Imran Hasan",
+"Fahad A. Alharthi"
+],
+"a": [
+"King Saud University"
+],
+"c": [
+"King Saud University"
+],
+"kw": [
+"MOF-5",
+"electrochemical hydrogen storage",
+"hematite",
+"charge transfer kinetics",
+"metal-organic frameworks",
+"iron oxide nanocomposites"
+],
+"tp": [
+"Hydrogen Storage and Materials",
+"Materials Chemistry"
+]
+},
+{
+"id": "10.1002_cssc.71281",
+"t": "Electrochemical Dehydrogenative C(sp 3 )–C(sp 3 ) Coupling of Tetrahydroquinolines With Active Methylene Compounds",
+"j": "ChemSusChem",
+"f": [
+"ec-other"
+],
+"d": "2026-11-30",
+"doi": "10.1002/cssc.71281",
+"x": "2026-12-03 02:01",
+"au": [
+"Jia‐Yi Luo",
+"Yu‐Fang Tan",
+"Yan‐Hong He",
+"Zhi Guan"
+],
+"hb": 1,
+"a": [
+"Southwest University"
+],
+"c": [
+"Southwest University"
+],
+"kw": [
+"tetrahydroquinolines",
+"active methylene compounds",
+"overoxidation suppression",
+"dehydrogenative coupling",
+"radical mechanism",
+"undivided cell"
+],
+"tp": [
+"Radical Photochemical Reactions",
+"Organic Chemistry"
+]
+},
+{
+"id": "10.3390_gels12121092",
+"t": "Effect of Imidazolium Cation Length of [BF4]−-Based Ionic Liquids on PVDF-HFP Gel Polymer Electrolytes: Ionic Conductivity, Structure, and Electrochemical Performance",
+"j": "Gels",
+"f": [
+"ec-sc"
+],
+"d": "2026-11-30",
+"doi": "10.3390/gels12121092",
+"x": "2026-12-03 02:01",
+"au": [
+"Ekaterina A. Arkhipova",
+"Anton S. Ivanov",
+"Sergei S. Reshetko",
+"Anzhelika S. Voropaeva",
+"Sergei V. Mikhalev",
+"Natalia N. Kuznetsova",
+"Serguei V. Savilov"
+],
+"hb": 1,
+"a": [
+"Lomonosov Moscow State University",
+"Shenzhen MSU-BIT University",
+"A.V. Topchiev Institute of Petrochemical Synthesis"
+],
+"c": [
+"Lomonosov Moscow State University"
+],
+"kw": [
+"1-butyl-3-methylimidazolium tetrafluoroborate",
+"gel polymer electrolyte",
+"activation energy",
+"supercapacitors",
+"ionic conductivity",
+"specific capacitance"
+],
+"tp": [
+"Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
+"Electrical and Electronic Engineering"
+]
+},
+{
+"id": "10.1016_j.microc.2026.120483",
+"t": "Nanomaterial-modified electrochemical sensors for heavy-metal detection in beverages: Matrix challenges, analytical performance, and emerging portable platforms",
+"j": "Microchemical Journal",
+"f": [
+"ec-sensor"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.microc.2026.120483",
+"x": "2026-12-03 02:01",
+"au": [
+"Rahul Sharma",
+"Tavish Chauhan",
+"S. C. Mohapatra",
+"Ganti Subrahmanya Sarma",
+"Vivek Asati"
+],
+"a": [
+"Indo Soviet Friendship College of Pharmacy"
+],
+"c": [
+"Indo Soviet Friendship College of Pharmacy"
+],
+"kw": [
+"beverages",
+"electrochemical sensor",
+"heavy metal detection",
+"nanomaterial-modified electrodes",
+"matrix effects",
+"analytical performance"
+],
+"tp": [
+"Electrochemical Analysis and Applications",
+"Electrochemistry"
+]
+},
+{
+"id": "10.1016_j.jallcom.2026.192734",
+"t": "Structural and electrochemical studies of alkaline earth metal-doped LaFeO3 for OER activity: Experimental and DFT insights",
+"j": "Journal of Alloys and Compounds",
+"f": [
+"ec-water"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.jallcom.2026.192734",
+"x": "2026-12-03 02:01",
+"au": [
+"Jakkampudi Chandrika",
+"Soumyasree Jena",
+"Arun Chowdhury",
+"Sanjoy Datta",
+"Swadesh Kumar Pratihar",
+"Rajendra Kumar Sharma"
+],
+"a": [
+"National Institute of Technology Rourkela",
+"Raja Ramanna Centre for Advanced Technology"
+],
+"c": [
+"National Institute of Technology Rourkela"
+],
+"kw": [
+"oxygen evolution reaction",
+"perovskite oxides",
+"alkaline earth metal doping",
+"LaFeO3",
+"electrocatalysis",
+"crystal structure"
+],
+"tp": [
+"Electrocatalysts for Energy Conversion",
+"Renewable Energy, Sustainability and the Environment"
+]
+},
+{
+"id": "10.1016_j.molstruc.2026.148251",
+"t": "Advances in Corrosion Inhibition with Schiff Bases and Their Metal Complexes: A Review of Synthesis, Electrochemical Performance, and Computational Modelling",
+"j": "Journal of Molecular Structure",
+"f": [
+"ec-corr"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.molstruc.2026.148251",
+"x": "2026-12-03 02:01",
+"au": [
+"Andleeb Amin",
+"Showkat Ali Ganie",
+"Mazen M. Khaled",
+"Mohamed F. Mady"
+],
+"hb": 1,
+"a": [
+"Qatar University"
+],
+"c": [
+"Qatar University"
+],
+"kw": [
+"corrosion inhibition",
+"Schiff base",
+"metal complexes",
+"computational modelling",
+"electrochemical performance",
+"corrosion inhibitors"
+],
+"tp": [
+"Corrosion Behavior and Inhibition",
+"Materials Chemistry"
+]
+},
+{
+"id": "10.1016_j.colsurfa.2026.142483",
+"t": "Interfacial Engineering of NiO/CuSn(OH)6 Anchored N-CNTs toward Electrochemical Detection of Dopamine and Uric Acid in Serum",
+"j": "Colloids and Surfaces A: Physicochemical and Engineering Aspects",
+"f": [
+"ec-sensor"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.colsurfa.2026.142483",
+"x": "2026-12-03 02:01",
+"au": [
+"Jingjing Li",
+"Dieudonne Tanue Nde",
+"Wang Zhen",
+"Imran Hasan",
+"Oluwaseun Suleimon Adedeji"
+],
+"a": [
+"Zhejiang Provincial People's Hospital",
+"Hangzhou Medical College",
+"Zhejiang University",
+"Yeungnam University",
+"King Saud University"
+],
+"c": [
+"Yeungnam University"
+],
+"kw": [
+"uric acid detection",
+"dopamine detection",
+"interface engineering",
+"nitrogen-doped carbon nanotubes",
+"nickel oxide",
+"electrochemical biosensor"
+],
+"tp": [
+"Electrochemical sensors and biosensors",
+"Analytical Chemistry"
+]
+},
+{
+"id": "10.1016_j.engstruct.2026.124230",
+"t": "Determination of anchorage length for full-length bonded anti-corrosion anchor bolts based on ultrasonic zero-frequency waves",
+"j": "Engineering Structures",
+"f": [
+"ec-corr"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.engstruct.2026.124230",
+"x": "2026-12-03 02:01",
+"au": [
+"Yi Sun",
+"Quanqing Lai",
+"Caibin Xu",
+"Gonglin Wang",
+"Weibin Li",
+"Mingxi Deng"
+],
+"a": [
+"Chongqing University",
+"Xiamen University"
+],
+"c": [
+"Chongqing University"
+],
+"kw": [
+"corrosion protection coatings",
+"anchorage length",
+"group velocity mismatch",
+"propagation distance",
+"ultrasonic attenuation",
+"acoustic attenuation"
+],
+"tp": [
+"Ultrasonics and Acoustic Wave Propagation",
+"Mechanics of Materials"
+]
+},
+{
+"id": "10.1007_s00603-026-06147-x",
+"t": "Multi-scale Dual-Damage Mechanism and Mechanical Deterioration of Sedimentary Limestone Under Acidic Hydrochemical Corrosion",
+"j": "Rock Mechanics and Rock Engineering",
+"f": [
+"ec-corr"
+],
+"d": "2026-11-30",
+"doi": "10.1007/s00603-026-06147-x",
+"x": "2026-12-03 02:01",
+"au": [
+"Chaowei CHEN",
+"Wei Wang",
+"Chao Chen",
+"Lifang Zou",
+"Qizhi Zhu",
+"Huayan Yao"
+],
+"a": [
+"Hohai University",
+"Hefei University of Technology"
+],
+"c": [
+"Hohai University"
+],
+"kw": [
+"reaction kinetics",
+"shear strength degradation",
+"deep underground engineering",
+"strength prediction model",
+"cohesion and friction angle",
+"mechanical deterioration"
+],
+"tp": [
+"Rock Mechanics and Modeling",
+"Mechanics of Materials"
+]
+},
+{
+"id": "10.1016_j.jcsr.2026.110858",
+"t": "Corrosion behaviour and post-corrosion fatigue performance of butt-welded joints with local damage",
+"j": "Journal of Constructional Steel Research",
+"f": [
+"ec-corr"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.jcsr.2026.110858",
+"x": "2026-12-03 02:01",
+"au": [
+"Huiyun Chen",
+"Xinyu Yan",
+"Yuechen Xiong",
+"Lei Huang",
+"Hong Huang",
+"Jiakai Xu"
+],
+"a": [
+"Suzhou University of Science and Technology",
+"East China Jiaotong University",
+"Hebei University of Engineering"
+],
+"c": [
+"East China Jiaotong University"
+],
+"kw": [
+"Q355B steel",
+"fractography",
+"butt welds",
+"high cycle fatigue",
+"artificial seawater",
+"crack propagation"
+],
+"tp": [
+"Structural Integrity and Reliability Analysis",
+"Mechanical Engineering"
+]
+},
+{
+"id": "10.1016_j.jcsr.2026.110859",
+"t": "Material performance and repair potential of WAAM for corrosion-damaged steel tubes",
+"j": "Journal of Constructional Steel Research",
+"f": [
+"ec-corr"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.jcsr.2026.110859",
+"x": "2026-12-03 02:01",
+"au": [
+"Yongjian Guo",
+"Fei Xu",
+"Xuhong Zhou",
+"Zhaoxiong BAI",
+"Yongbo Shao",
+"Yuner Huang"
+],
+"a": [
+"Chongqing University",
+"Xihua University",
+"Hong Kong Polytechnic University"
+],
+"c": [
+"Chongqing University"
+],
+"kw": [
+"wire arc additive manufacturing",
+"Q355 steel",
+"local repair",
+"fracture morphology",
+"tensile properties",
+"anisotropy"
+],
+"tp": [
+"Additive Manufacturing Materials and Processes",
+"Mechanical Engineering"
+]
+},
+{
+"id": "10.1016_j.soildyn.2026.110849",
+"t": "Seismic response prediction of buried pipelines with spatially varying corrosion under strike-slip faulting: A hybrid FEA–ML approach",
+"j": "Soil Dynamics and Earthquake Engineering",
+"f": [
+"ec-corr"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.soildyn.2026.110849",
+"x": "2026-12-03 02:01",
+"au": [
+"Mitra Farhang",
+"Himan Hojat Jalali"
+],
+"a": [
+"The University of Texas at Arlington"
+],
+"c": [
+"The University of Texas at Arlington"
+],
+"kw": [
+"strike-slip faulting",
+"buried steel pipelines",
+"diameter-to-thickness ratio",
+"seismic response",
+"D-optimal design",
+"machine learning surrogate models"
+],
+"tp": [
+"Geotechnical Engineering and Underground Structures",
+"Civil and Structural Engineering"
+]
+},
+{
+"id": "10.1186_s13065-026-01874-2",
+"t": "Experimental and quantum chemical calculations of new quinazolinone derivatives as corrosion inhibitors for carbon steel in a hydrochloric acid environment",
+"j": "BMC Chemistry",
+"f": [
+"ec-corr"
+],
+"d": "2026-11-30",
+"doi": "10.1186/s13065-026-01874-2",
+"x": "2026-12-03 02:01",
+"au": [
+"A. A. Al-Surmi",
+"M. S. Shaaban",
+"Ahmed El‐Mekabaty",
+"A. M. Wahba",
+"A. S. Fouda"
+],
+"hb": 1,
+"a": [
+"Mansoura University",
+"Northern Border University"
+],
+"c": [
+"Mansoura University"
+],
+"kw": [
+"corrosion inhibitors",
+"quinazolinone derivatives",
+"molecular dynamics simulation",
+"adsorption thermodynamics",
+"carbon steel",
+"hydrochloric acid corrosion"
+],
+"tp": [
+"Corrosion Behavior and Inhibition",
+"Materials Chemistry"
+]
+},
+{
+"id": "10.1016_j.intermet.2026.109702",
+"t": "Synergistic effect on enhanced corrosion resistance of NbTaMoW and NbTaMoW+Cr alloys",
+"j": "Intermetallics",
+"f": [
+"ec-corr"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.intermet.2026.109702",
+"x": "2026-12-03 02:01",
+"au": [
+"С. А. Федоров",
+"M. Yu. Skrylnik",
+"Elena V. Ignatieva",
+"Andrey A. Rempel"
+],
+"a": [
+"Ural Branch of the Russian Academy of Sciences",
+"Institute of Metallurgy"
+],
+"c": [
+"Ural Branch of the Russian Academy of Sciences",
+"Institute of Metallurgy"
+],
+"kw": [
+"hydrochloric acid corrosion",
+"refractory high-entropy alloys",
+"corrosion resistance",
+"chromium-rich precipitates",
+"charge transfer resistance",
+"transpassive dissolution"
+],
+"tp": [
+"High Entropy Alloys Studies",
+"Mechanical Engineering"
+]
+},
+{
+"id": "10.1016_j.porgcoat.2026.110779",
+"t": "Regulating the photooxidative activity of ZnO by CeO2 modification for enhanced UV-aging resistance and corrosion protection of epoxy coatings",
+"j": "Progress in Organic Coatings",
+"f": [
+"ec-corr"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.porgcoat.2026.110779",
+"x": "2026-12-03 02:01",
+"au": [
+"Yinzheng Xia",
+"Qiyang Hong",
+"Yuehao Yin",
+"Yiheng Zhou",
+"Yue Li",
+"Qianhong Shen",
+"Hui Yang"
+],
+"a": [
+"Zhejiang University"
+],
+"c": [
+"Zhejiang University"
+],
+"kw": [
+"free radical scavenging",
+"cerium oxide",
+"photocatalytic activity suppression",
+"corrosion protection",
+"UV aging resistance",
+"waterborne epoxy coatings"
+],
+"tp": [
+"Corrosion Behavior and Inhibition",
+"Materials Chemistry"
+]
+},
+{
+"id": "10.1002_adsc.70881",
+"t": "Highly Selective Electrochemical Silylcarboxylation of Aryl Alkenes With CO 2 and Chlorosilanes",
+"j": "Advanced Synthesis &amp; Catalysis",
+"f": [
+"ec-other"
+],
+"d": "2026-11-30",
+"doi": "10.1002/adsc.70881",
+"x": "2026-12-03 02:01",
+"au": [
+"Deyong Yang",
+"Huimin Wang",
+"Dingying Chen",
+"Han Zhou",
+"Lele Wang",
+"Xin Wang",
+"Feng Zhou"
+],
+"hb": 1,
+"a": [
+"East China Normal University",
+"Sichuan University"
+],
+"c": [
+"Sichuan University",
+"East China Normal University"
+],
+"kw": [],
+"tp": [
+"Carbon dioxide utilization in catalysis",
+"Process Chemistry and Technology"
+]
+},
+{
+"id": "10.1109_tgrs.2026.3758414",
+"t": "MFH-Net: The First Modality-Frequency-Hierarchical Progressive Fusion Network for Optical-SAR Multimodal Flood Inundation Extraction",
+"j": "IEEE Transactions on Geoscience and Remote Sensing",
+"f": [
+"flood"
+],
+"d": "2026-11-30",
+"doi": "10.1109/tgrs.2026.3758414",
+"x": "2026-12-03 02:01",
+"au": [
+"Menghao Du",
+"Zhenfeng Shao",
+"Xiongwu Xiao",
+"Jinyang Wang",
+"Wang Qingpeng",
+"Timo Balz",
+"Junsong Yuan",
+"Deren Li"
+],
+"hb": 1,
+"a": [
+"Wuhan University",
+"Peking University",
+"University at Buffalo, State University of New York"
+],
+"kw": [
+"optical imagery",
+"flood mapping",
+"synthetic aperture radar images"
+],
+"tp": [
+"Flood Risk Assessment and Management",
+"Global and Planetary Change"
+]
+},
+{
+"id": "10.1360_csb-2026-1351",
+"t": "Entropy-Driven Synthesis of High-Entropy Spinel Oxides for Efficient Oxygen Evolution Reaction",
+"j": "Chinese Science Bulletin",
+"f": [
+"ec-water"
+],
+"d": "2026-11-30",
+"doi": "10.1360/csb-2026-1351",
+"x": "2026-12-03 02:01",
+"au": [
+"Hantong Qian",
+"Jiankun Yang",
+"Zhiyi Su",
+"Zhengzhong Wu",
+"Hang Lei",
+"叶喜葱",
+"Shichun C. Mu",
+"Xuelin Yang"
+],
+"a": [],
+"kw": [
+"spinel oxides",
+"electrocatalysis",
+"oxygen evolution reaction",
+"high-entropy oxides",
+"oxygen evolution reaction catalysts"
+],
+"tp": [
+"Electrocatalysts for Energy Conversion",
+"Renewable Energy, Sustainability and the Environment"
+]
+},
+{
+"id": "10.1016_j.jallcom.2026.192804",
+"t": "Interface-directed electronic reconstruction in LaNiO3@FeOOH heterostructures for accelerated oxygen evolution reaction",
+"j": "Journal of Alloys and Compounds",
+"f": [
+"ec-water"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.jallcom.2026.192804",
+"x": "2026-12-03 02:01",
+"au": [
+"Yao Wang",
+"Junjie Qiu",
+"Xingwei Shi",
+"Songlin Zhao",
+"Aibing Chen"
+],
+"a": [
+"Hebei University of Science and Technology",
+"Institute of Process Engineering"
+],
+"c": [
+"Institute of Process Engineering",
+"Hebei University of Science and Technology"
+],
+"kw": [
+"iron oxyhydroxide",
+"oxygen evolution reaction",
+"perovskite electrocatalysts",
+"water electrolysis",
+"LaNiO3",
+"heterostructures"
+],
+"tp": [
+"Electrocatalysts for Energy Conversion",
+"Renewable Energy, Sustainability and the Environment"
+]
+},
+{
+"id": "10.1002_adom.72120",
+"t": "Optically Engineered ITO/AgPdCu/ITO Reflective Electrodes With Environmental Durability for Top‐Emitting Perovskite Light‐Emitting Diodes",
+"j": "Advanced Optical Materials",
+"f": [
+"ec-other"
+],
+"d": "2026-11-30",
+"doi": "10.1002/adom.72120",
+"x": "2026-12-03 02:01",
+"au": [
+"Shaozheng Chen",
+"So Mang Park",
+"Hyun‐Jung Jung",
+"Jihun Kim",
+"Eui Dae Jung",
+"Bo Ram Lee",
+"Han‐Ki Kim"
+],
+"hb": 1,
+"a": [
+"Sungkyunkwan University"
+],
+"c": [
+"Sungkyunkwan University"
+],
+"kw": [
+"top-emitting OLEDs",
+"flexible optoelectronics",
+"sheet resistance",
+"optical microcavities",
+"microdisplays",
+"mechanical durability"
+],
+"tp": [
+"Perovskite Materials and Applications",
+"Electrical and Electronic Engineering"
+]
+},
+{
+"id": "10.1038_s41566-026-02047-2",
+"t": "Perovskite photovoltaic technologies in China enter an industrial stress-test phase",
+"j": "Nature Photonics",
+"f": [
+"psc-stab",
+"psc-module"
+],
+"d": "2026-11-30",
+"doi": "10.1038/s41566-026-02047-2",
+"x": "2026-12-03 02:01",
+"au": [
+"Junbo Gong",
+"Yi‐Bing Cheng"
+],
+"a": [
+"Foshan University",
+"Ji Hua Laboratory",
+"Wuhan University of Technology",
+"State Key Laboratory of Advanced Technology For Materials Synthesis and Processing"
+],
+"c": [
+"Foshan University",
+"Wuhan University of Technology",
+"Ji Hua Laboratory",
+"State Key Laboratory of Advanced Technology For Materials Synthesis and Processing"
+],
+"kw": [
+"perovskite solar cells",
+"perovskite solar modules",
+"cost",
+"system reliability",
+"device stability",
+"scalable fabrication"
+],
+"tp": [
+"Perovskite Materials and Applications",
+"Electrical and Electronic Engineering"
+]
+},
+{
+"id": "10.1016_j.apsusc.2026.169040",
+"t": "Tuning bulk charge transport and interfacial passivation in sputtered SnO2 films through an oxygen-engineered bilayer design for perovskite solar cells",
+"j": "Applied Surface Science",
+"f": [
+"psc-int"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.apsusc.2026.169040",
+"x": "2026-12-03 02:01",
+"au": [
+"Abhinav Kumar Singh",
+"Aeshah A. Almushawwah",
+"Hissah Alghathami",
+"Matthew W. Bilton",
+"Mounib Bahri",
+"Qian Chen",
+"Nigel D. Browning",
+"Jonathan Douglas Major",
+"Laurie J. Phillips",
+"Amanda J. Hughes"
+],
+"a": [
+"University of Liverpool",
+"Shaqra University"
+],
+"c": [
+"University of Liverpool"
+],
+"kw": [
+"perovskite solar cells",
+"interfacial passivation",
+"series resistance",
+"oxygen partial pressure",
+"electron transport layer",
+"sputtering"
+],
+"tp": [
+"Perovskite Materials and Applications",
+"Electrical and Electronic Engineering"
+]
+},
+{
+"id": "10.1016_j.enbuild.2026.118620",
+"t": "A unit incremental analysis method considering marginal benefit for sizing photovoltaic and battery energy storage systems in buildings",
+"j": "Energy and Buildings",
+"f": [
+"ec-other"
+],
+"d": "2026-11-30",
+"doi": "10.1016/j.enbuild.2026.118620",
+"x": "2026-12-03 02:01",
+"au": [
+"Zhihua Chen",
+"Xiaohua Liu",
+"Tao Zhang",
+"Xiaochen Liu",
+"Ting Lai"
+],
+"a": [
+"Tsinghua University"
+],
+"c": [
+"Tsinghua University"
+],
+"kw": [
+"photovoltaic system sizing",
+"marginal benefit",
+"linear programming comparison",
+"computational efficiency",
+"electricity prices"
+],
+"tp": [
+"Smart Grid Energy Management",
+"Electrical and Electronic Engineering"
+]
+},
+{
+"id": "10.1002_smtd.71252",
+"t": "Heteroatom‐Driven Structural Modulation and Interfacial Engineering of Carbon Nanostructures for Kinetic‐Matched, Ultra‐Long‐Life All‐Carbon Lithium‐Ion Capacitors",
+"j": "Small Methods",
+"f": [
+"ec-sc"
+],
+"d": "2026-11-29",
+"doi": "10.1002/smtd.71252",
+"x": "2026-12-03 02:01",
+"au": [
+"Rudransh Dev",
+"Himanshu Gupta",
+"Muruganandham Hariram",
+"Shishir Kumar Pandey",
+"Dhananjay Moharana",
+"T. Balaganapathi",
+"Dinesh Kumar Shukla",
+"Manoj Kumar",
+"Vaibhav Kulshrestha",
+"Prashanth Wilfred Menezes",
+"Debasish Sarkar"
+],
+"hb": 1,
+"a": [
+"Malaviya National Institute of Technology Jaipur",
+"Thapar Institute of Engineering & Technology",
+"Synergy University Dubai",
+"Birla Institute of Technology and Science - Hyderabad Campus",
+"Birla Institute of Technology and Science, Pilani - Dubai Campus",
+"UGC DAE Consortium for Scientific Research",
+"Central Salt and Marine Chemicals Research Institute",
+"University of Southern Queensland"
+],
+"c": [
+"Synergy University Dubai",
+"Birla Institute of Technology and Science - Hyderabad Campus",
+"Birla Institute of Technology and Science, Pilani - Dubai Campus"
+],
+"kw": [
+"lithium-ion capacitors",
+"heteroatom doping",
+"energy density",
+"pseudocapacitive charge storage",
+"Li+ adsorption",
+"nitrogen doping"
+],
+"tp": [
+"Supercapacitor Materials and Fabrication",
+"Electronic, Optical and Magnetic Materials"
+]
+},
+{
+"id": "10.1002_cjoc.70873",
+"t": "Lithium Bond Chemistry in Rechargeable Batteries",
+"j": "Chinese Journal of Chemistry",
+"f": [
+"ec-li"
+],
+"d": "2026-11-29",
+"doi": "10.1002/cjoc.70873",
+"x": "2026-12-03 02:01",
+"au": [
+"Xi‐Yao Li",
+"Shu‐Yu Sun",
+"Xiang Chen",
+"Qiang Zhang"
+],
+"hb": 1,
+"a": [
+"State Key Laboratory of Chemical Engineering",
+"Tsinghua University"
+],
+"c": [
+"State Key Laboratory of Chemical Engineering",
+"Tsinghua University"
+],
+"kw": [
+"electron localization",
+"operando characterization",
+"concentrated electrolytes",
+"electrode-electrolyte interface",
+"rechargeable lithium batteries",
+"electrolyte design"
+],
+"tp": [
+"Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
+"Electrical and Electronic Engineering"
+]
+},
+{
+"id": "10.1002_smtd.71266",
+"t": "Pre‐Oxidative Crosslinking Beyond Softening Point Enables Pitch‐Derived Hard Carbon for Sodium Storage",
+"j": "Small Methods",
+"f": [
+"ec-beyond"
+],
+"d": "2026-11-29",
+"doi": "10.1002/smtd.71266",
+"x": "2026-12-03 02:01",
+"au": [
+"Guodong Zhang",
+"Yaxin Chen",
+"Liluo Shi",
+"Zhe Cui",
+"Xia Qiu",
+"Ru Wang",
+"Yirong Wang",
+"Lei Zhu",
+"Rui Zhou",
+"Zhijian Wang",
+"Liang Dong",
+"Quanchao Zhuang"
+],
+"an": 13,
+"hb": 1,
+"a": [
+"China University of Mining and Technology",
+"Xuzhou University of Technology"
+],
+"c": [
+"China University of Mining and Technology"
+],
+"kw": [
+"softening point",
+"oxidative cross-linking",
+"sodium-ion batteries",
+"pre-oxidation",
+"hard carbon anode",
+"sodium storage capacity"
+],
+"tp": [
+"Lithium- and Sodium-Ion Battery Electrodes",
+"Electrical and Electronic Engineering"
+]
+},
+{
+"id": "10.1016_j.ijthermalsci.2026.111527",
+"t": "Machine learning-assisted optimization of Hilbert-fin enhanced phase change material thermal management systems for lithium-ion batteries",
+"j": "International Journal of Thermal Sciences",
+"f": [
+"ec-li"
+],
+"d": "2026-11-28",
+"doi": "10.1016/j.ijthermalsci.2026.111527",
+"x": "2026-12-03 02:01",
+"au": [
+"Zihang Li",
+"Xueyang Shen",
+"Shuai Kuang",
+"Zhaoyang Feng"
+],
+"a": [
+"Nanjing University of Posts and Telecommunications"
+],
+"c": [
+"Nanjing University of Posts and Telecommunications"
+],
+"kw": [
+"Latin hypercube sampling",
+"lithium-ion battery thermal management",
+"channel width optimization",
+"Sobol sensitivity analysis",
+"battery temperature uniformity",
+"prismatic cells"
+],
+"tp": [
+"Battery Modeling and Management",
+"Automotive Engineering"
+]
+},
+{
+"id": "10.1021_jacsau.6c01414",
+"t": "Single-Ion Conductive Liquid Electrolytes Enabled by Ionic Covalent Organic Framework Additives for Stable Lithium Metal Batteries",
+"j": "JACS Au",
+"f": [
+"ec-li"
+],
+"d": "2026-11-28",
+"doi": "10.1021/jacsau.6c01414",
+"x": "2026-12-03 02:01",
+"au": [
+"Jun Huang",
+"Chen Li",
+"Hongting Du",
+"Muhua Gu",
+"Huaijiao Wang",
+"Yue Wang",
+"Xunsi Wang",
+"Hang Luo",
+"Haoran Deng",
+"Jiaqiang Huang",
+"Yoonseob Kim"
+],
+"hb": 1,
+"a": [
+"Hong Kong University of Science and Technology",
+"The Hong Kong University of Science and Technology (Guangzhou)",
+"Ningbo University"
+],
+"c": [
+"Hong Kong University of Science and Technology",
+"The Hong Kong University of Science and Technology (Guangzhou)"
+],
+"kw": [
+"lithium metal batteries",
+"ionic covalent organic frameworks",
+"electrolyte additives",
+"solvent reorganization",
+"lithium transference number",
+"dendrite suppression"
+],
+"tp": [
+"Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
+"Electrical and Electronic Engineering"
+]
+},
+{
+"id": "10.1016_j.polymdegradstab.2026.112621",
+"t": "Hydrogen-bonded PA-TA supramolecular network anchoring CoFeNi-PBA for synergistic flame retardancy and char formation: A photothermally enhanced polyurethane sponge for oil-water separation",
+"j": "Polymer Degradation and Stability",
+"f": [
+"oil-water"
+],
+"d": "2026-11-28",
+"doi": "10.1016/j.polymdegradstab.2026.112621",
+"x": "2026-12-03 02:01",
+"au": [
+"Kailiang Huang",
+"Yuling Wang",
+"Liqiang Xu",
+"Ruiting Shen",
+"Wenzhuo Qiu",
+"Chuanmei Jiao",
+"Chen Xilei"
+],
+"a": [
+"Qingdao University of Science and Technology"
+],
+"c": [
+"Qingdao University of Science and Technology"
+],
+"kw": [
+"flame retardancy",
+"polyurethane sponge",
+"oil-water separation",
+"polydimethylsiloxane encapsulation",
+"photothermal conversion",
+"hydrogen bonding"
+],
+"tp": [
+"Flame retardant materials and properties",
+"Polymers and Plastics"
+]
+},
+{
+"id": "10.1002_rar2.70710",
+"t": "Tailoring Local Electronic and Spatial Structure for Li‐Rich Mn‐Based Layered Cathodes With Superior Voltage and Capacity Stability",
+"j": "Rare Metals",
+"f": [
+"ec-li"
+],
+"d": "2026-11-28",
+"doi": "10.1002/rar2.70710",
+"x": "2026-12-03 02:01",
+"au": [
+"Xuanhe Yang",
+"Zejia Zhang",
+"Jiaxu Luo",
+"Xiaola Li",
+"Jiajia Hu",
+"Songlin Zhang",
+"Chun Wang",
+"Yuan Xiao",
+"Dong Luo",
+"Lanhua Yi",
+"Jianming Fan"
+],
+"hb": 1,
+"a": [
+"Hunan University of Science and Technology",
+"Guangdong University of Technology",
+"Xiangtan University",
+"City University of Hong Kong",
+"Longyan University"
+],
+"c": [
+"Hunan University of Science and Technology",
+"Guangdong University of Technology",
+"Xiangtan University",
+"City University of Hong Kong"
+],
+"kw": [
+"capacity retention",
+"sulfur doping",
+"lattice oxygen stability",
+"transition metal migration",
+"cathode materials",
+"voltage decay"
+],
+"tp": [
+"Lithium- and Sodium-Ion Battery Electrodes",
+"Electrical and Electronic Engineering"
+]
+},
+{
+"id": "10.1016_j.ijthermalsci.2026.111537",
+"t": "From single cell to stack: A cross-scale multi-physics coupling model for accelerated multi-field prediction and optimization of solid oxide cell stacks",
+"j": "International Journal of Thermal Sciences",
+"f": [
+"ec-fc"
+],
+"d": "2026-11-28",
+"doi": "10.1016/j.ijthermalsci.2026.111537",
+"x": "2026-12-03 02:01",
+"au": [
+"Junhua Fan",
+"Jixin Shi",
+"Yuqing Wang",
+"Yixiang Shi"
+],
+"a": [
+"Beijing Institute of Technology",
+"Tsinghua University"
+],
+"c": [
+"Beijing Institute of Technology"
+],
+"kw": [
+"temperature uniformity",
+"solid oxide fuel cell stack",
+"flow uniformity"
+],
+"tp": [
+"Advancements in Solid Oxide Fuel Cells",
+"Materials Chemistry"
+]
+},
+{
+"id": "10.1016_j.colsurfa.2026.142475",
+"t": "Temperature- and Salt-Resistant Biomass-Based Corrosion Inhibitor: Synthesis and Corrosion Inhibition Performance in Oilfield Water",
+"j": "Colloids and Surfaces A: Physicochemical and Engineering Aspects",
+"f": [
+"ec-corr"
+],
+"d": "2026-11-28",
+"doi": "10.1016/j.colsurfa.2026.142475",
+"x": "2026-12-03 02:01",
+"au": [
+"Ze Wu",
+"Yu Zhang",
+"Guoxiang Li",
+"Kun Zhai",
+"Mengya Xing",
+"Jingjie Zeng",
+"Shizhu Yang",
+"Qing Rong",
+"Ruisen Wang"
+],
+"a": [
+"Hubei University for Nationalities"
+],
+"c": [
+"Hubei University for Nationalities"
+],
+"kw": [
+"graft copolymers",
+"sodium lignosulfonate",
+"corrosion inhibitors",
+"quaternary ammonium compounds",
+"1-vinylimidazole",
+"wellbore corrosion"
+],
+"tp": [
+"Corrosion Behavior and Inhibition",
+"Materials Chemistry"
+]
+},
+{
+"id": "10.1016_j.jcsr.2026.110854",
+"t": "Repair material effects on high-cycle fatigue of laser-cladding-repaired corrosion-damaged steel plates",
+"j": "Journal of Constructional Steel Research",
+"f": [
+"ec-corr"
+],
+"d": "2026-11-28",
+"doi": "10.1016/j.jcsr.2026.110854",
+"x": "2026-12-03 02:01",
+"au": [
+"Xiang Zhang",
+"Xun Sun",
+"Junyu Cheng",
+"Lichu Zhou",
+"Chun-Lin Wang"
+],
+"a": [
+"Southeast University",
+"Jiangsu Key Laboratory for Advanced Metallic Materials"
+],
+"c": [
+"Southeast University"
+],
+"kw": [
+"17-4PH stainless steel",
+"Q355B steel",
+"316L stainless steel",
+"high cycle fatigue",
+"fatigue crack initiation",
+"metallurgical bonding"
+],
+"tp": [
+"Fatigue and fracture mechanics",
+"Mechanics of Materials"
+]
+},
+{
+"id": "10.1016_j.apsusc.2026.169090",
+"t": "Mechanisms of competitive Cl⁻/H2O passivation at the amorphous carbon tribo-corrosion interface based on multi-scale simulation",
+"j": "Applied Surface Science",
+"f": [
+"ec-corr"
+],
+"d": "2026-11-28",
+"doi": "10.1016/j.apsusc.2026.169090",
+"x": "2026-12-03 02:01",
+"au": [
+"Naizhou Du",
+"Xinlin Zhao",
+"Yongxin Wang",
+"旭兵 魏",
+"Meng Cheng",
+"An Yan",
+"LU Shiqi",
+"Kwang‐Ryeol Lee",
+"Hongwei Zhang",
+"Xiaowei Li"
+],
+"a": [
+"China University of Mining and Technology",
+"Chinese Academy of Sciences",
+"Ningbo Institute of Industrial Technology",
+"State Key Laboratory of Advanced Marine Materials",
+"Korea Institute of Science and Technology"
+],
+"c": [
+"Chinese Academy of Sciences",
+"Ningbo Institute of Industrial Technology",
+"State Key Laboratory of Advanced Marine Materials",
+"China University of Mining and Technology"
+],
+"kw": [
+"tribocorrosion",
+"amorphous carbon films",
+"friction coefficient",
+"contact pressure",
+"water dissociation",
+"deep-sea environment"
+],
+"tp": [
+"Force Microscopy Techniques and Applications",
+"Atomic and Molecular Physics, and Optics"
+]
+},
+{
+"id": "10.1016_j.jallcom.2026.192763",
+"t": "Dual role of Mo on corrosion stability and corrosion kinetics of pack-borided AlCoCrFeNi-based high-entropy alloys",
+"j": "Journal of Alloys and Compounds",
+"f": [
+"ec-corr"
+],
+"d": "2026-11-28",
+"doi": "10.1016/j.jallcom.2026.192763",
+"x": "2026-12-03 02:01",
+"au": [
+"İbrahim Çalış",
+"Azmi Erdoğan",
+"Sefa Emre Sünbül",
+"Kürşat İçin",
+"Mustafa Sabri Gök",
+"Ali Günen"
+],
+"a": [
+"Bartin University",
+"Karadeniz Technical University",
+"Gaziantep University",
+"İskenderun Technical University"
+],
+"c": [
+"Bartin University"
+],
+"kw": [
+"corrosion kinetics",
+"molybdenum addition",
+"electrochemical impedance",
+"pack boriding",
+"AlCoCrFeNi high-entropy alloy",
+"corrosion potential"
+],
+"tp": [
+"High Entropy Alloys Studies",
+"Mechanical Engineering"
+]
+},
+{
+"id": "10.1016_j.porgcoat.2026.110773",
+"t": "Electropolymerized poly(indole-co-pyrrole)/ZnO nanocomposite coatings for enhanced corrosion protection of mild steel in 1 M HCl",
+"j": "Progress in Organic Coatings",
+"f": [
+"ec-corr"
+],
+"d": "2026-11-28",
+"doi": "10.1016/j.porgcoat.2026.110773",
+"x": "2026-12-03 02:01",
+"au": [
+"Nadjah Melaim",
+"Djazia Chalal",
+"Ahmed Madani",
+"Mahmut Özacar",
+"Raish Mohammad",
+"Hyun-Jo Ahn",
+"Byong-Hun Jeon",
+"Yacine Benguerba"
+],
+"a": [
+"University Ferhat Abbas of Setif",
+"Sakarya University",
+"King Saud University",
+"Hanyang University"
+],
+"c": [
+"University Ferhat Abbas of Setif",
+"Hanyang University"
+],
+"kw": [
+"electropolymerization",
+"corrosion protection",
+"hydrochloric acid",
+"charge transfer resistance",
+"wurtzite ZnO",
+"mild steel"
+],
+"tp": [
+"Corrosion Behavior and Inhibition",
+"Materials Chemistry"
+]
+},
+{
+"id": "10.3390_rs18234115",
+"t": "Integrating EO/GIS Suitability and Flood Dynamics for Nature-Based Solutions Siting: A Flood Digital Twin Application",
+"j": "Remote Sensing",
+"f": [
+"flood"
+],
+"d": "2026-11-28",
+"doi": "10.3390/rs18234115",
+"x": "2026-12-03 02:01",
+"au": [
+"Ganos Aristotelis-Ilias",
+"Ierotheos Zacharias",
+"Athanasios P. Chassiakos",
+"Olympia Ageli"
+],
+"hb": 1,
+"a": [
+"University of Patras"
+],
+"c": [
+"University of Patras"
+],
+"kw": [
+"nature-based solutions",
+"flood control",
+"site suitability",
+"flood dynamics",
+"portfolio optimization",
+"spatial planning"
+],
+"tp": [
+"Flood Risk Assessment and Management",
+"Global and Planetary Change"
+]
+},
+{
+"id": "10.3390_rs18234116",
+"t": "Vertical Accuracy of Global DEMs in the Pantanal Floodplain and Implications for Flood Inundation Modelling",
+"j": "Remote Sensing",
+"f": [
+"flood"
+],
+"d": "2026-11-28",
+"doi": "10.3390/rs18234116",
+"x": "2026-12-03 02:01",
+"au": [
+"Larisse Rodrigues de Jesus",
+"Rejane Ennes Cicerelli",
+"Guilherme Gomes Pessoa",
+"Leonardo Zandonadi Moura",
+"Nadja Gomes Machado",
+"Edson Eyji Sano",
+"Tati de Almeida"
+],
+"hb": 1,
+"a": [
+"Universidade de Brasília",
+"Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso",
+"Embrapa Cerrados"
+],
+"kw": [
+"flood inundation modeling",
+"vertical accuracy",
+"tropical wetlands",
+"HEC-RAS",
+"digital elevation model",
+"ground control points"
+],
+"tp": [
+"Flood Risk Assessment and Management",
+"Global and Planetary Change"
+]
+},
+{
+"id": "10.1016_j.applthermaleng.2026.134234",
+"t": "A coaxial bypass ejector for enhanced hydrogen recirculation over a wide PEMFC operating range: Surrogate-assisted multi-objective optimization",
+"j": "Applied Thermal Engineering",
+"f": [
+"ec-fc"
+],
+"d": "2026-11-27",
+"doi": "10.1016/j.applthermaleng.2026.134234",
+"x": "2026-12-03 02:01",
+"au": [
+"Seungmin Lee",
+"Jaesung Hwang",
+"Jaiyoung Ryu"
+],
+"a": [
+"Korea University"
+],
+"c": [
+"Korea University"
+],
+"kw": [
+"entropy production",
+"hydrogen recirculation",
+"proton exchange membrane fuel cells",
+"NSGA-II multi-objective optimization",
+"ejector design optimization",
+"SHAP feature attribution"
+],
+"tp": [
+"Fuel Cells and Related Materials",
+"Electrical and Electronic Engineering"
+]
+},
+{
+"id": "10.1016_j.jtice.2026.107097",
+"t": "Confined synthesis of Mo2C/MoO2 heterojunctions within two-dimensional channels of natural montmorillonite for efficient hydrogen evolution",
+"j": "Journal of the Taiwan Institute of Chemical Engineers",
+"f": [
+"ec-water"
+],
+"d": "2026-11-27",
+"doi": "10.1016/j.jtice.2026.107097",
+"x": "2026-12-03 02:01",
+"au": [
+"Ruofan Gu",
+"Kefeng Zhang",
+"Han Lu",
+"Xishang Zhang",
+"Xiaorong Chu",
+"Weisen Huang",
+"Guangyan Tian"
+],
+"a": [
+"Hebei University of Technology"
+],
+"c": [
+"Hebei University of Technology"
+],
+"kw": [
+"hydrogen evolution reaction",
+"confined pyrolysis",
+"nanoconfinement",
+"catalyst stability",
+"heterointerface engineering",
+"electrocatalysts"
+],
+"tp": [
+"Electrocatalysts for Energy Conversion",
+"Renewable Energy, Sustainability and the Environment"
+]
+},
+{
+"id": "10.1016_j.mtchem.2026.104213",
+"t": "Mimosa-inspired polysaccharide binder enabled stress-dissipative SiO anodes by a reconfigurable dual hydrogen-bond network",
+"j": "Materials Today Chemistry",
+"f": [
+"ec-li"
+],
+"d": "2026-11-27",
+"doi": "10.1016/j.mtchem.2026.104213",
+"x": "2026-12-03 02:01",
+"au": [
+"Haozhe Liu",
+"Rui Sheng",
+"Weihua Wang",
+"Wenyi Li",
+"Wei Wang",
+"Yudai Huang",
+"Zhouliang Tan"
+],
+"a": [
+"Xinjiang University"
+],
+"c": [
+"Xinjiang University"
+],
+"kw": [
+"cassava starch",
+"polysaccharide binders",
+"volume expansion",
+"hydrogen bond network",
+"EDTA",
+"lithium-ion batteries"
+],
+"tp": [
+"Lithium- and Sodium-Ion Battery Electrodes",
+"Electrical and Electronic Engineering"
+]
+},
+{
+"id": "10.1039_d6sc06662c",
+"t": "Advanced sintering technology for oxide solid-state electrolytes",
+"j": "Chemical Science",
+"f": [
+"ec-ss"
+],
+"d": "2026-11-27",
+"doi": "10.1039/d6sc06662c",
+"x": "2026-12-03 02:01",
+"au": [
+"Wenjun Zhu",
+"Yuwen Fang",
+"Jianmin Luo",
+"Qi Liu",
+"Guanrong Wu",
+"Jiajun Li",
+"Huadong Yuan",
+"Xinyong Tao"
+],
+"hb": 1,
+"a": [
+"Jingdezhen Ceramic Institute",
+"City University of Hong Kong",
+"Zhejiang University of Technology"
+],
+"c": [
+"Jingdezhen Ceramic Institute",
+"City University of Hong Kong",
+"Zhejiang University of Technology"
+],
+"kw": [
+"flash sintering",
+"spark plasma sintering",
+"ultrafast high-temperature sintering",
+"microwave sintering",
+"ionic conductivity",
+"all-solid-state batteries"
+],
+"tp": [
+"Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
+"Electrical and Electronic Engineering"
+]
+},
+{
+"id": "10.1016_j.ijheatmasstransfer.2026.129953",
+"t": "Graph neural network based real-time prediction of temperature fields in thermal batteries for hybrid electric vehicle exhaust heat recovery",
+"j": "International Journal of Heat and Mass Transfer",
+"f": [
+"ec-other"
+],
+"d": "2026-11-27",
+"doi": "10.1016/j.ijheatmasstransfer.2026.129953",
+"x": "2026-12-03 02:01",
+"au": [
+"Bo Zhu",
+"Yunhao Li",
+"Yi Zhang",
+"Jiaqing Li",
+"Zexing Wang",
+"Jiong Zhang"
+],
+"a": [
+"Hefei University of Technology",
+"Tsinghua University"
+],
+"c": [
+"Hefei University of Technology"
+],
+"kw": [
+"hybrid electric vehicles",
+"phase change materials",
+"graph neural networks",
+"exhaust heat recovery",
+"transfer learning",
+"automotive waste heat recovery"
+],
+"tp": [
+"Model Reduction and Neural Networks",
+"Statistical and Nonlinear Physics"
+]
+},
+{
+"id": "10.1016_j.ccr.2026.218808",
+"t": "Electronic structure regulation strategy of non-noble electrocatalysts for metal-air batteries: Mechanism, metrics and optimization routes",
+"j": "Coordination Chemistry Reviews",
+"f": [
+"ec-lis",
+"ec-water"
+],
+"d": "2026-11-27",
+"doi": "10.1016/j.ccr.2026.218808",
+"x": "2026-12-03 02:01",
+"au": [
+"Hanyu Zhang",
+"Zheng Xu",
+"Suqin Wu",
+"Daijie Deng",
+"Wei Zhang",
+"Daoliang Chen",
+"Erjin Zhang",
+"Henan Li",
+"Li Xu"
+],
+"a": [
+"Jiangsu University",
+"Chongqing University of Arts and Sciences"
+],
+"c": [
+"Chongqing University of Arts and Sciences",
+"Jiangsu University"
+],
+"kw": [
+"oxygen evolution reaction",
+"heterojunction",
+"single-atom catalysts",
+"d-band center",
+"electronic structure engineering",
+"non-noble metal electrocatalysts"
+],
+"tp": [
+"Electrocatalysts for Energy Conversion",
+"Renewable Energy, Sustainability and the Environment"
+]
+},
+{
+"id": "10.1002_cssc.71264",
+"t": "Heteroatom‐Modulated Electrocatalysts for Sustainable Nitrate‐to‐Ammonia Conversion",
+"j": "ChemSusChem",
+"f": [
+"ec-n"
+],
+"d": "2026-11-27",
+"doi": "10.1002/cssc.71264",
+"x": "2026-12-03 02:01",
+"au": [
+"Chong Ma",
+"Qing Zhang",
+"Tian Song",
+"Jinse Chen",
+"Jingjing Lv",
+"Shun Wang",
+"Huile Jin",
+"Hailong Zhang",
+"Zhengjun Wang"
+],
+"hb": 1,
+"a": [
+"Wenzhou University",
+"State Key Laboratory of Clean Energy Utilization",
+"Zhejiang University",
+"Lishui University",
+"State Key Laboratory for Advanced Metals and Materials",
+"University of Science and Technology Beijing"
+],
+"c": [
+"Wenzhou University",
+"State Key Laboratory of Clean Energy Utilization",
+"Zhejiang University",
+"Lishui University"
+],
+"kw": [
+"heteroatom doping",
+"electrochemical nitrate reduction",
+"nitrogenous wastewater treatment",
+"intermediate adsorption",
+"ammonia synthesis",
+"co-doping"
+],
+"tp": [
+"Ammonia Synthesis and Nitrogen Reduction",
+"Catalysis"
+]
+},
+{
+"id": "10.1016_j.cemconcomp.2026.106915",
+"t": "Unlocking high energy density in rechargeable cement-based batteries via coating-engineered low-tortuosity pore networks",
+"j": "Cement and Concrete Composites",
+"f": [
+"ec-other"
+],
+"d": "2026-11-27",
+"doi": "10.1016/j.cemconcomp.2026.106915",
+"x": "2026-12-03 02:01",
+"au": [
+"Caiyu Zhao",
+"Justin Prabowo",
+"Fulin Qu",
+"Yijian Miao",
+"Yucheng Fan",
+"Wenkui Dong",
+"Jiacheng Wu",
+"Yuhan Huang",
+"Yuan Chen",
+"Wengui Li"
+],
+"hb": 1,
+"a": [
+"UNSW Sydney",
+"The University of Sydney",
+"Nanyang Technological University",
+"University of Technology Sydney"
+],
+"c": [
+"Nanyang Technological University",
+"UNSW Sydney",
+"The University of Sydney"
+],
+"kw": [
+"ionic conductivity",
+"polyvinyl alcohol coating",
+"smart infrastructure",
+"pore tortuosity",
+"structural energy storage",
+"energy density"
+],
+"tp": [
+"Smart Materials for Construction",
+"Civil and Structural Engineering"
+]
+},
+{
+"id": "10.1039_d6sc06524d",
+"t": "Cr-doped SrTiO 3 : an earth-abundant photocathode for solar light-driven water splitting",
+"j": "Chemical Science",
+"f": [
+"ec-water"
+],
+"d": "2026-11-27",
+"doi": "10.1039/d6sc06524d",
+"x": "2026-12-03 02:01",
+"au": [
+"Ke Shi",
+"Changquan Zhao",
+"Haifeng Wang",
+"Meng Liu",
+"Jifang Zhang",
+"Chengzhuo Li",
+"Zihao Zhang",
+"Yimin Ye",
+"Xiaowei Tao",
+"Yulian He",
+"Guijun Ma"
+],
+"hb": 1,
+"a": [
+"ShanghaiTech University",
+"Shanghai Jiao Tong University"
+],
+"c": [
+"Shanghai Jiao Tong University",
+"ShanghaiTech University"
+],
+"kw": [
+"photoelectrochemical water splitting",
+"Faradaic efficiency",
+"photocathodes",
+"BiVO4 photoanode",
+"symbolic regression",
+"turn-on voltage"
+],
+"tp": [
+"Advanced Photocatalysis Techniques",
+"Renewable Energy, Sustainability and the Environment"
+]
+},
+{
+"id": "10.1007_s40843-026-4344-5",
+"t": "Germanium-based key materials for potassium-ion batteries: storage mechanisms, performance enhancement, and advanced design strategies",
+"j": "Science China Materials",
+"f": [
+"ec-li",
+"ec-ss",
+"ec-beyond"
+],
+"d": "2026-11-26",
+"doi": "10.1007/s40843-026-4344-5",
+"x": "2026-12-03 02:01",
+"au": [
+"Jingxian Yu",
+"Fanglan Mo",
+"Hongyan Li"
+],
+"a": [
+"Jinan University"
+],
+"c": [
+"Jinan University"
+],
+"kw": [
+"cycling stability",
+"potassium-ion batteries",
+"electrolyte modification",
+"interface engineering",
+"germanium chalcogenides",
+"solid electrolyte interphase"
+],
+"tp": [
+"Lithium- and Sodium-Ion Battery Electrodes",
+"Electrical and Electronic Engineering"
+]
+},
 {
 "id": "10.1016_j.memsci.2026.126486",
 "t": "Salinity-dependent calcium carbonate crystallization governs scaling behavior and performance in membrane distillation",
@@ -27459,1363 +31414,6 @@
 "Electrical and Electronic Engineering"
 ],
 "tz": "flux辅助合成单晶层状氧化物正极用于循环稳定和空气稳定的钠离子电池"
-},
-{
-"id": "10.1016_j.memsci.2026.126461",
-"t": "Swelling of interfacial polymerisation based selective layers of low-salt-rejection reverse osmosis, reverse osmosis and nanofiltration membranes in NaCl solutions with concentrations up to saturation",
-"j": "Journal of Membrane Science",
-"f": [
-"pa-nf",
-"ro-fo"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.memsci.2026.126461",
-"x": "2026-11-25 18:26",
-"tz": "低盐排斥反渗透、反渗透和纳滤界面聚合选择性层在饱和NaCl溶液中的膨胀行为"
-},
-{
-"id": "10.1016_j.memsci.2026.126463",
-"t": "Regulation of Spatial and Chemical Microenvironments in MOF Sub-nano Channels for Enhanced Ion Sieving Performance",
-"j": "Journal of Membrane Science",
-"f": [
-"osmotic-energy"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.memsci.2026.126463",
-"x": "2026-11-25 18:26",
-"tz": "MOF 子纳米通道中空间与化学微环境的调控以提高离子筛分性能"
-},
-{
-"id": "10.1016_j.memsci.2026.126465",
-"t": "Antioxidant Poly(aryl-piperidine) Membranes Containing Diphenyl Sulfide Units for Durable, High-Power High-Temperature Proton Exchange Membrane Fuel Cells",
-"j": "Journal of Membrane Science",
-"f": [
-"ec-fc"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.memsci.2026.126465",
-"x": "2026-11-25 18:26",
-"tz": "含有二苯硫醚单元的抗氧化聚(芳基哌啶)膜在高温高功率质子交换膜燃料电池中的应用"
-},
-{
-"id": "10.1016_j.memsci.2026.126467",
-"t": "Lignin-Regulated Interfacial Polymerization for Photocatalytic Membranes",
-"j": "Journal of Membrane Science",
-"f": [
-"cat-mem"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.memsci.2026.126467",
-"x": "2026-11-25 18:26",
-"tz": "木质素调控界面聚合制备光催化膜"
-},
-{
-"id": "10.1016_j.desal.2026.121082",
-"t": "Selectivity at a price: Flux and water loss in the stripping of dilute alcohols by membrane distillation",
-"j": "Desalination",
-"f": [
-"md"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.desal.2026.121082",
-"x": "2026-11-25 18:26",
-"tz": "价格与选择性：膜蒸馏去除稀醇时的通量与水损失"
-},
-{
-"id": "10.1016_j.cej.2026.184597",
-"t": "A chemical-free strategy for functional recycling of spent lithium-ion batteries via direct electrochemical recovery of LiC6",
-"j": "Chemical Engineering Journal",
-"f": [
-"ec-li",
-"ec-env"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.cej.2026.184597",
-"x": "2026-11-25 18:26",
-"tz": "无化学添加剂策略：直接电化学回收LiC6实现废旧锂离子电池的功能性回收"
-},
-{
-"id": "10.1016_j.cej.2026.184711",
-"t": "Self-regulated sulfite release from calcium sulfite over FeN4 single-atom sites for sulfate radical-dominated water decontamination",
-"j": "Chemical Engineering Journal",
-"f": [
-"sac",
-"aop-water"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.cej.2026.184711",
-"x": "2026-11-25 18:26",
-"tz": "铁氮单原子位点调控的硫酸根从钙硫酸根释放用于过硫酸根主导的水解毒"
-},
-{
-"id": "10.1016_j.cej.2026.184624",
-"t": "Dual passivation of lattice and grain boundaries via Cr(acac)3 for efficient and stable all-inorganic CsPbI2Br perovskite solar cells",
-"j": "Chemical Engineering Journal",
-"f": [
-"psc-stab",
-"psc-int"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.cej.2026.184624",
-"x": "2026-11-25 18:26",
-"tz": "Cr(acac)3 交替钝化晶格和晶界以提高CsPbI2Br 钙钛矿太阳能电池的效率和稳定性"
-},
-{
-"id": "10.1016_j.cej.2026.184710",
-"t": "Operando diagnosis of carbon-corrosion-induced cathode catalyst-layer degradation in PEMFCs using current-step voltage undershoot",
-"j": "Chemical Engineering Journal",
-"f": [
-"ec-fc",
-"ec-corr"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.cej.2026.184710",
-"x": "2026-11-25 18:26",
-"tz": "基于电流步进电压欠冲的PEMFC中碳腐蚀诱导正极催化剂层退化在线诊断"
-},
-{
-"id": "10.1016_j.ceramint.2026.11.195",
-"t": "Growth of mobile micro-arc oxidation coatings in multi-cathode intersecting discharge regions: discharge-region coupling mechanism and enhanced wear and corrosion resistance",
-"j": "Ceramics International",
-"f": [
-"ec-corr"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.ceramint.2026.11.195",
-"x": "2026-11-25 18:26",
-"tz": "多阴极交叉放电区域中移动微弧氧化涂层的生长：放电区域耦合机制及增强的耐磨和耐腐蚀性能"
-},
-{
-"id": "10.1016_j.ceramint.2026.11.321",
-"t": "Low-Temperature Sintering and Enhanced Conductivity of NASICON-Type Li1.3Al0.3Ti1.7(PO4)3 with WO3-Tuned Lithium Niobium Phosphate Glass",
-"j": "Ceramics International",
-"f": [
-"ec-ss"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.ceramint.2026.11.321",
-"x": "2026-11-25 18:26",
-"tz": "WO3调谐锂铌磷酸玻璃改性后的低温度烧结与NASICON型Li1.3Al0.3Ti1.7(PO4)3导电性增强"
-},
-{
-"id": "10.1016_j.electacta.2026.150517",
-"t": "Impact of Nanoconfinement on Local pH and Electrochemical Reactivity in Mesoporous Platinum Electrodes: HUPD and Formic Acid Oxidation",
-"j": "Electrochimica Acta",
-"f": [
-"ec-fc"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.electacta.2026.150517",
-"x": "2026-11-25 18:26",
-"tz": "纳米限域效应对介孔铂电极局部pH值及电化学活性的影响：HUPD和甲酸氧化"
-},
-{
-"id": "10.1016_j.electacta.2026.150518",
-"t": "Wood-Based Self-Supporting Co/N–C Electrode with a Multiscale Porous Architecture for Efficient Alkaline Hydrogen Evolution",
-"j": "Electrochimica Acta",
-"f": [
-"ec-water"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.electacta.2026.150518",
-"x": "2026-11-25 18:26",
-"tz": "木质基多尺度孔结构自支撑Co/N-C电极用于高效碱性析氢反应"
-},
-{
-"id": "10.1016_j.electacta.2026.150510",
-"t": "Enhanced photocatalytic anti-corrosion performance of NiO coupled g-C3N4 and mechanism analysis",
-"j": "Electrochimica Acta",
-"f": [
-"ec-corr"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.electacta.2026.150510",
-"x": "2026-11-25 18:26",
-"tz": "NiO耦合g-C3N4的增强光催化抗腐蚀性能及机理分析"
-},
-{
-"id": "10.1016_j.electacta.2026.150516",
-"t": "Anthraquinone-functionalized COFs@ZIF-8/carbon nanofiber nanocomposite as ratiometric electrochemical sensor for accurate and simultaneous detection of dopamine and uric acid",
-"j": "Electrochimica Acta",
-"f": [
-"ec-sensor"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.electacta.2026.150516",
-"x": "2026-11-25 18:26",
-"tz": "蒽醌功能化COFs@ZIF-8/碳纳米纤维纳米复合材料作为比率型电化学传感器实现多巴胺和尿酸的准确同时检测"
-},
-{
-"id": "10.1016_j.ensm.2026.105662",
-"t": "Electrochemical entropymetry of battery electrode materials: From thermodynamic foundations to operando diagnostics and beyond",
-"j": "Energy Storage Materials",
-"f": [
-"ec-other"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.ensm.2026.105662",
-"x": "2026-11-25 18:26",
-"tz": "电池电极材料的电化学熵量测：从热力学基础到原位诊断及更远"
-},
-{
-"id": "10.1002_aenm.71871",
-"t": "Ion‐Pair Mediation Enables Low‐Viscosity, Nonflammable Ternary Hybrid Electrolytes for High‐Voltage Aqueous Zinc Metal Batteries",
-"j": "Advanced Energy Materials",
-"f": [
-"ec-beyond"
-],
-"d": "2026-11-25",
-"doi": "10.1002/aenm.71871",
-"x": "2026-11-25 18:26",
-"hb": 1,
-"tz": "离子对介导使低粘度、非易燃的三元杂化电解质适用于高电压水系锌金属电池"
-},
-{
-"id": "10.1002_aenm.71851",
-"t": "Ion‐Pair Decoupler Tunes Solvation Chemistry for Room‐Temperature Polymer Electrolytes With Built‐In Flame Retardancy",
-"j": "Advanced Energy Materials",
-"f": [
-"ec-other"
-],
-"d": "2026-11-25",
-"doi": "10.1002/aenm.71851",
-"x": "2026-11-25 18:26",
-"hb": 1,
-"tz": "离子对解耦调节室温阻燃聚合物电解质的溶剂化化学"
-},
-{
-"id": "10.1002_aenm.71880",
-"t": "In Situ Formation of Inorganic‐Rich Interphase via SiO 2 Additive for High‐Performance Sodium Metal Batteries",
-"j": "Advanced Energy Materials",
-"f": [
-"ec-beyond"
-],
-"d": "2026-11-25",
-"doi": "10.1002/aenm.71880",
-"x": "2026-11-25 18:26",
-"hb": 1,
-"tz": "SiO₂添加剂介导的原位形成无机-rich界面以实现高性能钠金属电池"
-},
-{
-"id": "10.1002_aenm.71830",
-"t": "In Situ Polymerized Interfaces Enable Robust and High‐Performance Dry‐Coating Electrodes",
-"j": "Advanced Energy Materials",
-"f": [
-"ec-other"
-],
-"d": "2026-11-25",
-"doi": "10.1002/aenm.71830",
-"x": "2026-11-25 18:26",
-"hb": 1,
-"tz": "原位聚合界面使干涂层电极具有 robust 和高性能"
-},
-{
-"id": "10.1002_aenm.71885",
-"t": "Unified Grain‐Boundary and Electrode‐Interface Engineering Enables High‐Performance Magnesium‐Based Thermoelectrics",
-"j": "Advanced Energy Materials",
-"f": [
-"ec-other"
-],
-"d": "2026-11-25",
-"doi": "10.1002/aenm.71885",
-"x": "2026-11-25 18:26",
-"hb": 1,
-"tz": "统一 grain-boundary 和 electrode-interface 工程实现高性能镁基热电材料"
-},
-{
-"id": "10.1039_d6ee06383g",
-"t": "Tailoring the Spin State of Fe-Based Perovskite Cathodes for Fast Oxygen Electrocatalysis",
-"j": "Energy &amp; Environmental Science",
-"f": [
-"ec-other"
-],
-"d": "2026-11-25",
-"doi": "10.1039/d6ee06383g",
-"x": "2026-11-25 18:26",
-"hb": 1,
-"tz": "调制基于Fe的钙钛矿正极的自旋态以实现快速氧电催化"
-},
-{
-"id": "10.1039_d6ee07019a",
-"t": "Closing the Chloride Balance Constrains Direct Seawater Electrolysis from Cell to Process Level",
-"j": "Energy &amp; Environmental Science",
-"f": [
-"ec-water"
-],
-"d": "2026-11-25",
-"doi": "10.1039/d6ee07019a",
-"x": "2026-11-25 18:26",
-"hb": 1,
-"tz": "氯离子平衡约束下从细胞到过程层面的直接海水电解研究"
-},
-{
-"id": "10.1016_j.est.2026.125711",
-"t": "Dry manufacturing of garnet-type Li7La3Zr2O12 (LLZO): Material and processing constraints with cross-field perspectives for scalable all-solid-state batteries",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-ss"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.est.2026.125711",
-"x": "2026-11-25 18:26",
-"tz": "石榴石型Li7La3Zr2O12 (LLZO) 的干法制造：规模化全固态电池的材料与加工约束及跨学科视角"
-},
-{
-"id": "10.1016_j.est.2026.125760",
-"t": "Fluorinated carbon cloth enables anode-free zinc metal batteries",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-other"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.est.2026.125760",
-"x": "2026-11-25 18:26",
-"tz": "含氟碳布使负极免金属锌电池成为可能"
-},
-{
-"id": "10.1016_j.est.2026.125925",
-"t": "Electrochemically accessible surface area in biomass-derived porous carbons for developing pore–electrolyte matching energy storage materials",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-other"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.est.2026.125925",
-"x": "2026-11-25 18:26",
-"tz": "生物质衍生多孔碳的电化学可及比表面积及其在孔-电解质匹配储能材料中的应用"
-},
-{
-"id": "10.1016_j.est.2026.125974",
-"t": "Surface-anchored CeZr oxide nanodomains resolve coupled interfacial and structural instability in Ni-rich NCM90 cathodes",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-li"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.est.2026.125974",
-"x": "2026-11-25 18:26",
-"tz": "表面锚定的CeZr氧化纳米域解决Ni-rich NCM90正极的界面和结构不稳定性"
-},
-{
-"id": "10.1016_j.ijhydene.2026.158762",
-"t": "Search-state-controlled FACBO for rolling-horizon energy management of renewable-integrated hydrogen-battery microgrids",
-"j": "International Journal of Hydrogen Energy",
-"f": [
-"ec-other"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.ijhydene.2026.158762",
-"x": "2026-11-25 18:26",
-"tz": "状态搜索控制的FACBO在可再生能源集成氢电池微电网滚动时域能量管理中的应用"
-},
-{
-"id": "10.1016_j.ijhydene.2026.158856",
-"t": "Group VB Metal-Based Electrocatalysts for Hydrogen Evolution Reaction: From Active Phases to Multidimensional Regulation Strategies",
-"j": "International Journal of Hydrogen Energy",
-"f": [
-"ec-water"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.ijhydene.2026.158856",
-"x": "2026-11-25 18:26",
-"tz": "VB族金属基电催化剂用于析氢反应：从活性相到多维度调控策略"
-},
-{
-"id": "10.1021_acsami.6c19719",
-"t": "Energy Storage Properties of Natural Clinoptilolite-Based Anodes for Lithium-Ion Batteries: Improved Capacity and Stability via Magnesiothermic Reduction",
-"j": "ACS Applied Materials &amp; Interfaces",
-"f": [
-"ec-li"
-],
-"d": "2026-11-25",
-"doi": "10.1021/acsami.6c19719",
-"x": "2026-11-25 18:26",
-"hb": 1,
-"tz": "天然clinoptilolite基负极材料在锂离子电池中的储能性能：镁热还原提高容量和稳定性"
-},
-{
-"id": "10.1002_smll.76674",
-"t": "Transforming Waste Into Wealth: Cucurbit[6]uril‐Functionalized MXene for Iodine Removal and High‐Performance Supercapacitor Applications",
-"j": "Small",
-"f": [
-"ec-sc"
-],
-"d": "2026-11-25",
-"doi": "10.1002/smll.76674",
-"x": "2026-11-25 18:26",
-"hb": 1,
-"tz": "将废物转化为财富： cucurbit[6]uril-功能化的 MXene 在碘去除及高性能超级电容器中的应用"
-},
-{
-"id": "10.1021_jacs.6c13797",
-"t": "Micelle-Driven MOF Degradation for Enhanced Cargo Release in Micromotors",
-"j": "Journal of the American Chemical Society",
-"f": [
-"mof"
-],
-"d": "2026-11-25",
-"doi": "10.1021/jacs.6c13797",
-"x": "2026-11-25 18:26",
-"hb": 1,
-"tz": "Micelle-驱动的MOF降解以增强微马达中的载荷释放"
-},
-{
-"id": "10.1038_s41467-026-79379-8",
-"t": "Low-pressure operation of all-solid-state batteries enabled by an organic electrode",
-"j": "Nature Communications",
-"f": [
-"ec-ss"
-],
-"d": "2026-11-25",
-"doi": "10.1038/s41467-026-79379-8",
-"x": "2026-11-25 18:26",
-"tz": "由有机电极实现的全固态电池低压运行"
-},
-{
-"id": "10.1039_d6ta07620c",
-"t": "A-site compositional complexity regulates redox-induced surface reconstruction in Fe-based symmetric electrodes for reversible solid oxide cells",
-"j": "Journal of Materials Chemistry A",
-"f": [
-"ec-fc"
-],
-"d": "2026-11-25",
-"doi": "10.1039/d6ta07620c",
-"x": "2026-11-25 18:26",
-"hb": 1,
-"tz": "A-site组分复杂性调控基于Fe的对称电极在可逆固体氧化物电池中的氧化还原诱导表面重构"
-},
-{
-"id": "10.1039_d6ta07958j",
-"t": "Ultralong-Life Subzero Sodium-Sulfur Storage Enabled by Ru-Engineered Porous Carbon Catalytic Hosts",
-"j": "Journal of Materials Chemistry A",
-"f": [
-"ec-lis"
-],
-"d": "2026-11-25",
-"doi": "10.1039/d6ta07958j",
-"x": "2026-11-25 18:26",
-"hb": 1,
-"tz": "Ru工程化多孔碳催化宿主实现超长寿命亚零度钠硫存储"
-},
-{
-"id": "10.1016_j.fuel.2026.142163",
-"t": "Hydrothermally synthesized transition metal-doped SnO2 solid solutions with three-dimensional porous networks for catalytic combustion of soot particulates",
-"j": "Fuel",
-"f": [
-"aop-gas"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.fuel.2026.142163",
-"x": "2026-11-25 18:26",
-"tz": "水热合成的三维多孔网络过渡金属掺杂SnO2固溶体用于炭粒催化燃烧"
-},
-{
-"id": "10.1016_j.fuel.2026.142377",
-"t": "Beyond M−Nx coordination: localized charge redistribution via Mo–Au d–d interaction for efficient electrochemical nitrogen reduction",
-"j": "Fuel",
-"f": [
-"ec-n"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.fuel.2026.142377",
-"x": "2026-11-25 18:26",
-"tz": "超越M−Nx配位：Mo–Au d–d相互作用引起的局部电荷重分布以实现高效的电化学氮还原"
-},
-{
-"id": "10.1016_j.jallcom.2026.192722",
-"t": "Ordered Pt/Ta2O5 bilayer interlayer enables durable oxygen evolution on Ti-based IrO2-Ta2O5 anodes",
-"j": "Journal of Alloys and Compounds",
-"f": [
-"ec-water"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.jallcom.2026.192722",
-"x": "2026-11-25 18:26",
-"tz": "有序Pt/Ta2O5双层中间层使基于Ti的IrO2-Ta2O5阳极上的析氧反应具有持久性"
-},
-{
-"id": "10.1039_d6qi02273a",
-"t": "A Minimal Cu–EDTA System for Efficient CO₂-to-CH₄ Electroreduction in a Flow-Electrolyzer: From Catalytic Performance to Life-Cycle Assessment",
-"j": "Inorganic Chemistry Frontiers",
-"f": [
-"ec-water"
-],
-"d": "2026-11-25",
-"doi": "10.1039/d6qi02273a",
-"x": "2026-11-25 18:26",
-"hb": 1,
-"tz": "一种高效的Cu–EDTA系统用于流动电解池中CO₂到CH₄的电还原：从催化性能到生命周期评估"
-},
-{
-"id": "10.1016_j.bioelechem.2026.109516",
-"t": "Few layered crystalline 2D borophene oxide modified screen printed electrode based impedimetric biosensor for cortisol detection in biomimetic serum",
-"j": "Bioelectrochemistry",
-"f": [
-"ec-sensor"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.bioelechem.2026.109516",
-"x": "2026-11-25 18:26",
-"tz": "几层结晶二维硼氧层修饰的丝网印刷电极阻抗生物传感器用于皮质醇检测在类生物血清中的应用"
-},
-{
-"id": "10.1016_j.jallcom.2026.192723",
-"t": "Selenium-induced 1D/2D hierarchical electrocatalyst for efficient and durable oxygen evolution from seawater splitting",
-"j": "Journal of Alloys and Compounds",
-"f": [
-"ec-water"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.jallcom.2026.192723",
-"x": "2026-11-25 18:26",
-"tz": "硒诱导的1D/2D分级电催化剂用于高效的海水析氧反应"
-},
-{
-"id": "10.1016_j.jallcom.2026.192711",
-"t": "Amorphous a-NiFeOxHy shell protects Co9S8-Ni3S2 from over-reconstruction for durable seawater oxidation",
-"j": "Journal of Alloys and Compounds",
-"f": [
-"ec-water"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.jallcom.2026.192711",
-"x": "2026-11-25 18:26",
-"tz": "无定形a-NiFeOxHy壳层保护Co9S8-Ni3S2免于过度重构以实现耐用的海水氧化"
-},
-{
-"id": "10.1039_d6cc04140j",
-"t": "Advances in photoelectrochemical biosensing: toward sensitive and selective detection with organic–inorganic semiconductor nanocomposites",
-"j": "Chemical Communications",
-"f": [
-"ec-sensor"
-],
-"d": "2026-11-25",
-"doi": "10.1039/d6cc04140j",
-"x": "2026-11-25 18:26",
-"hb": 1,
-"tz": "光电化学生物传感的进步：有机-无机半导体纳米复合材料实现灵敏选择性检测"
-},
-{
-"id": "10.1002_smtd.71247",
-"t": "Lewis Acid–Base Pairs in Photo/Electrocatalysis: Cooperative Mechanisms, Design Strategies, and Applications",
-"j": "Small Methods",
-"f": [
-"ec-other"
-],
-"d": "2026-11-25",
-"doi": "10.1002/smtd.71247",
-"x": "2026-11-25 18:26",
-"hb": 1,
-"tz": "Lewis 酸碱对在光/电催化中的协同机制、设计策略及应用"
-},
-{
-"id": "10.1016_j.sbsr.2026.101115",
-"t": "A sustainable molecularly imprinted electrochemical sensor for trace-level monitoring of Diazepam Illicit use in biological fluids: Breaking the attomolar barrier",
-"j": "Sensing and Bio-Sensing Research",
-"f": [
-"ec-sensor",
-"mip-sensor"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.sbsr.2026.101115",
-"x": "2026-11-25 18:26",
-"tz": "一种可持续的分子印迹电化学传感器用于生物流体中 Diazepam 非法使用痕量监测：突破atto摩尔障碍"
-},
-{
-"id": "10.1002_adma.75723",
-"t": "Highly Adaptable Electrochemical Lithium Extraction From Brine via Heterojunction Engineering",
-"j": "Advanced Materials",
-"f": [
-"ec-env"
-],
-"d": "2026-11-24",
-"doi": "10.1002/adma.75723",
-"x": "2026-11-25 18:26",
-"hb": 1,
-"tz": "异质结工程实现高适应性电化学锂提取从盐水"
-},
-{
-"id": "10.1002_advs.78862",
-"t": "Intermetallic‐Reinforced Yolk–Shell Architecture for Long‐Life, High‐Rate Silicon Anodes",
-"j": "Advanced Science",
-"f": [
-"ec-li"
-],
-"d": "2026-11-24",
-"doi": "10.1002/advs.78862",
-"x": "2026-11-25 18:26",
-"hb": 1,
-"tz": "共价键强化的蛋黄–壳结构用于长寿命、高倍率硅负极"
-},
-{
-"id": "10.1002_advs.78896",
-"t": "A‐Site Vacancies and Cu‐Doping in Lanthanum‐Based Perovskite Anodes for Selective H 2 O 2 Oxidation to O 2 : A Descriptor‐Based Approach",
-"j": "Advanced Science",
-"f": [
-"ec-other"
-],
-"d": "2026-11-24",
-"doi": "10.1002/advs.78896",
-"x": "2026-11-25 18:26",
-"hb": 1,
-"tz": "A-Site 空位和 Cu 掺杂对基于镧系元素的钙钛矿阳极在选择性 H2O2 氧化至 O2 中的描述：一种描述符导向的方法"
-},
-{
-"id": "10.1002_advs.78897",
-"t": "Medium‐Entropy O3‐Type Layered Oxide as a High‐Performance and Air‐Stable Cathode Material for Sodium‐Ion Batteries: Investigation of Sn Doping to Enhance Cycling Stability",
-"j": "Advanced Science",
-"f": [
-"ec-beyond"
-],
-"d": "2026-11-24",
-"doi": "10.1002/advs.78897",
-"x": "2026-11-25 18:26",
-"hb": 1,
-"tz": "中熵O3型层状氧化物作为钠离子电池高性能且空气稳定的正极材料：锡掺杂对循环稳定性的影响"
-},
-{
-"id": "10.1002_advs.78910",
-"t": "PFAS‐Free Localized High‐Concentration Gel Polymer Electrolytes for Ambient Temperature Li‐Metal Batteries",
-"j": "Advanced Science",
-"f": [
-"ec-ss"
-],
-"d": "2026-11-24",
-"doi": "10.1002/advs.78910",
-"x": "2026-11-25 18:26",
-"hb": 1,
-"tz": "不含PFAS的局部高浓度凝胶聚合物电解质及其在室温锂金属电池中的应用"
-},
-{
-"id": "10.1016_j.seppur.2026.141055",
-"t": "Immobilized dual Lewis acids on functionalized Sepiolite for mono-nitration of toluene: Insights into catalytic activity and stability via performance evaluation and DFT calculation",
-"j": "Separation and Purification Technology",
-"f": [
-"aop-gas"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.seppur.2026.141055",
-"x": "2026-11-25 13:15",
-"tz": "功能化海泡石上负载的双路易斯酸催化剂对甲苯的一硝化：性能评价与DFT计算揭示催化活性与稳定性"
-},
-{
-"id": "10.1016_j.seppur.2026.141052",
-"t": "Membrane distillation with complex feeds: Wetting mechanisms, membrane design, and process strategies",
-"j": "Separation and Purification Technology",
-"f": [
-"md",
-"mem-process",
-"fouling"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.seppur.2026.141052",
-"x": "2026-11-25 13:15",
-"tz": "复杂进料的膜蒸馏：润湿机制、膜设计与工艺策略"
-},
-{
-"id": "10.1016_j.seppur.2026.141018",
-"t": "High-performance gas separation membranes constructed via interfacial polymerization: fabrication and performance evaluation",
-"j": "Separation and Purification Technology",
-"f": [
-"gas-sep"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.seppur.2026.141018",
-"x": "2026-11-25 13:15",
-"tz": "通过界面聚合制备的高性能气体分离膜：制备与性能评价"
-},
-{
-"id": "10.1016_j.watres.2026.127422",
-"t": "Redesigning Micellar-Enhanced Ultrafiltration for PFAS Removal: Toward Improved Short-Chain Rejection",
-"j": "Water Research",
-"f": [
-"uf-mf"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.watres.2026.127422",
-"x": "2026-11-25 13:15",
-"tz": "redesigning 微球增强超滤以去除 PFAS： toward 提高短链排斥性能"
-},
-{
-"id": "10.1016_j.cej.2026.184704",
-"t": "ORR-coupled electro-dechlorination for efficient 6-chloronicotinamide synthesis via reaction environment modulation over electroreconstructed silver",
-"j": "Chemical Engineering Journal",
-"f": [
-"ec-fc"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.cej.2026.184704",
-"x": "2026-11-25 13:15",
-"tz": "ORR 耦合电氯化去除促进 6-氯尼古丁胺高效合成：电重构银表面反应环境调控"
-},
-{
-"id": "10.1016_j.cej.2026.184709",
-"t": "Graphitized hydrophobic carbon additives mitigate flooding in high-loading Fe–N–C cathodes for proton-exchange membrane fuel cells",
-"j": "Chemical Engineering Journal",
-"f": [
-"ec-fc"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.cej.2026.184709",
-"x": "2026-11-25 13:15",
-"tz": "石墨化疏水碳添加剂缓解高载量Fe–N–C正极的 flooding 问题在质子交换膜燃料电池中的应用"
-},
-{
-"id": "10.1016_j.cej.2026.184626",
-"t": "An indenone-fused π-conjugated organic cathode material for high-energy rechargeable lithium batteries",
-"j": "Chemical Engineering Journal",
-"f": [
-"ec-li"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.cej.2026.184626",
-"x": "2026-11-25 13:15",
-"tz": "并环酮共轭有机正极材料用于高能可充电锂离子电池"
-},
-{
-"id": "10.1016_j.cej.2026.184631",
-"t": "Directing multilayer solid electrolyte interphase formation for durable lithium-metal batteries",
-"j": "Chemical Engineering Journal",
-"f": [
-"ec-li",
-"ec-ss"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.cej.2026.184631",
-"x": "2026-11-25 13:15",
-"tz": "引导多层固体电解质界面形成以提高锂金属电池的耐用性"
-},
-{
-"id": "10.1016_j.cej.2026.184641",
-"t": "Manganese-regulated pore structure and surface carbonyl species in coffee ground-derived porous carbon for enhanced supercapacitive storage",
-"j": "Chemical Engineering Journal",
-"f": [
-"ec-sc"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.cej.2026.184641",
-"x": "2026-11-25 13:15",
-"tz": "锰调控孔结构及表面羰基物种改性咖啡 grounds 质多孔碳材料的增强超级电容存储性能"
-},
-{
-"id": "10.1016_j.cej.2026.184650",
-"t": "Magnetically steerable microbubblers for removing biofilm from fouled porous membranes",
-"j": "Chemical Engineering Journal",
-"f": [
-"uf-mf"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.cej.2026.184650",
-"x": "2026-11-25 13:15",
-"tz": "磁驱动微气泡装置去除污染膜上的生物膜"
-},
-{
-"id": "10.1016_j.cej.2026.184675",
-"t": "Tuning charge storage mechanisms via chalcogen engineering in CoX2-NC (X = S, Se, Te) composites for efficient and selective reductive electrosorption of rare earth Yb(III)",
-"j": "Chemical Engineering Journal",
-"f": [
-"ec-env"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.cej.2026.184675",
-"x": "2026-11-25 13:15",
-"tz": "通过chalcogen工程调制CoX2-NC（X=S, Se, Te）复合材料的电荷存储机制以实现高效选择性还原电吸附分离Yb(III)"
-},
-{
-"id": "10.1016_j.cej.2026.184676",
-"t": "Nature-driven photothermal conversion enhances bipolar membrane electrodialysis for efficient ion resource recovery from hypersaline wastewater",
-"j": "Chemical Engineering Journal",
-"f": [
-"iem-ed",
-"mem-process"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.cej.2026.184676",
-"x": "2026-11-25 13:15",
-"tz": "自然光热转换增强双极膜电渗析以高效回收高盐废水中的离子资源"
-},
-{
-"id": "10.1016_j.cej.2026.184677",
-"t": "Extending the electrochemical stability window while maintaining high charge-storage capability for MXene electrodes",
-"j": "Chemical Engineering Journal",
-"f": [
-"ec-other"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.cej.2026.184677",
-"x": "2026-11-25 13:15",
-"tz": "保持高电荷存储能力的同时扩展MXene电极的电化学稳定性窗口"
-},
-{
-"id": "10.1016_j.jece.2026.126079",
-"t": "Green Regeneration of Spent Graphite Anodes from Retired Lithium-Ion Batteries via Deep Impurity Removal and Pitch-Derived Carbon Reconstruction",
-"j": "Journal of Environmental Chemical Engineering",
-"f": [
-"ec-li"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.jece.2026.126079",
-"x": "2026-11-25 13:15",
-"tz": "退役锂离子电池中石墨负极的绿色再生通过深度杂质去除和沥青衍生碳重建"
-},
-{
-"id": "10.1016_j.jece.2026.126087",
-"t": "Comprehensive Microplastics Analysis: Advances in Sampling, Identification and Characterization",
-"j": "Journal of Environmental Chemical Engineering",
-"f": [
-"mp"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.jece.2026.126087",
-"x": "2026-11-25 13:15",
-"tz": "全面微塑料分析：采样、识别与表征的进步"
-},
-{
-"id": "10.1016_j.jece.2026.126099",
-"t": "Multi-Functional Integration Strategy: Bio-inspired Fabrication of Superhydrophobic and Durable Flexible Sponges for Efficient Oil/Water Separation and Crude Oil Collection Based on Photothermal Effect",
-"j": "Journal of Environmental Chemical Engineering",
-"f": [
-"oil-water"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.jece.2026.126099",
-"x": "2026-11-25 13:15",
-"tz": "多功能集成策略：受生物启发制备高效油/水分离及原油收集的超疏水耐用柔性海绵基于光热效应"
-},
-{
-"id": "10.1016_j.ceramint.2026.11.310",
-"t": "Voltage-controlled micro-arc oxidation of ZE53 magnesium alloy: Ceramic phase evolution, layered architecture, and prolonged-treatment degradation",
-"j": "Ceramics International",
-"f": [
-"ec-corr"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.ceramint.2026.11.310",
-"x": "2026-11-25 13:15",
-"tz": "电压控制下ZE53镁合金的微弧氧化：陶瓷相演变、层状结构及长时间处理降解"
-},
-{
-"id": "10.1016_j.electacta.2026.150515",
-"t": "Support-Induced Interfacial Charge Transfer and Electronic Modulation in PtCu3/rGO for Enhanced Oxygen Reduction Reaction",
-"j": "Electrochimica Acta",
-"f": [
-"ec-fc"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.electacta.2026.150515",
-"x": "2026-11-25 13:15",
-"tz": "支持诱导界面电荷转移与电子调控在PtCu3/rGO中的增强氧还原反应"
-},
-{
-"id": "10.1016_j.ensm.2026.105672",
-"t": "Insoluble π-Conjugated Phenazinetetrone-Imidazole-Fused-Ring Polymer Anode Enables Stable Interphase and Ultralong-Life Potassium-Ion Storage",
-"j": "Energy Storage Materials",
-"f": [
-"ec-beyond"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.ensm.2026.105672",
-"x": "2026-11-25 13:15",
-"tz": "难溶π共轭苯并四氮唑-咪唑并环聚合物负极实现稳定界面和超长循环寿命钾离子存储"
-},
-{
-"id": "10.1016_j.ensm.2026.105680",
-"t": "Low-temperature Lithium-Sulfur Batteries: Mechanisms, Challenges, and Targeted Strategies",
-"j": "Energy Storage Materials",
-"f": [
-"ec-lis"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.ensm.2026.105680",
-"x": "2026-11-25 13:15",
-"tz": "低温锂硫电池：机理、挑战及靶向策略"
-},
-{
-"id": "10.1039_d6ee06236a",
-"t": "Stage-dependent perovskite solidification and spatial heterogeneity under buried-contact regulation in scalable photovoltaics",
-"j": "Energy &amp; Environmental Science",
-"f": [
-"psc-int",
-"psc-module"
-],
-"d": "2026-11-25",
-"doi": "10.1039/d6ee06236a",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "规模光伏中掩埋接触调控下钙钛矿固相阶段依赖性及空间异质性"
-},
-{
-"id": "10.1016_j.jechem.2026.11.018",
-"t": "Addressing the compatibility perspective between high-voltage cathodes and solid polymer electrolytes in solid-state lithium batteries: Challenges and advances",
-"j": "Journal of Energy Chemistry",
-"f": [
-"ec-li",
-"ec-ss"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.jechem.2026.11.018",
-"x": "2026-11-25 13:15",
-"tz": "高电压正极与固态聚合物电解质在固态锂离子电池中的兼容性研究：挑战与进展"
-},
-{
-"id": "10.1016_j.jechem.2026.11.016",
-"t": "Bridging-group chemistry regulating radical evolution and pore formation in hard carbon for sodium storage",
-"j": "Journal of Energy Chemistry",
-"f": [
-"ec-beyond"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.jechem.2026.11.016",
-"x": "2026-11-25 13:15",
-"tz": "桥联基团化学调控活性自由基演化及孔隙形成以改善硬碳储钠性能"
-},
-{
-"id": "10.1016_j.jechem.2026.11.017",
-"t": "Ionic engineering of functional separators for advanced lithium–sulfur batteries",
-"j": "Journal of Energy Chemistry",
-"f": [
-"ec-lis"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.jechem.2026.11.017",
-"x": "2026-11-25 13:15",
-"tz": "功能隔膜的离子工程设计用于先进锂硫电池"
-},
-{
-"id": "10.1016_j.est.2026.125772",
-"t": "Electric field and wettability dual-gradient interfacial engineering for bottom-prioritized Zn deposition and highly-reversible Zn anode",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-beyond"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.est.2026.125772",
-"x": "2026-11-25 13:15",
-"tz": "电场和润湿性双梯度界面工程实现优先沉积及高度可逆的锌负极"
-},
-{
-"id": "10.1016_j.ijhydene.2026.158666",
-"t": "Interfacial Engineering of MOF-Derived Hollow CoP@Ni2P/C Heterostructures for High-Efficiency Acidic Hydrogen Evolution",
-"j": "International Journal of Hydrogen Energy",
-"f": [
-"ec-water"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.ijhydene.2026.158666",
-"x": "2026-11-25 13:15",
-"tz": "MOF衍生空心CoP@Ni2P/C异质结构的界面工程及其在酸性析氢中的高效率"
-},
-{
-"id": "10.1016_j.ijhydene.2026.158793",
-"t": "Self-Supported Mo-Doped Co(OH)2 with Electronically Reconstructed Co Sites for Durable Ampere-Level Alkaline Hydrogen Evolution",
-"j": "International Journal of Hydrogen Energy",
-"f": [
-"ec-water"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.ijhydene.2026.158793",
-"x": "2026-11-25 13:15",
-"tz": "电子重构Co位点的自支撑Mo掺杂Co(OH)2在碱性条件下实现耐用安培级析氢反应"
-},
-{
-"id": "10.1016_j.ijhydene.2026.158854",
-"t": "Mitigation of Hydrogen-Accelerated Corrosion in Cr–Mo Steel via Trace Mg–RE Microalloying: Insights into Passive Film Defects and Interfacial Potential Redistribution",
-"j": "International Journal of Hydrogen Energy",
-"f": [
-"ec-corr"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.ijhydene.2026.158854",
-"x": "2026-11-25 13:15",
-"tz": "通过微量Mg–RE微合金化减轻Cr–Mo钢的氢加速腐蚀：关于钝化膜缺陷和界面电位重分布的见解"
-},
-{
-"id": "10.1016_j.ijhydene.2026.158895",
-"t": "Ru-Decorated Sulfided NiMoO4 Nanorod Arrays as Highly Efficient Bifunctional Electrocatalysts for Overall Water Splitting",
-"j": "International Journal of Hydrogen Energy",
-"f": [
-"ec-water"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.ijhydene.2026.158895",
-"x": "2026-11-25 13:15",
-"tz": "Ru修饰硫化NiMoO4纳米棒阵列作为高效的双功能整体水裂解电催化剂"
-},
-{
-"id": "10.1016_j.ijhydene.2026.158896",
-"t": "Effects of Operating Parameters and Sensitivity Analysis on Electrochemical Performance of PEMFC with Metal Foam Flow Field",
-"j": "International Journal of Hydrogen Energy",
-"f": [
-"ec-fc"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.ijhydene.2026.158896",
-"x": "2026-11-25 13:15",
-"tz": "操作参数影响下金属泡沫流场质子交换膜燃料电池的电化学性能分析及敏感性分析"
-},
-{
-"id": "10.1021_acsami.6c17521",
-"t": "Interface-Stabilized P2-Type Na0.67(Mn0.65Fe0.20Co0.10Cu0.05)O2 by Ultrathin Al2O3 Coating for Enhanced Sodium Storage",
-"j": "ACS Applied Materials &amp; Interfaces",
-"f": [
-"ec-beyond"
-],
-"d": "2026-11-25",
-"doi": "10.1021/acsami.6c17521",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "超薄Al2O3涂层稳定化的P2型Na0.67(Mn0.65Fe0.20Co0.10Cu0.05)O2纳米晶用于增强钠存储"
-},
-{
-"id": "10.1021_acsami.6c16181",
-"t": "Probing the Hidden Interfaces in Cr-LiF Conversion Cathodes in Thin-Film Solid-State Batteries",
-"j": "ACS Applied Materials &amp; Interfaces",
-"f": [
-"ec-ss"
-],
-"d": "2026-11-25",
-"doi": "10.1021/acsami.6c16181",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "探究薄膜固态电池中Cr-LiF转化正极的隐藏界面"
-},
-{
-"id": "10.1021_acsami.6c19107",
-"t": "Ion-Gel-Enabled Residual Stress Release and Defect Passivation toward Durable Flexible Perovskite Solar Cells",
-"j": "ACS Applied Materials &amp; Interfaces",
-"f": [
-"psc-stab",
-"psc-int",
-"psc-module"
-],
-"d": "2026-11-25",
-"doi": "10.1021/acsami.6c19107",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "离子凝胶辅助残余应力释放与缺陷钝化以实现耐用柔性钙钛矿太阳电池"
-},
-{
-"id": "10.1021_acsami.6c11997",
-"t": "Ganglioside-Mediated Membrane Diffusion and Its Effects on EGFR-Ligand Interactions in Highly Controlled Biomimetic Systems Enabled by Chemoenzymatic Synthesis",
-"j": "ACS Applied Materials &amp; Interfaces",
-"f": [
-"mem-process"
-],
-"d": "2026-11-25",
-"doi": "10.1021/acsami.6c11997",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "神经节苷脂介导的膜扩散及其对EGFR配体相互作用的影响：由化学酶合成实现的高度可控生物模拟系统"
-},
-{
-"id": "10.1039_d6ta08010c",
-"t": "Ex situ regeneration of a boron-modified CoFe LDH nanosheet electrode: extending oxygen evolution lifetime in chloridecontaining alkaline media",
-"j": "Journal of Materials Chemistry A",
-"f": [
-"ec-water"
-],
-"d": "2026-11-25",
-"doi": "10.1039/d6ta08010c",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "硼改性CoFe LDH纳米片电极的离位再生：在含氯碱性介质中延长析氧寿命"
-},
-{
-"id": "10.1039_d6ta07931h",
-"t": "LiO2 Thermodynamics as a Unified Descriptor for the Bifunctional Activity of Dual-Atom Catalysts in Aprotic Lithium-Oxygen Batteries",
-"j": "Journal of Materials Chemistry A",
-"f": [
-"ec-lis"
-],
-"d": "2026-11-25",
-"doi": "10.1039/d6ta07931h",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "LiO2 热力学作为描述非水电解质锂氧电池双功能单原子催化剂活性的统一指标"
-},
-{
-"id": "10.1039_d6ta07667j",
-"t": "Machine Learning-Accelerated Development of Li-Rich Layered Oxides with High-Rate Performance",
-"j": "Journal of Materials Chemistry A",
-"f": [
-"ec-li"
-],
-"d": "2026-11-25",
-"doi": "10.1039/d6ta07667j",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "机器学习加速开发高比能富锂层状氧化物"
-},
-{
-"id": "10.1016_j.aca.2026.346594",
-"t": "Electrochemical Sensing of Sodium Ions in Ovine Serum via Calix[4]arene-Mediated Ion Complexation Strategy",
-"j": "Analytica Chimica Acta",
-"f": [
-"ec-sensor"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.aca.2026.346594",
-"x": "2026-11-25 13:15",
-"tz": "通过卡利克[4]芳环介导的离子配位策略检测羊血清中的钠离子电化学传感"
-},
-{
-"id": "10.1016_j.talanta.2026.131002",
-"t": "A proposed binder-gated transduction model in molecularly imprinted carbon paste electrodes for reagentless vancomycin monitoring in biological matrices",
-"j": "Talanta",
-"f": [
-"ec-other",
-"mip-sensor"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.talanta.2026.131002",
-"x": "2026-11-25 13:15",
-"tz": "分子印迹碳糊电极中提出的结合剂门控转换模型及其在生物基质中无试剂监测万古霉素的研究"
-},
-{
-"id": "10.1039_d6gc02092e",
-"t": "One-Step Tandem Reactor Approach to Low-Temperature Plasma-Assisted Catalytic Hydrogenation of CO 2 to Propane and N -Butane: Significance of Material Dielectric Constant for Discharge Control",
-"j": "Green Chemistry",
-"f": [
-"aop-gas"
-],
-"d": "2026-11-25",
-"doi": "10.1039/d6gc02092e",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "一步串联反应器法在低温等离子体辅助催化氢化二氧化碳制丙烷和正丁烷：材料介电常数对放电控制的重要性"
-},
-{
-"id": "10.1021_acs.nanolett.6c04184",
-"t": "Helicity-Resolved Photocurrent with Distinct Dominant Mechanisms at Electrode-Contact Boundaries in Few-Layer MoS2 and WTe2",
-"j": "Nano Letters",
-"f": [
-"ec-other"
-],
-"d": "2026-11-25",
-"doi": "10.1021/acs.nanolett.6c04184",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "手性Resolved光电流：少层MoS2和WTe2电极接触界面处不同主导机制的解析"
-},
-{
-"id": "10.1016_j.biortech.2026.136343",
-"t": "Research progress on cellulose-based materials in water electrolysis for hydrogen production and electrochemical energy storage: A review",
-"j": "Bioresource Technology",
-"f": [
-"ec-water"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.biortech.2026.136343",
-"x": "2026-11-25 13:15",
-"tz": "基于 cellulose 的材料在水电解制氢及电化学储能领域的研究进展：综述"
-},
-{
-"id": "10.1016_j.jmst.2026.11.035",
-"t": "Synergistic Cl− repulsion and OH− adsorption optimization overcomes the activity-stability trade-off of seawater oxidation",
-"j": "Journal of Materials Science &amp; Technology",
-"f": [
-"ec-water"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.jmst.2026.11.035",
-"x": "2026-11-25 13:15",
-"tz": "协同Cl−排斥和OH−吸附优化克服了海水氧化的活性-稳定性trade-off"
-},
-{
-"id": "10.1039_d6cc06537f",
-"t": "Photothermal-Enhanced Electrochemical Lithium Extraction from Seawater",
-"j": "Chemical Communications",
-"f": [
-"ec-env"
-],
-"d": "2026-11-25",
-"doi": "10.1039/d6cc06537f",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "光热增强电化学提取海水中的锂"
-},
-{
-"id": "10.1016_j.apsusc.2026.169056",
-"t": "Al2Si2S2/HfSe2 and Al2Si2S2/HfSeS van der Waals heterostructures as photoanodes with thermodynamically disfavored hydrogen adsorption for photoelectrochemical water oxidation",
-"j": "Applied Surface Science",
-"f": [
-"ec-water"
-],
-"d": "2026-11-25",
-"doi": "10.1016/j.apsusc.2026.169056",
-"x": "2026-11-25 13:15",
-"tz": "Al2Si2S2/HfSe2 和 Al2Si2S2/HfSeS 氢键异质结作为具有热力学不利氢吸附的光阳极用于光电化学水氧化"
-},
-{
-"id": "10.1021_acssuschemeng.6c09159",
-"t": "Toward Calcium Batteries: Improving Reversibility of Calcium Plating/Stripping via Controlling Uniaxial Pressure and Surface Processing",
-"j": "ACS Sustainable Chemistry &amp; Engineering",
-"f": [
-"ec-other"
-],
-"d": "2026-11-25",
-"doi": "10.1021/acssuschemeng.6c09159",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "向钙基电池迈进：通过控制单轴压力和表面处理改善钙沉积/剥离的可逆性"
-},
-{
-"id": "10.1016_j.ecoenv.2026.121101",
-"t": "Polystyrene nanoplastics promote ligamentum flavum hypertrophy and fibrosis via ROS-mediated TGF-β1/SMAD3 signaling",
-"j": "Ecotoxicology and Environmental Safety",
-"f": [
-"mp"
-],
-"d": "2026-11-24",
-"doi": "10.1016/j.ecoenv.2026.121101",
-"x": "2026-11-25 13:15",
-"tz": "聚苯乙烯纳米塑料通过ROS介导的TGF-β1/SMAD3信号通路促进黄韧带肥大和纤维化"
-},
-{
-"id": "10.1002_anie.1182005",
-"t": "A Novel Metal‐Hydrogen‐Bonded Organic Framework (M‐HOF) Cathode Material for High‐Performance Lithium–Sulfur Batteries",
-"j": "Angewandte Chemie International Edition",
-"f": [
-"ec-lis"
-],
-"d": "2026-11-24",
-"doi": "10.1002/anie.1182005",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "一种新型金属-氢键有机框架（M-HOF）正极材料用于高性能锂硫电池"
-},
-{
-"id": "10.1002_anie.9225074",
-"t": "Sensitive, Flexible Circularly Polarized Light Detection Driven by Circular Bulk Photovoltaic Effect in Lead‐Free Double Perovskite Ferroelectrics",
-"j": "Angewandte Chemie International Edition",
-"f": [
-"psc-pbfree",
-"psc-module"
-],
-"d": "2026-11-24",
-"doi": "10.1002/anie.9225074",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "基于铅-free双钙钛矿铁电体的圆整地光检测驱动的圆批光电效应敏感柔性器件"
-},
-{
-"id": "10.1002_anie.4734767",
-"t": "Stress‐Modulated Ionic Transport Limits Composite Cathode Kinetics in Solid‐State Batteries",
-"j": "Angewandte Chemie International Edition",
-"f": [
-"ec-ss"
-],
-"d": "2026-11-24",
-"doi": "10.1002/anie.4734767",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "应力调控的离子传输限制了固态电池复合正极的动力学"
-},
-{
-"id": "10.1002_anie.2758678",
-"t": "Chemoselective Electrochemical Ring Cleavage of Naphthols Enabling Structural Diversification",
-"j": "Angewandte Chemie International Edition",
-"f": [
-"ec-other"
-],
-"d": "2026-11-24",
-"doi": "10.1002/anie.2758678",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "化学选择性电化学环断裂实现结构多样化"
-},
-{
-"id": "10.1002_anie.6380455",
-"t": "d 5 ‐Probed Interlocked Charge‐Structural Disorder Enables Deep Mn 3+ /Mn 2+ Redox Chemistry in Layered Oxide Cathodes",
-"j": "Angewandte Chemie International Edition",
-"f": [
-"ec-other"
-],
-"d": "2026-11-24",
-"doi": "10.1002/anie.6380455",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "d5探针揭示的嵌合电荷-结构无序性促进层状氧化物正极深度Mn3+/Mn2+氧化还原化学反应"
-},
-{
-"id": "10.1002_anie.4139167",
-"t": "Temporal Fidelity Reveals Transient Dissolution Chemistry at Dynamic Electrocatalyst Interfaces",
-"j": "Angewandte Chemie International Edition",
-"f": [
-"ec-other"
-],
-"d": "2026-11-24",
-"doi": "10.1002/anie.4139167",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "时间保真性揭示了动态电催化剂界面的瞬时溶解化学过程"
-},
-{
-"id": "10.1021_acscatal.6c06482",
-"t": "Metal Cation-Free, Acidic CO2 Electroreduction Enabled by Non-Zero-Valent Metal Centers",
-"j": "ACS Catalysis",
-"f": [
-"ec-co2"
-],
-"d": "2026-11-24",
-"doi": "10.1021/acscatal.6c06482",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "不含金属阳离子的酸性二氧化碳电还原作用由非零价金属中心实现"
-},
-{
-"id": "10.1002_advs.78971",
-"t": "Chemically Differentiated PdCuLn Surfaces Reconfigure Adsorption for Selective C–C Cleavage in Glycerol Electrooxidation",
-"j": "Advanced Science",
-"f": [
-"ec-synth"
-],
-"d": "2026-11-24",
-"doi": "10.1002/advs.78971",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "化学差异化PdCuLn表面重新配置吸附以实现甘油电氧化选择性C-C键断裂"
-},
-{
-"id": "10.1002_advs.78919",
-"t": "Beyond Decoupling: A Three‐Level Framework for High‐ICE Hard Carbon Anodes in Sodium‐Ion Batteries",
-"j": "Advanced Science",
-"f": [
-"ec-beyond"
-],
-"d": "2026-11-24",
-"doi": "10.1002/advs.78919",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "超越解耦：钠离子电池中高ICE硬碳负极的三级框架"
-},
-{
-"id": "10.1002_advs.78956",
-"t": "A Solution‐Processable Microporous Polybenzoxazole Platform for Gas Separation Membranes via Pd‐Catalyzed Direct Arylation Polycondensation",
-"j": "Advanced Science",
-"f": [
-"cat-mem",
-"gas-sep",
-"mem-process"
-],
-"d": "2026-11-24",
-"doi": "10.1002/advs.78956",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "钯催化直接芳基化聚缩合制备微孔聚苯并唑平台用于气体分离膜"
-},
-{
-"id": "10.1002_smsc.70449",
-"t": "Effect of Template on the Physical and Chemical Properties of High Performing Molecularly Imprinted Polymer Nanoparticles",
-"j": "Small Science",
-"f": [
-"mip-other"
-],
-"d": "2026-11-24",
-"doi": "10.1002/smsc.70449",
-"x": "2026-11-25 13:15",
-"hb": 1,
-"tz": "模板对高性能分子印迹聚合纳米粒子的物理与化学性质的影响"
 }
 ]
 }

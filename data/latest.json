@@ -1,6 +1,72 @@
 {
-"updated": "2026-12-06 02:55",
+"updated": "2026-12-06 05:44",
 "papers": [
+{
+"id": "10.1016_j.ijhydene.2026.158950",
+"t": "Hierarchical speed planning and energy management for fuel cell hybrid electric vehicles using multi-objective MPC and improved D3QN",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"ec-fc"
+],
+"d": "2026-12-05",
+"doi": "10.1016/j.ijhydene.2026.158950",
+"x": "2026-12-06 05:29"
+},
+{
+"id": "10.1016_j.ijhydene.2026.159019",
+"t": "Continuous Ni Release-Assisted Growth of MoS2 Nanosheets with Enhanced Hydrogen Evolution Performance",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"ec-water"
+],
+"d": "2026-12-05",
+"doi": "10.1016/j.ijhydene.2026.159019",
+"x": "2026-12-06 05:29"
+},
+{
+"id": "10.1016_j.ijhydene.2026.159054",
+"t": "Retrofitting of Steam-Methane Reforming Process with Sorption-Enhanced Water-Gas Shift and Membrane Separation Systems to Produce Highly Purified Hydrogen",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"mem-process"
+],
+"d": "2026-12-05",
+"doi": "10.1016/j.ijhydene.2026.159054",
+"x": "2026-12-06 05:29"
+},
+{
+"id": "10.1016_j.ijhydene.2026.159073",
+"t": "Graphite-Tailored Alumina Composite Membranes for Enhanced H2 Permeance and H2/N2 Separation",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"mem-other"
+],
+"d": "2026-12-05",
+"doi": "10.1016/j.ijhydene.2026.159073",
+"x": "2026-12-06 05:29"
+},
+{
+"id": "10.1016_j.ijhydene.2026.159075",
+"t": "Astragalus Residue-Derived Char Anchoring Ni-Fe-Mo Trimetallic Sites as Bifunctional Electrocatalyst for Overall Anion Exchange Membrane Water Electrolysis",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"ec-water"
+],
+"d": "2026-12-05",
+"doi": "10.1016/j.ijhydene.2026.159075",
+"x": "2026-12-06 05:29"
+},
+{
+"id": "10.1016_j.ijhydene.2026.159080",
+"t": "Amorphous Coralline-Like NiFe-LDH Modified Ultrathin Nanosheet FeSe2/NiSe2 Electrocatalyst for Improved Water Splitting",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"ec-water"
+],
+"d": "2026-12-05",
+"doi": "10.1016/j.ijhydene.2026.159080",
+"x": "2026-12-06 05:29"
+},
 {
 "id": "10.1016_j.seppur.2026.141095",
 "t": "Pre-reconstruction of HZSM-5 regulates ZIF-67-derived co/C-zeolite evolution for single and binary VOC oxidation",
@@ -28935,167 +29001,6 @@
 "x": "2026-11-29 17:23",
 "hb": 1,
 "tz": "介孔电极-电解质协同设计解耦体相Mg2+扩散与界面存储动力学"
-},
-{
-"id": "10.1016_j.jece.2026.126129",
-"t": "Microplastics in Water and Food Systems: Analytical Methods, Treatment Technologies, and Regulatory Perspectives",
-"j": "Journal of Environmental Chemical Engineering",
-"f": [
-"mp"
-],
-"d": "2026-11-28",
-"doi": "10.1016/j.jece.2026.126129",
-"x": "2026-11-29 05:17",
-"tz": "水和食品体系中的微塑料：分析方法、处理技术与监管视角"
-},
-{
-"id": "10.1016_j.est.2026.125894",
-"t": "Evidence-bounded selection of alternative battery chemistries for transportation and grid storage",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-other"
-],
-"d": "2026-11-28",
-"doi": "10.1016/j.est.2026.125894",
-"x": "2026-11-29 05:17",
-"tz": "基于证据的选择：适用于交通和电网储能的替代电池化学体系"
-},
-{
-"id": "10.1016_j.est.2026.126000",
-"t": "Achieving superior high-temperature capacitive energy storage enabled by all-organic laminated nanocomposites with carboxylated cellulose nanocrystals",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-sc"
-],
-"d": "2026-11-28",
-"doi": "10.1016/j.est.2026.126000",
-"x": "2026-11-29 05:17",
-"tz": "由羧甲纤维素纳米晶体改性的全有机层状纳米复合材料实现优异高温电容储能"
-},
-{
-"id": "10.1016_j.est.2026.126075",
-"t": "Gas-phase combustion kinetics, flame instability and hazards of thermal runaway vent gases from lithium-ion and sodium-ion batteries",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-beyond"
-],
-"d": "2026-11-28",
-"doi": "10.1016/j.est.2026.126075",
-"x": "2026-11-29 05:17",
-"tz": "锂离子和钠离子电池热失控排气的气相燃烧动力学、火焰不稳定性和危害"
-},
-{
-"id": "10.1016_j.ijhydene.2026.158747",
-"t": "Process-Level Thermodynamic Analysis of the CoFe2O4 Redox Cycle for Solar Thermochemical CO2 Splitting with Implications for H2O Splitting",
-"j": "International Journal of Hydrogen Energy",
-"f": [
-"cl-h2"
-],
-"d": "2026-11-28",
-"doi": "10.1016/j.ijhydene.2026.158747",
-"x": "2026-11-29 05:17",
-"tz": "CoFe2O4 还原-氧化循环在太阳能热化学 CO2 分解过程中的过程级热力学分析及其对 H2O 分解的启示"
-},
-{
-"id": "10.1016_j.ijhydene.2026.158945",
-"t": "High-Entropy Oxides as Durable and Active Air Electrodes for Solid Oxide Cells: Advances, Mechanisms, and Perspectives",
-"j": "International Journal of Hydrogen Energy",
-"f": [
-"ec-fc"
-],
-"d": "2026-11-28",
-"doi": "10.1016/j.ijhydene.2026.158945",
-"x": "2026-11-29 05:17",
-"tz": "高熵氧化物作为固态氧化物电池耐用且活性的空气电极：进展、机制与展望"
-},
-{
-"id": "10.1021_jacs.6c16261",
-"t": "AI-Driven Development of Near-Surface-Reconstructed M–O(H)/High-Entropy Prussian Blue Analogue Composite Cathodes",
-"j": "Journal of the American Chemical Society",
-"f": [
-"ec-other"
-],
-"d": "2026-11-28",
-"doi": "10.1021/jacs.6c16261",
-"x": "2026-11-29 05:17",
-"hb": 1,
-"tz": "AI驱动的近表面重构M–O(H)/高熵普鲁士蓝类似物复合正极开发"
-},
-{
-"id": "10.1016_j.apenergy.2026.129386",
-"t": "Degradation-mode-constrained dynamic parameterization with full internal-state inheritance for full-lifecycle Lithium-ion battery aging modeling",
-"j": "Applied Energy",
-"f": [
-"ec-li"
-],
-"d": "2026-11-28",
-"doi": "10.1016/j.apenergy.2026.129386",
-"x": "2026-11-29 05:17",
-"tz": "基于降解模式约束的全生命周期锂离子电池老化建模动态参数化与全内状态继承"
-},
-{
-"id": "10.1016_j.fuel.2026.142415",
-"t": "Deep eutectic solvent swelling coupled with air carbonization of coal toward defect-rich hierarchical porous carbons for flexible zinc-ion hybrid capacitors",
-"j": "Fuel",
-"f": [
-"ec-beyond",
-"ec-sc"
-],
-"d": "2026-11-28",
-"doi": "10.1016/j.fuel.2026.142415",
-"x": "2026-11-29 05:17",
-"tz": "深共熔溶剂膨胀结合煤的空气碳化制备缺陷丰富分级多孔碳用于柔性锌离子混合电容器"
-},
-{
-"id": "10.1016_j.fuel.2026.142424",
-"t": "Upcycling spent battery-derived manganese into CuMn2O4 nanoparticles for efficient ethanol electrooxidation",
-"j": "Fuel",
-"f": [
-"ec-other"
-],
-"d": "2026-11-28",
-"doi": "10.1016/j.fuel.2026.142424",
-"x": "2026-11-29 05:17",
-"tz": "将废旧电池衍生的锰升级回收为CuMn2O4纳米颗粒用于高效的乙醇电氧化"
-},
-{
-"id": "10.1007_s00604-026-08607-1",
-"t": "Using terbium metal organic framework-based molecularly imprinted polymer as a magnetic and fluorescent adsorbent to remove aristolochic acids from the Aristlolochiaceae plants",
-"j": "Microchimica Acta",
-"f": [
-"mip-sensor",
-"mip-sep"
-],
-"d": "2026-11-28",
-"doi": "10.1007/s00604-026-08607-1",
-"x": "2026-11-29 05:17",
-"tz": "基于铽金属有机框架的分子印迹聚合物作为磁性和荧光吸附剂去除马兜铃科植物中的马兜铃酸"
-},
-{
-"id": "10.1002_rar2.70734",
-"t": "Defect–Assisted Phytic Acid Modification of Titania Arrays for Boosting Photoelectrochemical Sensing Performance",
-"j": "Rare Metals",
-"f": [
-"ec-sensor"
-],
-"d": "2026-11-28",
-"doi": "10.1002/rar2.70734",
-"x": "2026-11-29 05:17",
-"hb": 1,
-"tz": "缺陷辅助黄原酸根改性钛阵列以提升光电化学传感性能"
-},
-{
-"id": "10.1002_rar2.70735",
-"t": "Zn‐Mediated Interfacial Regulation Enables Controlled Electrodeposition of Corrosion‐Resistant FeCoNiMoZn High‐Entropy Alloy Coatings",
-"j": "Rare Metals",
-"f": [
-"ec-corr"
-],
-"d": "2026-11-28",
-"doi": "10.1002/rar2.70735",
-"x": "2026-11-29 05:17",
-"hb": 1,
-"tz": "锌介导的界面调控实现可控的耐腐蚀FeCoNiMoZn高熵合金涂层电沉积"
 }
 ]
 }

@@ -1,6 +1,150 @@
 {
-"updated": "2026-12-06 11:54",
+"updated": "2026-12-06 17:41",
 "papers": [
+{
+"id": "10.1016_j.desal.2026.121116",
+"t": "Resin-assisted bipolar membrane electrodialysis for post-RO boron polishing in seawater desalination",
+"j": "Desalination",
+"f": [
+"ro-fo",
+"iem-ed"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.desal.2026.121116",
+"x": "2026-12-06 17:27"
+},
+{
+"id": "10.1016_j.desal.2026.121125",
+"t": "Hofmeister-regulated ion channels for autonomous trace lithium enrichment driven by salinity gradient",
+"j": "Desalination",
+"f": [
+"osmotic-energy"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.desal.2026.121125",
+"x": "2026-12-06 17:27"
+},
+{
+"id": "10.1016_j.seppur.2026.141203",
+"t": "Selective electrochemical degradation of RDX and HMX in ammonium nitrate-rich energetics wastewater: toward resource recovery from industrial effluents",
+"j": "Separation and Purification Technology",
+"f": [
+"ec-env"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.seppur.2026.141203",
+"x": "2026-12-06 17:27"
+},
+{
+"id": "10.1016_j.cej.2026.185020",
+"t": "Additive manufacturing for all-solid-state batteries: Engineering interfaces and architectures to overcome critical challenges",
+"j": "Chemical Engineering Journal",
+"f": [
+"ec-ss"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.cej.2026.185020",
+"x": "2026-12-06 17:27"
+},
+{
+"id": "10.1016_j.apcatb.2026.127899",
+"t": "Dual-Template-Assisted Electron Modulation for Designing Iron-Manganese Oxides Supported on Hierarchical Porous Carbon as advanced electrode catalyst boosting Zinc-Air Battery",
+"j": "Applied Catalysis B: Environment and Energy",
+"f": [
+"ec-lis"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.apcatb.2026.127899",
+"x": "2026-12-06 17:27"
+},
+{
+"id": "10.1016_j.jece.2026.126204",
+"t": "Efficient photo-Fenton-like catalytic degradation for pharmaceutical and personal care products in wastewater over C/Fe(III) co-doped g-C3N4 mediated peroxymonosulfate activation",
+"j": "Journal of Environmental Chemical Engineering",
+"f": [
+"aop-water"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.jece.2026.126204",
+"x": "2026-12-06 17:27"
+},
+{
+"id": "10.1016_j.ensm.2026.105717",
+"t": "High-Throughput Defect Engineering of LiFe0.5Mn1.5O4 Spinel Cathodes: Linking Fe point defects to electrochemical performance",
+"j": "Energy Storage Materials",
+"f": [
+"ec-other"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.ensm.2026.105717",
+"x": "2026-12-06 17:27"
+},
+{
+"id": "10.1016_j.ensm.2026.105713",
+"t": "Structural convergence of partially disordered Mn-rich cathodes",
+"j": "Energy Storage Materials",
+"f": [
+"ec-other"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.ensm.2026.105713",
+"x": "2026-12-06 17:27"
+},
+{
+"id": "10.1016_j.est.2026.126039",
+"t": "Catalytic polysulfide conversion enabled by MOF-808/VS2 composite separator for fast redox kinetics in lithium-sulfur batteries",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-lis"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.est.2026.126039",
+"x": "2026-12-06 17:27"
+},
+{
+"id": "10.1016_j.est.2026.126146",
+"t": "Full-scale fire behavior and multi-hazard evolution of two battery electric vehicles under thermal runaway conditions",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-other"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.est.2026.126146",
+"x": "2026-12-06 17:27"
+},
+{
+"id": "10.1016_j.bios.2026.119490",
+"t": "Additively Manufactured Solid-Contact Reference Electrode for Aqueous Electrochemical Sensing",
+"j": "Biosensors and Bioelectronics",
+"f": [
+"ec-sensor"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.bios.2026.119490",
+"x": "2026-12-06 17:27"
+},
+{
+"id": "10.1016_j.apcata.2026.121362",
+"t": "Synergy of interlayer expansion and vanadium doping in ultrathin ReS2 nanosheets for enhanced hydrogen evolution reaction",
+"j": "Applied Catalysis A: General",
+"f": [
+"ec-water"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.apcata.2026.121362",
+"x": "2026-12-06 17:27"
+},
+{
+"id": "10.1016_j.gee.2026.12.004",
+"t": "High-Performance Pyridinic-N and Pyrrolic-N Co-Doped Porous Carbon Nanosphere Catalyst for Hydrogen Peroxide Electrosynthesis and Synergistic Mechanism Elucidation",
+"j": "Green Energy &amp; Environment",
+"f": [
+"ec-synth"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.gee.2026.12.004",
+"x": "2026-12-06 17:27"
+},
 {
 "id": "10.1016_j.seppur.2026.141153",
 "t": "Enhanced PFAS removal performance by Fe-TA modified polymerized RO membranes",
@@ -29169,99 +29313,6 @@
 "Electrical and Electronic Engineering"
 ],
 "tz": "高熵电解质在先进电池中的功能导向综述：从宽温适应性到安全性增强"
-},
-{
-"id": "10.1002_anie.3570821",
-"t": "Molecular Solvation Programming Enables Adaptive Interphases for Scalable Cellulose‐Paper Solid‐State Lithium Batteries",
-"j": "Angewandte Chemie International Edition",
-"f": [
-"ec-li",
-"ec-ss"
-],
-"d": "2026-11-28",
-"doi": "10.1002/anie.3570821",
-"x": "2026-11-29 17:23",
-"hb": 1,
-"tz": "分子溶剂化编程使可适应的界面适用于规模化细胞纸固态锂离子电池"
-},
-{
-"id": "10.1002_anie.1487706",
-"t": "Coupling Interfacial Water Regulation and Hydrogen Spillover on La 2 O 3 ‐Modified High‐Entropy Alloy for Electrocatalytic Upcycling of Nitrate and Sulfide",
-"j": "Angewandte Chemie International Edition",
-"f": [
-"ec-other"
-],
-"d": "2026-11-28",
-"doi": "10.1002/anie.1487706",
-"x": "2026-11-29 17:23",
-"hb": 1,
-"tz": "耦合La₂O₃改性高熵合金界面水调控与氢溢出电催化升级还原硝酸盐和硫化物"
-},
-{
-"id": "10.1002_anie.9673458",
-"t": "Oxidation‐Modulated CuAg Bimetallic Electrocatalysts for Controlled CO 2 ‐to‐Hydrocarbon Conversion",
-"j": "Angewandte Chemie International Edition",
-"f": [
-"ec-other"
-],
-"d": "2026-11-28",
-"doi": "10.1002/anie.9673458",
-"x": "2026-11-29 17:23",
-"hb": 1,
-"tz": "氧化调控的CuAg双金属电催化剂实现可控CO2到碳氢化合物的转化"
-},
-{
-"id": "10.1002_anie.anie-26-24213",
-"t": "Lattice OH Spillover Enables Spatially‐Decoupled Propylene Oxide Electrosynthesis",
-"j": "Angewandte Chemie International Edition",
-"f": [
-"ec-synth"
-],
-"d": "2026-11-28",
-"doi": "10.1002/anie.anie-26-24213",
-"x": "2026-11-29 17:23",
-"hb": 1,
-"tz": "晶格OH溢出实现空间解耦的丙烯氧化电合成"
-},
-{
-"id": "10.1002_anie.9342701",
-"t": "Lattice Oxygen Stabilization via Ce Lewis Acid‐Induced Electronic and Interfacial Synergy for Ultra‐Durable Acidic OER",
-"j": "Angewandte Chemie International Edition",
-"f": [
-"ec-water"
-],
-"d": "2026-11-28",
-"doi": "10.1002/anie.9342701",
-"x": "2026-11-29 17:23",
-"hb": 1,
-"tz": "铈 Lewis 酸诱导的电子与界面协同稳定晶格氧：超耐用酸性析氧反应"
-},
-{
-"id": "10.1002_advs.79032",
-"t": "CLC‐Templated Asymmetric Electropolymerization Enables Helical Polymers with Chirality‐Stamped Imprinting for Circularly Polarized Electroluminescence",
-"j": "Advanced Science",
-"f": [
-"mip-other",
-"cl-comb"
-],
-"d": "2026-11-28",
-"doi": "10.1002/advs.79032",
-"x": "2026-11-29 17:23",
-"hb": 1,
-"tz": "CLC-模板导向不对称电聚合制备手性印迹螺旋聚合物实现圆偏振电致发光"
-},
-{
-"id": "10.1002_advs.78822",
-"t": "Mesoporous Electrode‐Electrolyte Co‐Design Decouples Bulk Mg 2+ Diffusion From Interfacial Storage Kinetics",
-"j": "Advanced Science",
-"f": [
-"ec-other"
-],
-"d": "2026-11-28",
-"doi": "10.1002/advs.78822",
-"x": "2026-11-29 17:23",
-"hb": 1,
-"tz": "介孔电极-电解质协同设计解耦体相Mg2+扩散与界面存储动力学"
 }
 ]
 }

@@ -1,6 +1,144 @@
 {
-"updated": "2026-12-07 02:55",
+"updated": "2026-12-07 05:48",
 "papers": [
+{
+"id": "10.1016_j.cej.2026.185105",
+"t": "Interfacial charge redistribution in CuO/LaCoO3 enables efficient electrocatalytic NOx− reduction following plasma-assisted N2 oxidation",
+"j": "Chemical Engineering Journal",
+"f": [
+"ec-other"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.cej.2026.185105",
+"x": "2026-12-07 05:29"
+},
+{
+"id": "10.1016_j.cej.2026.184986",
+"t": "Copper nanowire/aramid nanofiber interlayer for coupled ion transport and Zn nucleation toward stable Zn anodes",
+"j": "Chemical Engineering Journal",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.cej.2026.184986",
+"x": "2026-12-07 05:29"
+},
+{
+"id": "10.1016_j.electacta.2026.150599",
+"t": "Enhanced Stability and Intrinsic OER Performance by Mesoporous Urchin-Like NiCo2O4/IrO2 Heterostructure in Alkaline Media",
+"j": "Electrochimica Acta",
+"f": [
+"ec-water"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.electacta.2026.150599",
+"x": "2026-12-07 05:29"
+},
+{
+"id": "10.1016_j.electacta.2026.150598",
+"t": "Thermal Oxidation of Titanium: Effects on Corrosion Protection and Interfacial Charge Transport for Dimensionally Stable Anode Applications",
+"j": "Electrochimica Acta",
+"f": [
+"ec-corr"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.electacta.2026.150598",
+"x": "2026-12-07 05:29"
+},
+{
+"id": "10.1016_j.ijhydene.2026.159029",
+"t": "Cross-Scale Optimization of Trapezoidal Flow Channels in PEM Electrolyzers: From Device-Level Enhancement to System-Level Design Justification",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"ec-water"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.ijhydene.2026.159029",
+"x": "2026-12-07 05:29"
+},
+{
+"id": "10.1002_smll.77108",
+"t": "Non‐Invasive Magnetohydrodynamic Regulation of Mn‐Based Cathodes to Suppress Jahn–Teller Distortion for Enhanced High‐Temperature Cycling Performance",
+"j": "Small",
+"f": [
+"ec-other"
+],
+"d": "2026-12-06",
+"doi": "10.1002/smll.77108",
+"x": "2026-12-07 05:29",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77076",
+"t": "Asymmetric Electrolyte with Engineered Interfacial Layers for High‐Performance Solid‐State Lithium Metal Batteries",
+"j": "Small",
+"f": [
+"ec-li",
+"ec-ss"
+],
+"d": "2026-12-06",
+"doi": "10.1002/smll.77076",
+"x": "2026-12-07 05:29",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77110",
+"t": "MOF‐on‐MOF Heterointerface Engineering for Enhanced Oxygen Evolution via Interfacial Charge Redistribution",
+"j": "Small",
+"f": [
+"ec-water"
+],
+"d": "2026-12-06",
+"doi": "10.1002/smll.77110",
+"x": "2026-12-07 05:29",
+"hb": 1
+},
+{
+"id": "10.1002_smll.76116",
+"t": "Modeling Voltammetry and Determining Molecular Time of Flight in a Soap Microfilm",
+"j": "Small",
+"f": [
+"ec-other"
+],
+"d": "2026-12-06",
+"doi": "10.1002/smll.76116",
+"x": "2026-12-07 05:29",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77065",
+"t": "Tuning Hydrophobicity in Polymeric Redox Materials for Electrochemical Capture of Long‐Chain Perfluoroalkyl Substances",
+"j": "Small",
+"f": [
+"ec-env"
+],
+"d": "2026-12-06",
+"doi": "10.1002/smll.77065",
+"x": "2026-12-07 05:29",
+"hb": 1
+},
+{
+"id": "10.1016_j.apenergy.2026.129429",
+"t": "Component-associated thermal-runaway gas evolution in low-temperature-aged NCA/graphite lithium-ion batteries",
+"j": "Applied Energy",
+"f": [
+"ec-li"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.apenergy.2026.129429",
+"x": "2026-12-07 05:29"
+},
+{
+"id": "10.1016_j.jallcom.2026.192953",
+"t": "Regulating the interfacial electronic structure of the Fe2O3/Ni3S2 heterojunction for enhanced hydrogen evolution and simulated seawater electrolysis",
+"j": "Journal of Alloys and Compounds",
+"f": [
+"ec-water"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.jallcom.2026.192953",
+"x": "2026-12-07 05:29"
+},
 {
 "id": "10.1016_j.est.2026.126037",
 "t": "Synergistic solvation modulation and hydrogen-bond reconstruction via symmetric diamide for alkaline zinc-iron flow batteries",

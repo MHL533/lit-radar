@@ -1,6 +1,131 @@
 {
-"updated": "2026-12-06 05:44",
+"updated": "2026-12-06 11:54",
 "papers": [
+{
+"id": "10.1016_j.seppur.2026.141153",
+"t": "Enhanced PFAS removal performance by Fe-TA modified polymerized RO membranes",
+"j": "Separation and Purification Technology",
+"f": [
+"mem-other"
+],
+"d": "2026-12-05",
+"doi": "10.1016/j.seppur.2026.141153",
+"x": "2026-12-06 11:42"
+},
+{
+"id": "10.1016_j.seppur.2026.141189",
+"t": "Co-architected Ti3C2TX MXene-deep eutectic hybrid membranes for high-flux, fouling-resistant treatment of chromophore-laden wastewater",
+"j": "Separation and Purification Technology",
+"f": [
+"2d-mem",
+"mem-process",
+"fouling"
+],
+"d": "2026-12-05",
+"doi": "10.1016/j.seppur.2026.141189",
+"x": "2026-12-06 11:42"
+},
+{
+"id": "10.1016_j.jece.2026.126202",
+"t": "Porous silica nanosheet-intercalated graphene oxide membranes with multidirectional nanochannels for efficient dye/salt separation",
+"j": "Journal of Environmental Chemical Engineering",
+"f": [
+"2d-mem"
+],
+"d": "2026-12-05",
+"doi": "10.1016/j.jece.2026.126202",
+"x": "2026-12-06 11:42"
+},
+{
+"id": "10.1016_j.jcis.2026.142156",
+"t": "Activating carbon shell via Co3SnC/Co heterostructured core for accelerated volmer kinetics in alkaline hydrogen evolution",
+"j": "Journal of Colloid and Interface Science",
+"f": [
+"ec-water"
+],
+"d": "2026-12-05",
+"doi": "10.1016/j.jcis.2026.142156",
+"x": "2026-12-06 11:42"
+},
+{
+"id": "10.1016_j.jcis.2026.142145",
+"t": "Electrochemical reconstruction and electrode architecture in bismuth subcarbonate/carbon nanotube composites for selective CO2 electroreduction to formate",
+"j": "Journal of Colloid and Interface Science",
+"f": [
+"ec-co2"
+],
+"d": "2026-12-05",
+"doi": "10.1016/j.jcis.2026.142145",
+"x": "2026-12-06 11:42"
+},
+{
+"id": "10.1016_j.jcis.2026.142158",
+"t": "Interfacial built-in electric field drives non-radical pathway switching from singlet oxygen to high-valent iron-oxo species for selective oxidation in high-chloride water",
+"j": "Journal of Colloid and Interface Science",
+"f": [
+"aop-water"
+],
+"d": "2026-12-05",
+"doi": "10.1016/j.jcis.2026.142158",
+"x": "2026-12-06 11:42"
+},
+{
+"id": "10.1016_j.electacta.2026.150590",
+"t": "Correlation of PEMFC performance with cathode catalyst layer pore structure",
+"j": "Electrochimica Acta",
+"f": [
+"ec-fc"
+],
+"d": "2026-12-05",
+"doi": "10.1016/j.electacta.2026.150590",
+"x": "2026-12-06 11:42"
+},
+{
+"id": "10.1016_j.ensm.2026.105712",
+"t": "Capacity-Contributing Amorphous Oxychloride Electrolytes for All-Solid-State Sodium Batteries",
+"j": "Energy Storage Materials",
+"f": [
+"ec-ss",
+"ec-beyond"
+],
+"d": "2026-12-05",
+"doi": "10.1016/j.ensm.2026.105712",
+"x": "2026-12-06 11:42"
+},
+{
+"id": "10.1016_j.apenergy.2026.129380",
+"t": "Coupled component-level design methodology for PEMFC systems in eVTOL aircraft",
+"j": "Applied Energy",
+"f": [
+"ec-fc"
+],
+"d": "2026-12-05",
+"doi": "10.1016/j.apenergy.2026.129380",
+"x": "2026-12-06 11:42"
+},
+{
+"id": "10.1016_j.ces.2026.125814",
+"t": "Bimetallic Pt–Fe/Ce0.75Zr0.25O2 catalysts prepared by galvanic replacement: structural organization and catalytic performance in water gas shift reaction in reformate-simulated gas",
+"j": "Chemical Engineering Science",
+"f": [
+"ec-corr"
+],
+"d": "2026-12-05",
+"doi": "10.1016/j.ces.2026.125814",
+"x": "2026-12-06 11:42"
+},
+{
+"id": "10.1016_j.microc.2026.120560",
+"t": "Selective detection of cereulide in complex food matrices by a biomimetic imprinted electrochemical sensor based on MWCNT- COOH/LaCoO3 nanocomposite material",
+"j": "Microchemical Journal",
+"f": [
+"ec-sensor",
+"mip-sensor"
+],
+"d": "2026-12-05",
+"doi": "10.1016/j.microc.2026.120560",
+"x": "2026-12-06 11:42"
+},
 {
 "id": "10.1016_j.ijhydene.2026.158950",
 "t": "Hierarchical speed planning and energy management for fuel cell hybrid electric vehicles using multi-objective MPC and improved D3QN",

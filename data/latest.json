@@ -1,6 +1,178 @@
 {
-"updated": "2026-12-07 05:48",
+"updated": "2026-12-07 12:14",
 "papers": [
+{
+"id": "10.1007_s40820-026-02361-y",
+"t": "Data-Driven Bio-Inspired Charge Regulation of Catalyst/Ionomer Interfaces for Efficient Acidic Water Electrolysis",
+"j": "Nano-Micro Letters",
+"f": [
+"ec-water"
+],
+"d": "2026-12-07",
+"doi": "10.1007/s40820-026-02361-y",
+"x": "2026-12-07 12:02",
+"hb": 1
+},
+{
+"id": "10.1016_j.seppur.2026.141204",
+"t": "Atmosphere pretreatment-induced alloy structural reconstruction of PtCu/CeO2 catalyst for efficient toluene oxidation",
+"j": "Separation and Purification Technology",
+"f": [
+"aop-gas"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.seppur.2026.141204",
+"x": "2026-12-07 12:02"
+},
+{
+"id": "10.1016_j.seppur.2026.141206",
+"t": "Insight into the capture of rare earth lutetium(III) on multimer-enhanced ion-imprinted polymers by approximate site energy distribution",
+"j": "Separation and Purification Technology",
+"f": [
+"mip-sep"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.seppur.2026.141206",
+"x": "2026-12-07 12:02"
+},
+{
+"id": "10.1016_j.cej.2026.185040",
+"t": "Electrocatalytic inactivation of antibiotic-resistant bacteria and removal of antibiotic resistance genes from livestock wastewater using Cu-doped Ni3S2/NF",
+"j": "Chemical Engineering Journal",
+"f": [
+"ec-other"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.cej.2026.185040",
+"x": "2026-12-07 12:02"
+},
+{
+"id": "10.1016_j.cej.2026.185113",
+"t": "Built-in field accelerated co-reactant activation enhanced Zr-MOF cathodic electrochemiluminescence biosensor for zearalenone",
+"j": "Chemical Engineering Journal",
+"f": [
+"ec-sensor"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.cej.2026.185113",
+"x": "2026-12-07 12:02"
+},
+{
+"id": "10.1016_j.cej.2026.185120",
+"t": "Building a robust and dynamic Zn2+ coordination reservoir via hydrogen-bonded interfacial network of zinc tartrate/chitosan for durable aqueous zinc-ion batteries",
+"j": "Chemical Engineering Journal",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.cej.2026.185120",
+"x": "2026-12-07 12:02"
+},
+{
+"id": "10.1016_j.jhazmat.2026.144454",
+"t": "Imine-based covalent organic frameworks with copolar charge transfer pathways for efficient photocatalytic Cr(VI) reduction and paracetamol degradation",
+"j": "Journal of Hazardous Materials",
+"f": [
+"cof"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.jhazmat.2026.144454",
+"x": "2026-12-07 12:02"
+},
+{
+"id": "10.1016_j.jece.2026.126208",
+"t": "Fabrication of high-performance ultrafiltration membranes incorporated with polydopamine-grafted zwitterionic nanofillers",
+"j": "Journal of Environmental Chemical Engineering",
+"f": [
+"uf-mf"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.jece.2026.126208",
+"x": "2026-12-07 12:02"
+},
+{
+"id": "10.1016_j.electacta.2026.150596",
+"t": "Grain Boundary-Directed Dealloying of Electroplated Ni-P Electrocatalysts for Efficient and Durable Alkaline Oxygen Evolution",
+"j": "Electrochimica Acta",
+"f": [
+"ec-water",
+"ec-corr"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.electacta.2026.150596",
+"x": "2026-12-07 12:02"
+},
+{
+"id": "10.1016_j.electacta.2026.150595",
+"t": "Regulating Working-State Zn Interfacial Chemistry with a Permanently Charged Molecule for Reversible Aqueous Zinc Batteries",
+"j": "Electrochimica Acta",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.electacta.2026.150595",
+"x": "2026-12-07 12:02"
+},
+{
+"id": "10.1002_advs.79172",
+"t": "Enhanced Pt d‐Electron Delocalization Induced by Moderate Chemical Disorder Empowers High‐Entropy Pt(FeCoNiCu) 3 Intermetallic with Superior ORR Performance",
+"j": "Advanced Science",
+"f": [
+"ec-fc"
+],
+"d": "2026-12-06",
+"doi": "10.1002/advs.79172",
+"x": "2026-12-07 12:02",
+"hb": 1
+},
+{
+"id": "10.1002_advs.79182",
+"t": "Electrochemical Synthesis of Bis(difluoromethylated) Allenes Enabled by a Heterobifunctional Difluoromethylating Reagent",
+"j": "Advanced Science",
+"f": [
+"ec-synth"
+],
+"d": "2026-12-06",
+"doi": "10.1002/advs.79182",
+"x": "2026-12-07 12:02",
+"hb": 1
+},
+{
+"id": "10.1002_advs.79157",
+"t": "Tracing Dissolved Iridium in Proton Exchange Membrane Water Electrolysis Using Operando Hard‐X‐Ray Fluorescence",
+"j": "Advanced Science",
+"f": [
+"ec-water"
+],
+"d": "2026-12-06",
+"doi": "10.1002/advs.79157",
+"x": "2026-12-07 12:02",
+"hb": 1
+},
+{
+"id": "10.1002_advs.79159",
+"t": "Zwitterionic Cellulose Hydrogel Electrolytes for Coupled Zn 2+ Transport and Solvation Regulation in Durable Flexible Zinc Batteries",
+"j": "Advanced Science",
+"f": [
+"ec-ss",
+"ec-beyond"
+],
+"d": "2026-12-06",
+"doi": "10.1002/advs.79159",
+"x": "2026-12-07 12:02",
+"hb": 1
+},
+{
+"id": "10.1016_j.ces.2026.125854",
+"t": "Strengthen Ru-W-Ce interaction via construction of WO3 nano-islands for efficient toluene and chlorobenzene catalytic oxidation",
+"j": "Chemical Engineering Science",
+"f": [
+"aop-gas"
+],
+"d": "2026-12-06",
+"doi": "10.1016/j.ces.2026.125854",
+"x": "2026-12-07 12:02"
+},
 {
 "id": "10.1016_j.cej.2026.185105",
 "t": "Interfacial charge redistribution in CuO/LaCoO3 enables efficient electrocatalytic NOx− reduction following plasma-assisted N2 oxidation",
@@ -29998,110 +30170,6 @@
 "x": "2026-11-30 18:34",
 "hb": 1,
 "tz": "通过静态和脉冲电位在空间分布的铜-钨单原子催化剂上调控电化学尿素合成路径的研究"
-},
-{
-"id": "10.1007_s00604-026-08567-6",
-"t": "A d​ual-nanocomposite-mediated electrochemiluminescence resonance energy transfer ​ immunosensor based on ABEI/PtNi/UiO-66-NH2 and MnO2/CoMOF for sensitive determination of Nectin-4",
-"j": "Microchimica Acta",
-"f": [
-"ec-sensor"
-],
-"d": "2026-11-30",
-"doi": "10.1007/s00604-026-08567-6",
-"x": "2026-11-30 11:58",
-"tz": "一种基于ABEI/PtNi/UiO-66-NH2和MnO2/CoMOF的双纳米复合物介导的电化学发光共振能量转移免疫传感器用于敏感测定Nectin-4"
-},
-{
-"id": "10.1002_aenm.71891",
-"t": "Carbon Corrosion in Electrochemical Energy Storage Systems: The Hidden Barrier to Long‐Term Stability",
-"j": "Advanced Energy Materials",
-"f": [
-"ec-corr"
-],
-"d": "2026-11-29",
-"doi": "10.1002/aenm.71891",
-"x": "2026-11-30 11:58",
-"hb": 1,
-"tz": "电化学储能系统中的碳腐蚀：长期稳定性隐性障碍"
-},
-{
-"id": "10.1002_aenm.71884",
-"t": "Dual‐Functional Interfacial Molecular Bridge for Efficient and Stable Inverted Perovskite Solar Cells",
-"j": "Advanced Energy Materials",
-"f": [
-"psc-stab",
-"psc-int"
-],
-"d": "2026-11-29",
-"doi": "10.1002/aenm.71884",
-"x": "2026-11-30 11:58",
-"hb": 1,
-"tz": "高效稳定的倒置钙钛矿太阳能电池的双功能界面分子桥"
-},
-{
-"id": "10.1002_advs.78909",
-"t": "Synergistic Interaction of Cobalt Carbodiimide on Oxidized Carbon Nanotubes for Enhanced Electrocatalytic Oxygen Reduction",
-"j": "Advanced Science",
-"f": [
-"ec-fc"
-],
-"d": "2026-11-29",
-"doi": "10.1002/advs.78909",
-"x": "2026-11-30 11:58",
-"hb": 1,
-"tz": "氧化碳纳米管上钴碳二亚胺的协同作用增强电催化氧还原反应"
-},
-{
-"id": "10.1002_advs.79071",
-"t": "Layered Semiconducting Polyoxomolybdate‐Cluster Organic Framework Anodes Enabled by Photochromism/Thermochromism for High‐Performance Potassium‐Ion Batteries",
-"j": "Advanced Science",
-"f": [
-"ec-beyond"
-],
-"d": "2026-11-29",
-"doi": "10.1002/advs.79071",
-"x": "2026-11-30 11:58",
-"hb": 1,
-"tz": "光致变色/热致变色层状半导体多钼酸盐簇有机框架负极材料用于高性能钾离子电池"
-},
-{
-"id": "10.1002_advs.78979",
-"t": "Tuning the Intrinsic Properties of Lithium Fluoride Interphase for Enhanced Li + Transport in Lithium Metal Batteries",
-"j": "Advanced Science",
-"f": [
-"ec-li"
-],
-"d": "2026-11-29",
-"doi": "10.1002/advs.78979",
-"x": "2026-11-30 11:58",
-"hb": 1,
-"tz": "调谐锂氟化物界面的固有性质以增强锂金属电池中锂离子传输"
-},
-{
-"id": "10.26599_fshw.2026.9251352",
-"t": "Microplastics from polystyrene and polyethylene posed reproductive toxicity on male mice through regulating RXFP2 m 6 A/mTOR/PI3K/NF-&amp;kappa;B axis",
-"j": "Food Science and Human Wellness",
-"f": [
-"mp"
-],
-"d": "2026-11-24",
-"doi": "10.26599/fshw.2026.9251352",
-"x": "2026-11-30 11:58",
-"hb": 1,
-"tz": "聚苯乙烯和聚乙烯微塑料通过调节RXFP2 m6A/mTOR/PI3K/NF-κB轴对雄性小鼠造成生殖毒性"
-},
-{
-"id": "10.26599_fshw.2026.9251363",
-"t": "Food-Relevant Oral Exposure of Secondary Microplastics Disrupts Intestinal Barrier Homeostasis via ROS/RNS-MAPK in Mice",
-"j": "Food Science and Human Wellness",
-"f": [
-"mp"
-],
-"d": "2026-11-17",
-"doi": "10.26599/fshw.2026.9251363",
-"x": "2026-11-30 11:58",
-"hb": 1,
-"tz": "食物相关口腔暴露于二次微塑料通过ROS/RNS-MAPK途径扰乱小鼠肠屏障稳态"
 }
 ]
 }

@@ -1,6 +1,353 @@
 {
-"updated": "2026-12-10 08:51",
+"updated": "2026-12-10 12:46",
 "papers": [
+{
+"id": "10.1016_j.memsci.2026.126514",
+"t": "Development and testing of novel poly(epoxyether) asymmetric membranes in a high-throughput pH-stable filtration unit",
+"j": "Journal of Membrane Science",
+"f": [
+"mem-other"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.memsci.2026.126514",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.memsci.2026.126510",
+"t": "Self-templating assembly of micrometre-thick high crystallinity covalent organic framework membranes for molecular separation",
+"j": "Journal of Membrane Science",
+"f": [
+"2d-mem"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.memsci.2026.126510",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.memsci.2026.126511",
+"t": "Interpretation of fouling characteristics in a pilot-scale powdered sulfur-fed vibrating membrane bioreactor treating carbon-redirected wastewater",
+"j": "Journal of Membrane Science",
+"f": [
+"mbr",
+"mem-process",
+"fouling"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.memsci.2026.126511",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.desal.2026.121127",
+"t": "Molecular-scale liquid-gas interfacial heating for ultra-efficient water desalination in membrane distillation",
+"j": "Desalination",
+"f": [
+"md"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.desal.2026.121127",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.seppur.2026.141255",
+"t": "Fe-modified MnCe/TiO2 catalysts with robust Fe-Mn-Ce interplay for simultaneous elimination of NOx, VOCs and CO: superior tolerance to calcium poisoning",
+"j": "Separation and Purification Technology",
+"f": [
+"aop-gas"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.seppur.2026.141255",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.watres.2026.127513",
+"t": "Battery-Inspired Electron Buffering Interface for Directional Electron Transfer in Photo-Piezocatalytic Defluorination of Perfluorooctanoic Acid",
+"j": "Water Research",
+"f": [
+"ec-other"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.watres.2026.127513",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.watres.2026.127514",
+"t": "Dual-Interfacial Engineering Enables Matching Kinetics of Nitrite and Active Hydrogen for Boosting Nitrate Electroreduction",
+"j": "Water Research",
+"f": [
+"ec-n"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.watres.2026.127514",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.cej.2026.185269",
+"t": "Membrane-free electrochemical recovery upcycles wastewater phosphorus into biochar-based fertilizers with distinct agronomic effects for circular agriculture",
+"j": "Chemical Engineering Journal",
+"f": [
+"mem-other",
+"ec-env"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.cej.2026.185269",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.cej.2026.185108",
+"t": "Upcycling spent LiFePO4 through borate-assisted lattice repair for high-rate and stable lithium storage",
+"j": "Chemical Engineering Journal",
+"f": [
+"ec-li"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.cej.2026.185108",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.cej.2026.185215",
+"t": "Complementary control of PTFE reduction and electrode mechanics in high-loading dry graphite anodes",
+"j": "Chemical Engineering Journal",
+"f": [
+"ec-li"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.cej.2026.185215",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.marpolbul.2026.120680",
+"t": "Diffuse plastic littering drives microplastic characteristics in road runoff: Field evidence and source implications from an urban catchment in India",
+"j": "Marine Pollution Bulletin",
+"f": [
+"mp"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.marpolbul.2026.120680",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.ecoenv.2026.121167",
+"t": "Neurobiological responses to polystyrene nanoplastic exposure in zebrafish and cultured hippocampal neurons",
+"j": "Ecotoxicology and Environmental Safety",
+"f": [
+"mp"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.ecoenv.2026.121167",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.ecoenv.2026.121171",
+"t": "Responses of Raphidiopsis raciborskii to pristine and UV–Fenton-aged PVC microplastics",
+"j": "Ecotoxicology and Environmental Safety",
+"f": [
+"mp"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.ecoenv.2026.121171",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.jcis.2026.142183",
+"t": "Integrated electrodes for mechanically robust water splitting at ampere-level currents",
+"j": "Journal of Colloid and Interface Science",
+"f": [
+"ec-water"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.jcis.2026.142183",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.ceramint.2026.155868",
+"t": "Enhanced interfacial adhesion of electrodeposited copper on silicon nitride ceramic substrates via a sol-gel-derived titanium dioxide interlayer",
+"j": "Ceramics International",
+"f": [
+"ec-corr"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.ceramint.2026.155868",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.electacta.2026.150594",
+"t": "Sodium Ion structural battery composites: proof of concept to reality and performance enhancement",
+"j": "Electrochimica Acta",
+"f": [
+"ec-other"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.electacta.2026.150594",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.electacta.2026.150619",
+"t": "Corrosion inhibition of 2017A aluminum alloy in 0.5 M HCl medium using a coordination polymer",
+"j": "Electrochimica Acta",
+"f": [
+"ec-corr"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.electacta.2026.150619",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.ensm.2026.105727",
+"t": "Intrinsic Reaction Kinetics in Multiphase Intercalation Electrodes Revealed through Coupled Population Dynamics",
+"j": "Energy Storage Materials",
+"f": [
+"ec-other"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.ensm.2026.105727",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.jechem.2026.11.065",
+"t": "Precursor reconstruction regulating carbon layer stacking and closed-pore connectivity for enhanced plateau sodium storage in hard carbon",
+"j": "Journal of Energy Chemistry",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.jechem.2026.11.065",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.jechem.2026.11.066",
+"t": "Revealing dual energy storage mechanism and synergistic interlayer strain counterbalance of composite cathode in highly reversible iodine batteries",
+"j": "Journal of Energy Chemistry",
+"f": [
+"ec-other"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.jechem.2026.11.066",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.est.2026.125975",
+"t": "Carbon crafted: Unlocking Li/Na/K-ion battery potential through polyol-based solvothermal engineering",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-other"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.est.2026.125975",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.esci.2026.100690",
+"t": "Epitaxial oxygen-defect energetics prevents slip instability in layered Ni-rich cathodes",
+"j": "eScience",
+"f": [
+"ec-li"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.esci.2026.100690",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1021_jacs.6c17631",
+"t": "Electron Accumulation at Low-Coordination Single-Atom Co Sites Promotes Iodine Redox in Aqueous Zinc–Iodine Batteries",
+"j": "Journal of the American Chemical Society",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-10",
+"doi": "10.1021/jacs.6c17631",
+"x": "2026-12-10 12:33",
+"hb": 1
+},
+{
+"id": "10.1016_j.plantsci.2026.113645",
+"t": "Integrated systems level analysis of metabolic and ionomic responses to combined polystyrene nanoplastics and cadmium stress in wheat: a PLS-SEM approach",
+"j": "Plant Science",
+"f": [
+"mp"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.plantsci.2026.113645",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.polymdegradstab.2026.112653",
+"t": "Embedded Inorganic Pigments Promote or Inhibit the Photoaging of Polyethylene Nanoplastics through Distinct Mechanisms",
+"j": "Polymer Degradation and Stability",
+"f": [
+"mp"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.polymdegradstab.2026.112653",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.joei.2026.102794",
+"t": "Study on Catalytic CO Hydrogenation to Alcohols over Cu-Mo Catalysts Prepared with 1,2-Propanediol as Solvent",
+"j": "Journal of the Energy Institute",
+"f": [
+"aop-gas"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.joei.2026.102794",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.microc.2026.120613",
+"t": "Fe₃O₄/MWCNT nanocomposite modified glassy carbon electrode as an electrochemical sensor for chlorpromazine",
+"j": "Microchemical Journal",
+"f": [
+"ec-sensor"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.microc.2026.120613",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1038_s41545-026-00654-8",
+"t": "Achieving carbon sequestration via electrolysis of domestic sewage",
+"j": "npj Clean Water",
+"f": [
+"ec-other"
+],
+"d": "2026-12-10",
+"doi": "10.1038/s41545-026-00654-8",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1016_j.triboint.2026.113118",
+"t": "Dual-functional additive for corrosion inhibition and Fenton activation in neutral-pH tungsten chemical mechanical planarization",
+"j": "Tribology International",
+"f": [
+"ec-corr"
+],
+"d": "2026-12-10",
+"doi": "10.1016/j.triboint.2026.113118",
+"x": "2026-12-10 12:33"
+},
+{
+"id": "10.1021_acs.inorgchem.6c04973",
+"t": "Ultrasonic Pulse Electrodeposition of Ni−TiN Composite Coatings on Q235 Steel with Enhanced Wear and Corrosion Resistance",
+"j": "Inorganic Chemistry",
+"f": [
+"ec-corr"
+],
+"d": "2026-12-10",
+"doi": "10.1021/acs.inorgchem.6c04973",
+"x": "2026-12-10 12:33",
+"hb": 1
+},
+{
+"id": "10.26599_nr.2027.94909384",
+"t": "Atomic-precise Cd-doped gold nanoclusters: inner-shell doping versus surface doping for CO 2 electroreduction",
+"j": "Nano Research",
+"f": [
+"ec-other"
+],
+"d": "2026-12-01",
+"doi": "10.26599/nr.2027.94909384",
+"x": "2026-12-10 12:33",
+"hb": 1
+},
 {
 "id": "10.1021_acsami.6c20421",
 "t": "Zwitterionic Anchoring, Electrostatic Shielding, and pH Buffering: A Triple-Synergy Additive for Ultrastable Zinc Anodes in Aqueous Batteries",

@@ -1,6 +1,72 @@
 {
-"updated": "2026-12-13 13:37",
+"updated": "2026-12-13 18:04",
 "papers": [
+{
+"id": "10.1016_j.apcatb.2026.127926",
+"t": "Bioinspired microenvironment engineering of porous framework catalysts for high-efficiency nitrogen electroreduction",
+"j": "Applied Catalysis B: Environment and Energy",
+"f": [
+"ec-other"
+],
+"d": "2026-12-13",
+"doi": "10.1016/j.apcatb.2026.127926",
+"x": "2026-12-13 17:55"
+},
+{
+"id": "10.1016_j.jece.2026.126284",
+"t": "Engineering Interfacial Electron Transfer in MOF-Integrated BiOCl/MoSe₂ S-Scheme Heterojunction for Sulfanilamide Photodegradation",
+"j": "Journal of Environmental Chemical Engineering",
+"f": [
+"mof"
+],
+"d": "2026-12-13",
+"doi": "10.1016/j.jece.2026.126284",
+"x": "2026-12-13 17:55"
+},
+{
+"id": "10.1016_j.snb.2026.141414",
+"t": "An Electrochemical Biosensor Coupling Enhanced G4 DNAzyme Catalysis with Chronocoulometric Readout for Ultrasensitive Detection of EML4–ALK Variant 1",
+"j": "Sensors and Actuators B: Chemical",
+"f": [
+"ec-sensor"
+],
+"d": "2026-12-13",
+"doi": "10.1016/j.snb.2026.141414",
+"x": "2026-12-13 17:55"
+},
+{
+"id": "10.1016_j.apenergy.2026.129457",
+"t": "Multi-agent based stochastic game equilibrium model and comprehensive synergistic effect evaluation method for inter-provincial entities toward national unified electricity, carbon and green certificate coupling market",
+"j": "Applied Energy",
+"f": [
+"abm"
+],
+"d": "2026-12-13",
+"doi": "10.1016/j.apenergy.2026.129457",
+"x": "2026-12-13 17:55"
+},
+{
+"id": "10.1016_j.enconman.2026.122526",
+"t": "Thermodynamic distinction between open- and closed-loop SOFC systems: Implications for Rankine cycle hybridization",
+"j": "Energy Conversion and Management",
+"f": [
+"ec-fc"
+],
+"d": "2026-12-13",
+"doi": "10.1016/j.enconman.2026.122526",
+"x": "2026-12-13 17:55"
+},
+{
+"id": "10.1016_j.ccr.2026.218908",
+"t": "A comprehensive review of electrode materials, energy storage mechanisms, electrolytes, and future perspectives for emerging aqueous copper-ion batteries",
+"j": "Coordination Chemistry Reviews",
+"f": [
+"ec-other"
+],
+"d": "2026-12-13",
+"doi": "10.1016/j.ccr.2026.218908",
+"x": "2026-12-13 17:55"
+},
 {
 "id": "10.1021_acsami.6c20831",
 "t": "Co-production of Furoic Acid and Green Hydrogen by Electrocatalytic Oxidative Dehydrogenation of Furfural over Cu6Sn5 Alloy",
@@ -34122,163 +34188,6 @@
 "Global and Planetary Change"
 ],
 "tz": "超出年度水面面积：洞庭湖季节性淹没路径及湖岸暴露研究"
-},
-{
-"id": "10.1016_j.desal.2026.121116",
-"t": "Resin-assisted bipolar membrane electrodialysis for post-RO boron polishing in seawater desalination",
-"j": "Desalination",
-"f": [
-"ro-fo",
-"iem-ed"
-],
-"d": "2026-12-06",
-"doi": "10.1016/j.desal.2026.121116",
-"x": "2026-12-06 17:27",
-"tz": "树脂辅助 bipolar 膜电渗析在海水淡化反渗透后硼精抛中的应用"
-},
-{
-"id": "10.1016_j.desal.2026.121125",
-"t": "Hofmeister-regulated ion channels for autonomous trace lithium enrichment driven by salinity gradient",
-"j": "Desalination",
-"f": [
-"osmotic-energy"
-],
-"d": "2026-12-06",
-"doi": "10.1016/j.desal.2026.121125",
-"x": "2026-12-06 17:27",
-"tz": "霍夫迈斯特调控离子通道驱动盐度梯度自主富集微锂"
-},
-{
-"id": "10.1016_j.seppur.2026.141203",
-"t": "Selective electrochemical degradation of RDX and HMX in ammonium nitrate-rich energetics wastewater: toward resource recovery from industrial effluents",
-"j": "Separation and Purification Technology",
-"f": [
-"ec-env"
-],
-"d": "2026-12-06",
-"doi": "10.1016/j.seppur.2026.141203",
-"x": "2026-12-06 17:27",
-"tz": "选择性电化学降解铵硝酸盐富集 energetic 废水中 RDX 和 HMX：工业废水资源回收方向"
-},
-{
-"id": "10.1016_j.cej.2026.185020",
-"t": "Additive manufacturing for all-solid-state batteries: Engineering interfaces and architectures to overcome critical challenges",
-"j": "Chemical Engineering Journal",
-"f": [
-"ec-ss"
-],
-"d": "2026-12-06",
-"doi": "10.1016/j.cej.2026.185020",
-"x": "2026-12-06 17:27",
-"tz": "全固态电池的增材制造：工程界面与架构以克服关键挑战"
-},
-{
-"id": "10.1016_j.apcatb.2026.127899",
-"t": "Dual-Template-Assisted Electron Modulation for Designing Iron-Manganese Oxides Supported on Hierarchical Porous Carbon as advanced electrode catalyst boosting Zinc-Air Battery",
-"j": "Applied Catalysis B: Environment and Energy",
-"f": [
-"ec-lis"
-],
-"d": "2026-12-06",
-"doi": "10.1016/j.apcatb.2026.127899",
-"x": "2026-12-06 17:27",
-"tz": "双模板辅助电子调控设计层级多孔碳支持的铁锰氧化物作为先进电极催化剂提升锌空电池"
-},
-{
-"id": "10.1016_j.jece.2026.126204",
-"t": "Efficient photo-Fenton-like catalytic degradation for pharmaceutical and personal care products in wastewater over C/Fe(III) co-doped g-C3N4 mediated peroxymonosulfate activation",
-"j": "Journal of Environmental Chemical Engineering",
-"f": [
-"aop-water"
-],
-"d": "2026-12-06",
-"doi": "10.1016/j.jece.2026.126204",
-"x": "2026-12-06 17:27",
-"tz": "高效C/Fe(III)共掺杂g-C3N4介导过一硫酸盐激活的类Fenton光催化降解污水中制药和个人护理产品"
-},
-{
-"id": "10.1016_j.ensm.2026.105717",
-"t": "High-Throughput Defect Engineering of LiFe0.5Mn1.5O4 Spinel Cathodes: Linking Fe point defects to electrochemical performance",
-"j": "Energy Storage Materials",
-"f": [
-"ec-other"
-],
-"d": "2026-12-06",
-"doi": "10.1016/j.ensm.2026.105717",
-"x": "2026-12-06 17:27",
-"tz": "高通量缺陷工程优化LiFe0.5Mn1.5O4 尖晶石正极：连接Fe点缺陷与电化学性能"
-},
-{
-"id": "10.1016_j.ensm.2026.105713",
-"t": "Structural convergence of partially disordered Mn-rich cathodes",
-"j": "Energy Storage Materials",
-"f": [
-"ec-other"
-],
-"d": "2026-12-06",
-"doi": "10.1016/j.ensm.2026.105713",
-"x": "2026-12-06 17:27",
-"tz": "部分无序高锰正极的结构趋同"
-},
-{
-"id": "10.1016_j.est.2026.126039",
-"t": "Catalytic polysulfide conversion enabled by MOF-808/VS2 composite separator for fast redox kinetics in lithium-sulfur batteries",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-lis"
-],
-"d": "2026-12-06",
-"doi": "10.1016/j.est.2026.126039",
-"x": "2026-12-06 17:27",
-"tz": "MOF-808/VS2复合隔膜催化多硫化物转化实现锂硫电池快速氧化还原动力学"
-},
-{
-"id": "10.1016_j.est.2026.126146",
-"t": "Full-scale fire behavior and multi-hazard evolution of two battery electric vehicles under thermal runaway conditions",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-other"
-],
-"d": "2026-12-06",
-"doi": "10.1016/j.est.2026.126146",
-"x": "2026-12-06 17:27",
-"tz": "两种电池电动车辆在热失控条件下的全尺度火灾行为及多灾害演变"
-},
-{
-"id": "10.1016_j.bios.2026.119490",
-"t": "Additively Manufactured Solid-Contact Reference Electrode for Aqueous Electrochemical Sensing",
-"j": "Biosensors and Bioelectronics",
-"f": [
-"ec-sensor"
-],
-"d": "2026-12-06",
-"doi": "10.1016/j.bios.2026.119490",
-"x": "2026-12-06 17:27",
-"tz": "增材制造固体接触参比电极用于 aqueous 电化学传感"
-},
-{
-"id": "10.1016_j.apcata.2026.121362",
-"t": "Synergy of interlayer expansion and vanadium doping in ultrathin ReS2 nanosheets for enhanced hydrogen evolution reaction",
-"j": "Applied Catalysis A: General",
-"f": [
-"ec-water"
-],
-"d": "2026-12-06",
-"doi": "10.1016/j.apcata.2026.121362",
-"x": "2026-12-06 17:27",
-"tz": "层间扩张与钒掺杂协同效应在超薄ReS2纳米片中的增强析氢反应"
-},
-{
-"id": "10.1016_j.gee.2026.12.004",
-"t": "High-Performance Pyridinic-N and Pyrrolic-N Co-Doped Porous Carbon Nanosphere Catalyst for Hydrogen Peroxide Electrosynthesis and Synergistic Mechanism Elucidation",
-"j": "Green Energy &amp; Environment",
-"f": [
-"ec-synth"
-],
-"d": "2026-12-06",
-"doi": "10.1016/j.gee.2026.12.004",
-"x": "2026-12-06 17:27",
-"tz": "高性能吡啶氮和吡咯氮共掺杂多孔碳纳米球电催化剂及其过氧化氢电合成协同机制解析"
 }
 ]
 }

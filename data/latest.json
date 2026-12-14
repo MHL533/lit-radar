@@ -1,6 +1,497 @@
 {
-"updated": "2026-12-15 00:30",
+"updated": "2026-12-15 03:00",
 "papers": [
+{
+"id": "10.1016_j.memsci.2026.126527",
+"t": "Single-atom interfacial catalytic oxidation enhances anti-fouling and anti-wetting performance in membrane distillation of produced water",
+"j": "Journal of Membrane Science",
+"f": [
+"cat-mem",
+"md",
+"fouling",
+"sac"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.memsci.2026.126527",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.desal.2026.121133",
+"t": "3D/2D BiOI@MXene modified polyethersulfone ultrafiltration membranes for microplastics separation and fouling resistance",
+"j": "Desalination",
+"f": [
+"2d-mem",
+"uf-mf",
+"fouling",
+"mp"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.desal.2026.121133",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.desal.2026.121136",
+"t": "Far-UVC-activated peroxymonosulfate pretreatment mitigates membrane fouling during direct contact membrane distillation of aquaculture wastewater",
+"j": "Desalination",
+"f": [
+"cat-mem",
+"md",
+"fouling",
+"aop-water"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.desal.2026.121136",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.jhazmat.2026.144519",
+"t": "Silver nanoparticle-doped reduced graphene oxide composite catalytic membrane for enhanced iohexol degradation and mitigation of iodinated disinfection by-product formation",
+"j": "Journal of Hazardous Materials",
+"f": [
+"cat-mem",
+"2d-mem"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.jhazmat.2026.144519",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.jhazmat.2026.144524",
+"t": "Photo-Assisted Persulfate Transformation of Running-Track-Derived Microplastics and Its Effects on Chemical Evolution and Aqueous-Phase Bioactivity",
+"j": "Journal of Hazardous Materials",
+"f": [
+"mp"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.jhazmat.2026.144524",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.jhazmat.2026.144508",
+"t": "Ocean Acidification and Surface-Functionalized Nanoplastics Impair Byssal Mechanical Performance in Mytilus coruscus",
+"j": "Journal of Hazardous Materials",
+"f": [
+"mp"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.jhazmat.2026.144508",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.jhazmat.2026.144513",
+"t": "Integrated membrane distillation strategy for simultaneous water desalination and nutrient valorization from saline aquaculture wastewater",
+"j": "Journal of Hazardous Materials",
+"f": [
+"md",
+"mem-process"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.jhazmat.2026.144513",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.jece.2026.126282",
+"t": "Composition-Driven Structural and Electronic Modulation in Cu–Ni Hexacyanocobaltates for Alkaline Oxygen Evolution Reaction",
+"j": "Journal of Environmental Chemical Engineering",
+"f": [
+"ec-water"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.jece.2026.126282",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.envpol.2026.129758",
+"t": "Trophic transfer increases microplastic ingestion and retention in two tropical reef-building corals",
+"j": "Environmental Pollution",
+"f": [
+"mp"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.envpol.2026.129758",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.envpol.2026.129754",
+"t": "Interactions between clay minerals and micro/nanoplastics in aquatic and soil environments: A critical review",
+"j": "Environmental Pollution",
+"f": [
+"mp"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.envpol.2026.129754",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.envpol.2026.129746",
+"t": "One Health impacts of plastics, micro- and nanoplastics and the plastic-associated chemicals: current knowledge, research gaps and future orientations",
+"j": "Environmental Pollution",
+"f": [
+"mp"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.envpol.2026.129746",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.jcis.2026.142202",
+"t": "Boron-doped tubular carbon nitride with in-plane electronic asymmetry for efficient photocatalytic hydrogen evolution",
+"j": "Journal of Colloid and Interface Science",
+"f": [
+"ec-water"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.jcis.2026.142202",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.jcis.2026.142204",
+"t": "Branched dual-anion artificial SEI enhancing Zn2+ transport and Donnan exclusion toward durable aqueous zinc-iodine batteries",
+"j": "Journal of Colloid and Interface Science",
+"f": [
+"ec-li",
+"ec-beyond"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.jcis.2026.142204",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.jcis.2026.142205",
+"t": "Li+-regulated defect chemistry based on perovskite-type LixLa1-xTiO3 catalyst for accelerating redox kinetics in LiS batteries",
+"j": "Journal of Colloid and Interface Science",
+"f": [
+"ec-other"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.jcis.2026.142205",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.jcis.2026.142206",
+"t": "Tailoring Helmholtz layer suppresses interfacial degradation in high-voltage Na3V2(PO4)3 cathodes for sodium-ion batteries",
+"j": "Journal of Colloid and Interface Science",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.jcis.2026.142206",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.jcis.2026.142212",
+"t": "Regulating the d-band center stabilizes the aqueous Interface of Na3V2(PO4)3 for dissolution-resistant sodium storage",
+"j": "Journal of Colloid and Interface Science",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.jcis.2026.142212",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.jcis.2026.142210",
+"t": "Mechanistic modeling and experimental assessment of drying-induced ionomer migration in proton exchange membrane fuel cell catalyst layers",
+"j": "Journal of Colloid and Interface Science",
+"f": [
+"ec-fc"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.jcis.2026.142210",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.jcis.2026.142207",
+"t": "Dual modification and sodium storage performance investigation of O3-type cathode materials for sodium-ion batteries",
+"j": "Journal of Colloid and Interface Science",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.jcis.2026.142207",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.ceramint.2026.156025",
+"t": "ZnO/MWCNT Nanocomposites for Enhanced Ultrasonic-assisted Photocatalytic Degradation of RR35 Dye for Wastewater Treatment",
+"j": "Ceramics International",
+"f": [
+"aop-water"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.ceramint.2026.156025",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.ceramint.2026.155944",
+"t": "Efficient solar irradiation driven photocatalytic degradation of 2,4-dinitrophenol by g-C3N4/Bi2WO6 Z-Scheme composite: Synthesis, characterization, and mechanistic insights",
+"j": "Ceramics International",
+"f": [
+"aop-water"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.ceramint.2026.155944",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.electacta.2026.150640",
+"t": "Tailoring Nanoporous Gold Electrodes: Electrodeposition Architecture Controls Productive Bilirubin Oxidase Coupling Beyond Surface Area",
+"j": "Electrochimica Acta",
+"f": [
+"ec-corr"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.electacta.2026.150640",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.electacta.2026.150639",
+"t": "Improvement in hydrogen evolution kinetics over graphene sponge incorporated MoS2 matrix",
+"j": "Electrochimica Acta",
+"f": [
+"ec-water"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.electacta.2026.150639",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.ijhydene.2026.159192",
+"t": "Cobalt Nanoparticles Modulate the Electronic Structure and Magnetic Response of Carbon-Doped Boron Nitride for Enhanced Photocatalytic Hydrogen Evolution",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"ec-water"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.ijhydene.2026.159192",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1021_jacs.6c19436",
+"t": "Experimental Determination of Absolute *CO Coverages on Cu under Electrochemical Conditions",
+"j": "Journal of the American Chemical Society",
+"f": [
+"ec-other"
+],
+"d": "2026-12-14",
+"doi": "10.1021/jacs.6c19436",
+"x": "2026-12-15 02:38",
+"hb": 1
+},
+{
+"id": "10.1021_jacs.6c15945",
+"t": "Transmembrane Water Transport by Self-Assembled Metal–Organic Cages can be Controlled by Guest Binding",
+"j": "Journal of the American Chemical Society",
+"f": [
+"mem-other"
+],
+"d": "2026-12-14",
+"doi": "10.1021/jacs.6c15945",
+"x": "2026-12-15 02:38",
+"hb": 1
+},
+{
+"id": "10.1038_s41467-026-80606-5",
+"t": "Author Correction: Nitrate reduction to ammonia catalyzed by GaN/Si photoelectrodes with metal clusters",
+"j": "Nature Communications",
+"f": [
+"ec-n"
+],
+"d": "2026-12-14",
+"doi": "10.1038/s41467-026-80606-5",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1039_d6ta08475c",
+"t": "Plasma-induced oxygen vacancies and proton solvation-engineered electrolytes: enabling the development of ultra-stable MoO 3 -based flexible supercapacitors for all-weather conditions",
+"j": "Journal of Materials Chemistry A",
+"f": [
+"ec-sc"
+],
+"d": "2026-12-14",
+"doi": "10.1039/d6ta08475c",
+"x": "2026-12-15 02:38",
+"hb": 1
+},
+{
+"id": "10.1016_j.snb.2026.141419",
+"t": "Dual-ligand Synergy Boosts MOF Electrochemiluminescence for Tetracycline Resistance Gene Detection",
+"j": "Sensors and Actuators B: Chemical",
+"f": [
+"ec-sensor"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.snb.2026.141419",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1021_acs.analchem.6c04249",
+"t": "In Situ Measuring Prodrug-Induced Resistance by Using a Demountable Multiorgan-on-a-Chip Device and Scanning Electrochemical Microscopy",
+"j": "Analytical Chemistry",
+"f": [
+"ec-other"
+],
+"d": "2026-12-14",
+"doi": "10.1021/acs.analchem.6c04249",
+"x": "2026-12-15 02:38",
+"hb": 1
+},
+{
+"id": "10.1021_acs.analchem.6c05952",
+"t": "A Novel Hairpin-Free Linear DNA-Mediated Rapid Hyperbranched HCR Strategy Coupled with CRISPR/Cas12a for the Ultrasensitive Electrochemical Detection of Lung Cancer ctDNA",
+"j": "Analytical Chemistry",
+"f": [
+"ec-sensor"
+],
+"d": "2026-12-14",
+"doi": "10.1021/acs.analchem.6c05952",
+"x": "2026-12-15 02:38",
+"hb": 1
+},
+{
+"id": "10.1021_acsnano.6c16732",
+"t": "Z-Phase Transition in P2-Type Layered Oxides Enabled by Restricted Interlayer Sliding for Sodium-Ion Batteries",
+"j": "ACS Nano",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-14",
+"doi": "10.1021/acsnano.6c16732",
+"x": "2026-12-15 02:38",
+"hb": 1
+},
+{
+"id": "10.1016_j.apenergy.2026.129572",
+"t": "Full cycle-life state of charge estimation for lithium-ion batteries based on an interpretable time RGB-to-gray image mapping network",
+"j": "Applied Energy",
+"f": [
+"ec-li"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.apenergy.2026.129572",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.energy.2026.143527",
+"t": "Securing cobalt supply for battery manufacturing with buffer stocks and reserved transport capacity",
+"j": "Energy",
+"f": [
+"ec-other"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.energy.2026.143527",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.energy.2026.143456",
+"t": "Demand response allocation in battery swapping stations: A target-based distributionally robust optimization approach",
+"j": "Energy",
+"f": [
+"ec-other"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.energy.2026.143456",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1007_s00604-026-08643-x",
+"t": "Polyadenine-mediated electrochemical biosensor for non-invasive detection of Zooxanthellae eDNA enabling coral bleaching monitoring",
+"j": "Microchimica Acta",
+"f": [
+"ec-sensor"
+],
+"d": "2026-12-14",
+"doi": "10.1007/s00604-026-08643-x",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.trac.2026.119356",
+"t": "Green synthesis and intelligent design of molecularly imprinted polymers for next-generation sensors",
+"j": "TrAC Trends in Analytical Chemistry",
+"f": [
+"mip-sensor"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.trac.2026.119356",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.trac.2026.119353",
+"t": "Wearable electrochemical metal ion sensor for precision diagnosis via human sweat analysis",
+"j": "TrAC Trends in Analytical Chemistry",
+"f": [
+"ec-other"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.trac.2026.119353",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.polymer.2026.131271",
+"t": "Integrated fabrication of pH-responsive mixed-charge polysulfone membrane for high-flux rejection of dual-charged dyes",
+"j": "Polymer",
+"f": [
+"mem-process"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.polymer.2026.131271",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.cclet.2026.113797",
+"t": "In vivo fate and toxicological effects of micro- and nanoplastics: Implications for safer polymer-based drug delivery",
+"j": "Chinese Chemical Letters",
+"f": [
+"mp"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.cclet.2026.113797",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.apsusc.2026.169241",
+"t": "Realizing high‑performance flexible sodium-ion microbatteries via redox modulation and electrode integration",
+"j": "Applied Surface Science",
+"f": [
+"ec-other"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.apsusc.2026.169241",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.microc.2026.120662",
+"t": "Electrochemical sensors for speciation analysis of copper in seawater: a critical review on recent progress, challenges and future perspectives",
+"j": "Microchemical Journal",
+"f": [
+"ec-sensor"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.microc.2026.120662",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.jallcom.2026.193123",
+"t": "Anodic reconstruction of CoP into surface POx-modified CoOOH for selective glycerol electrooxidation and paired hydrogen production",
+"j": "Journal of Alloys and Compounds",
+"f": [
+"ec-synth"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.jallcom.2026.193123",
+"x": "2026-12-15 02:38"
+},
+{
+"id": "10.1016_j.renene.2026.126859",
+"t": "Synergistic Effects of S-O Covalent Bonds and Nonmetallic Plasmonic Effects in Boosting Photoelectrochemical Hydrogen Evolution of CdO Nanorod Arrays photoanode",
+"j": "Renewable Energy",
+"f": [
+"ec-water"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.renene.2026.126859",
+"x": "2026-12-15 02:38"
+},
 {
 "id": "10.1016_j.seppur.2026.141300",
 "t": "Aminated cellulose nanocrystals for constructing high-performance polyamide nanofiltration membranes with wrinkled and cavity-containing structures",

@@ -1,6 +1,399 @@
 {
-"updated": "2026-12-18 02:50",
+"updated": "2026-12-18 07:12",
 "papers": [
+{
+"id": "10.1016_j.memsci.2026.126517",
+"t": "Construction of Smooth Covalent Organic Framework Nanofiltration Membranes Enabled by a Customizable Deep Eutectic Solvent System for Antibiotic Desalination",
+"j": "Journal of Membrane Science",
+"f": [
+"pa-nf",
+"2d-mem",
+"mem-process"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.memsci.2026.126517",
+"x": "2026-12-18 07:03"
+},
+{
+"id": "10.1021_acs.est.6c13090",
+"t": "Reaction-Induced Limiting Current in Asymmetric Electrolyzers with an Acidic Anolyte, Alkaline Catholyte, and a Microporous Membrane",
+"j": "Environmental Science & Technology",
+"f": [
+"ec-water"
+],
+"d": "2026-12-17",
+"doi": "10.1021/acs.est.6c13090",
+"x": "2026-12-18 07:03",
+"hb": 1
+},
+{
+"id": "10.1016_j.jhazmat.2026.144540",
+"t": "Microalgae-bacteria-fungi symbiosis for removing nutrients and antibiotic resistance genes from swine wastewater under polyethylene microplastic stress",
+"j": "Journal of Hazardous Materials",
+"f": [
+"mp"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.jhazmat.2026.144540",
+"x": "2026-12-18 07:03"
+},
+{
+"id": "10.1016_j.apcatb.2026.127949",
+"t": "Synergistic Pt-Pd Dual Active Sites Enable Electrocatalytic hydrogenation Cleavage of Lignin β–O–4 Linkages",
+"j": "Applied Catalysis B: Environment and Energy",
+"f": [
+"ec-water",
+"ec-synth"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.apcatb.2026.127949",
+"x": "2026-12-18 07:03"
+},
+{
+"id": "10.1016_j.electacta.2026.150650",
+"t": "Liquid-Phase Crystallized Cu2O/CuO on TiO2 Nanotube Arrays for Electrochemical Epinephrine Sensing: Structure-Activity Relationships and DFT Insights",
+"j": "Electrochimica Acta",
+"f": [
+"ec-other"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.electacta.2026.150650",
+"x": "2026-12-18 07:03"
+},
+{
+"id": "10.1016_j.nanoen.2026.112720",
+"t": "Molecular Bridge Design of Coupling Zn2+ Solvation and Interfacial Electron Transfer for Extreme-Temperature Zinc Batteries",
+"j": "Nano Energy",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.nanoen.2026.112720",
+"x": "2026-12-18 07:03"
+},
+{
+"id": "10.1021_acsenergylett.6c02715",
+"t": "Balanced Multi-pathway Redox Shuttle Enables Defect Healing for Perovskite Solar Cells",
+"j": "ACS Energy Letters",
+"f": [
+"psc-other"
+],
+"d": "2026-12-17",
+"doi": "10.1021/acsenergylett.6c02715",
+"x": "2026-12-18 07:03",
+"hb": 1
+},
+{
+"id": "10.1021_acsenergylett.6c03590",
+"t": "Dynamic Photocurrent Generation Beyond the Steady-State Framework in Perovskite Solar Cells",
+"j": "ACS Energy Letters",
+"f": [
+"psc-other"
+],
+"d": "2026-12-17",
+"doi": "10.1021/acsenergylett.6c03590",
+"x": "2026-12-18 07:03",
+"hb": 1
+},
+{
+"id": "10.1021_acsenergylett.6c03365",
+"t": "Thermodynamic Activation and Kinetic Locking of Molecular Dynamics for Robust Buried Interfaces in Perovskite Solar Cells",
+"j": "ACS Energy Letters",
+"f": [
+"psc-int"
+],
+"d": "2026-12-17",
+"doi": "10.1021/acsenergylett.6c03365",
+"x": "2026-12-18 07:03",
+"hb": 1
+},
+{
+"id": "10.1016_j.est.2026.126292",
+"t": "Engineering Bi2S3-incorporated g-C3N4/SnO2 ternary nanocomposite for high-performance flexible symmetric supercapacitor",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-sc"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.est.2026.126292",
+"x": "2026-12-18 07:03"
+},
+{
+"id": "10.1016_j.est.2026.126414",
+"t": "Multifunctional separator modified by bimetallic metal-organic frameworks for efficient polysulfide regulation in lithium‑sulfur batteries",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-lis"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.est.2026.126414",
+"x": "2026-12-18 07:03"
+},
+{
+"id": "10.1016_j.est.2026.126435",
+"t": "S-doped naphyne as a carbon-based electrode material for high performance zinc-ion hybrid supercapacitor",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-beyond",
+"ec-sc"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.est.2026.126435",
+"x": "2026-12-18 07:03"
+},
+{
+"id": "10.1016_j.est.2026.126306",
+"t": "Doping and composition of NASICON-type Na₃Zr₂Si₂PO₁₂ solid electrolytes: Mechanisms, transport, grain boundaries, interfaces, and design principles for solid-state sodium batteries",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-ss",
+"ec-beyond"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.est.2026.126306",
+"x": "2026-12-18 07:03"
+},
+{
+"id": "10.1016_j.est.2026.126411",
+"t": "From solvation shell to interfacial microenvironment: Molecular regulation of the Zn/electrolyte interface for reversible zinc metal anodes",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.est.2026.126411",
+"x": "2026-12-18 07:03"
+},
+{
+"id": "10.1021_acsami.6c18860",
+"t": "Designs of a PDA Interlayer and a Star-Shaped Crosslinked PEG Network in TFC Hollow Fiber Membranes for High-Performance CO2 Separation",
+"j": "ACS Applied Materials &amp; Interfaces",
+"f": [
+"gas-sep",
+"uf-mf"
+],
+"d": "2026-12-17",
+"doi": "10.1021/acsami.6c18860",
+"x": "2026-12-18 07:03",
+"hb": 1
+},
+{
+"id": "10.1021_acsami.6c21718",
+"t": "Spatially Confined and Breathing-Capable Crumpled Si/SiOx/V/RGO Microspheres with Engineered Internal Voids for Long-Life Lithium-Ion Batteries",
+"j": "ACS Applied Materials &amp; Interfaces",
+"f": [
+"ec-li"
+],
+"d": "2026-12-17",
+"doi": "10.1021/acsami.6c21718",
+"x": "2026-12-18 07:03",
+"hb": 1
+},
+{
+"id": "10.1021_acsami.6c22273",
+"t": "Crystallization-Driven Directional Segregation of Additives in Perovskite Solar Cells",
+"j": "ACS Applied Materials &amp; Interfaces",
+"f": [
+"psc-other"
+],
+"d": "2026-12-17",
+"doi": "10.1021/acsami.6c22273",
+"x": "2026-12-18 07:03",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77215",
+"t": "Unveiling Coupled Electrochemical and Mechanical Interactions in Morphologically Blended High‐Nickel Layered Oxide Cathodes",
+"j": "Small",
+"f": [
+"ec-li"
+],
+"d": "2026-12-17",
+"doi": "10.1002/smll.77215",
+"x": "2026-12-18 07:03",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77245",
+"t": "Bulk‐to‐Interfacial Charge Management Enables High‐Performance Organic Photocathodes for Photoelectrochemical Nitrate‐to‐Ammonia Conversion",
+"j": "Small",
+"f": [
+"ec-other"
+],
+"d": "2026-12-17",
+"doi": "10.1002/smll.77245",
+"x": "2026-12-18 07:03",
+"hb": 1
+},
+{
+"id": "10.1021_acscatal.6c06241",
+"t": "Polarity-Programmed Strain-Release Photocatalysis Enables Formal [3 + 2] Cycloadditions of Unactivated Vinylcyclopropanes with Acceptor Alkenes",
+"j": "ACS Catalysis",
+"f": [
+"aop-gas"
+],
+"d": "2026-12-17",
+"doi": "10.1021/acscatal.6c06241",
+"x": "2026-12-18 07:03",
+"hb": 1
+},
+{
+"id": "10.1021_acscatal.6c07144",
+"t": "Stepwise Arene C−H Amidation Enabled by an Ambipolar Phenalenyl-Based Photoredox Catalyst",
+"j": "ACS Catalysis",
+"f": [
+"cl-other"
+],
+"d": "2026-12-17",
+"doi": "10.1021/acscatal.6c07144",
+"x": "2026-12-18 07:03",
+"hb": 1
+},
+{
+"id": "10.1039_d6ta08856b",
+"t": "Electrode Materials for Aqueous Ammonium-Ion Energy Storage: Recent Advances and Performance Enhancement Strategies",
+"j": "Journal of Materials Chemistry A",
+"f": [
+"ec-other"
+],
+"d": "2026-12-17",
+"doi": "10.1039/d6ta08856b",
+"x": "2026-12-18 07:03",
+"hb": 1
+},
+{
+"id": "10.1016_j.snb.2026.141425",
+"t": "UV-activated ZnO nanorods for chemiresistive-potentiometric dual-transduction sensing and discrimination of CH4 and CO",
+"j": "Sensors and Actuators B: Chemical",
+"f": [
+"ec-sensor"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.snb.2026.141425",
+"x": "2026-12-18 07:03"
+},
+{
+"id": "10.1021_acs.analchem.6c07017",
+"t": "Triple-Engineered Design of a Self-Powered Photoelectrochemical Platform for Sensitive Pesticide Detection",
+"j": "Analytical Chemistry",
+"f": [
+"ec-sensor"
+],
+"d": "2026-12-17",
+"doi": "10.1021/acs.analchem.6c07017",
+"x": "2026-12-18 07:03",
+"hb": 1
+},
+{
+"id": "10.1002_advs.78969",
+"t": "Synergistic Additive and Bulky Cation Engineering via a Sequential Vacuum Dry‐Dipping Process for Tin Perovskite Solar Cells (Adv. Sci. 69/2026)",
+"j": "Advanced Science",
+"f": [
+"psc-pbfree"
+],
+"d": "2026-12-17",
+"doi": "10.1002/advs.78969",
+"x": "2026-12-18 07:03"
+},
+{
+"id": "10.1016_j.apenergy.2026.129577",
+"t": "BEACON: Information-aware neural-physical battery modeling under low-rate sampling via compensation-aware parameter decoupling",
+"j": "Applied Energy",
+"f": [
+"ec-other"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.apenergy.2026.129577",
+"x": "2026-12-18 07:03"
+},
+{
+"id": "10.1016_j.ces.2026.125948",
+"t": "Enhanced mineralization of carbamazepine via Z-scheme g-C3N4/Bi2WO6-mediated peroxydisulfate activation: Interfacial charge transfer governed radical selectivity and real-water performance",
+"j": "Chemical Engineering Science",
+"f": [
+"aop-water"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.ces.2026.125948",
+"x": "2026-12-18 07:03"
+},
+{
+"id": "10.1016_j.aca.2026.346703",
+"t": "“OR” Logic Gate Electrochemical Detection of Tumor-Derived Small Extracellular Vesicles via Triple-Aptamer Recognition and Nicking Endonuclease-Assisted Cyclic Amplification",
+"j": "Analytica Chimica Acta",
+"f": [
+"ec-sensor"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.aca.2026.346703",
+"x": "2026-12-18 07:03"
+},
+{
+"id": "10.1016_j.jhydrol.2026.137021",
+"t": "Leveraging online media and large language models to address flood depth observation scarcity in urban flood modelling",
+"j": "Journal of Hydrology",
+"f": [
+"flood"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.jhydrol.2026.137021",
+"x": "2026-12-18 07:03"
+},
+{
+"id": "10.1016_j.envsoft.2026.107291",
+"t": "An Event-Ensemble Workflow Linking Physics-Based Compound-Flood Simulation, Process Decomposition, and Frequency Analysis in the Pearl River Delta",
+"j": "Environmental Modelling &amp; Software",
+"f": [
+"flood"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.envsoft.2026.107291",
+"x": "2026-12-18 07:03"
+},
+{
+"id": "10.1016_j.ijdrr.2026.106636",
+"t": "INCLUDING DYNAMIC SHORELINE CHANGE DURING STORM EVENTS IN A COASTAL HAZARD ASSESSMENT TOOL:APPLICATION IN RHODE ISLAND, USA",
+"j": "International Journal of Disaster Risk Reduction",
+"f": [
+"flood"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.ijdrr.2026.106636",
+"x": "2026-12-18 07:03"
+},
+{
+"id": "10.1109_tie.2026.3762171",
+"t": "Fault-Aware EIT Tactile Reconstruction via Electrode-Structured Physical Tokens",
+"j": "IEEE Transactions on Industrial Electronics",
+"f": [
+"ec-other"
+],
+"d": "2026-12-17",
+"doi": "10.1109/tie.2026.3762171",
+"x": "2026-12-18 07:03"
+},
+{
+"id": "10.1016_j.jallcom.2026.193228",
+"t": "Proton exchange membrane water electrolysis using copper–graphene quantum dot hybrid anodes and barbituric acid-modified cathodes",
+"j": "Journal of Alloys and Compounds",
+"f": [
+"ec-water"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.jallcom.2026.193228",
+"x": "2026-12-18 07:03"
+},
+{
+"id": "10.1016_j.jallcom.2026.193227",
+"t": "NH4F/HCl hydrothermal etching-mediated structure-surface-activity relationships in i-MAX-derived Mo1.33YzCTx MXene for HER and OER alkaline electrocatalysis",
+"j": "Journal of Alloys and Compounds",
+"f": [
+"ec-water"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.jallcom.2026.193227",
+"x": "2026-12-18 07:03"
+},
 {
 "id": "10.1016_j.cej.2026.185359",
 "t": "Coupled electrocatalysis for sustainable upcycling of micro- and nanoplastics",

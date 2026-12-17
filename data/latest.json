@@ -1,6 +1,178 @@
 {
-"updated": "2026-12-17 09:12",
+"updated": "2026-12-17 11:24",
 "papers": [
+{
+"id": "10.1016_j.memsci.2026.126524",
+"t": "Rational design of aramid nanofiber@covalent organic framework nanofiltration membranes for superior molecular separation",
+"j": "Journal of Membrane Science",
+"f": [
+"pa-nf",
+"2d-mem"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.memsci.2026.126524",
+"x": "2026-12-17 11:03"
+},
+{
+"id": "10.1016_j.cej.2026.185371",
+"t": "Coupling a microbial electrolysis cell to a gravity-driven membrane: feed organic strength governs cleaning-free operation under intermittent granular activated carbon fluidization",
+"j": "Chemical Engineering Journal",
+"f": [
+"ec-water",
+"ec-env"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.cej.2026.185371",
+"x": "2026-12-17 11:03"
+},
+{
+"id": "10.1016_j.envpol.2026.129773",
+"t": "Organ-specific toxicity of oral nano- and microplastics: A systematic review and quality assessment",
+"j": "Environmental Pollution",
+"f": [
+"mp"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.envpol.2026.129773",
+"x": "2026-12-17 11:03"
+},
+{
+"id": "10.1016_j.electacta.2026.150652",
+"t": "Electrochemical Synthesis of Binder-Free Nd-S-Containing Electrodes for Energy Storage Applications",
+"j": "Electrochimica Acta",
+"f": [
+"ec-synth"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.electacta.2026.150652",
+"x": "2026-12-17 11:03"
+},
+{
+"id": "10.1016_j.est.2026.126362",
+"t": "Synergistic hierarchical pore structural and catalytic design of Co/CoOx-embedded N-doped carbon-CNT hosts for high-performance lithium-sulfur batteries",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-lis"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.est.2026.126362",
+"x": "2026-12-17 11:03"
+},
+{
+"id": "10.1039_d6ta07876a",
+"t": "Origins of Micro-Short Circuits and Capacity Decay in Ag/C-Based Anode-Free All-Solid-State Batteries",
+"j": "Journal of Materials Chemistry A",
+"f": [
+"ec-ss"
+],
+"d": "2026-12-17",
+"doi": "10.1039/d6ta07876a",
+"x": "2026-12-17 11:03",
+"hb": 1
+},
+{
+"id": "10.1039_d6ta09037k",
+"t": "La-Induced Amorphization and Reconstruction Tuning in Nickel hydroxide for Oxygen Evolution",
+"j": "Journal of Materials Chemistry A",
+"f": [
+"ec-water"
+],
+"d": "2026-12-17",
+"doi": "10.1039/d6ta09037k",
+"x": "2026-12-17 11:03",
+"hb": 1
+},
+{
+"id": "10.1039_d6ta07755b",
+"t": "Polyurea-Regulated COF-Derived Fe-Cu/Fe3C Heterostructures for Efficient Oxygen Electrocatalysis",
+"j": "Journal of Materials Chemistry A",
+"f": [
+"ec-other"
+],
+"d": "2026-12-17",
+"doi": "10.1039/d6ta07755b",
+"x": "2026-12-17 11:03",
+"hb": 1
+},
+{
+"id": "10.1016_j.ces.2026.125962",
+"t": "Synergistic cathode–electrolyte engineering for stable aqueous zinc-ion batteries",
+"j": "Chemical Engineering Science",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.ces.2026.125962",
+"x": "2026-12-17 11:03"
+},
+{
+"id": "10.1016_j.ces.2026.125951",
+"t": "Construction of a hierarchical porous BiOBr/Fe-Fe3C@NC composite featuring S-scheme heterojunctions for enhanced adsorption-photocatalytic degradation of phenols",
+"j": "Chemical Engineering Science",
+"f": [
+"aop-water"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.ces.2026.125951",
+"x": "2026-12-17 11:03"
+},
+{
+"id": "10.1016_j.talanta.2026.131115",
+"t": "Ruthenium metal-covalent organic framework combined with boron-doped diamond electrode for low-background and ultra-trace electrochemiluminescence sensing of interleukin-6",
+"j": "Talanta",
+"f": [
+"ec-env",
+"ec-sensor"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.talanta.2026.131115",
+"x": "2026-12-17 11:03"
+},
+{
+"id": "10.31035_cg2026168",
+"t": "Linking microplastics, microbial communities, and antibiotic resistance genes in estuarine-coastal sediments: A case study of the Haihe River Estuary and Bohai Bay",
+"j": "China Geology",
+"f": [
+"mp"
+],
+"d": "2026-12-17",
+"doi": "10.31035/cg2026168",
+"x": "2026-12-17 11:03"
+},
+{
+"id": "10.1016_j.microc.2026.120690",
+"t": "Synthesis of LaMnO3/MWCNTs nanocomposites as electrode materials for supercapacitor applications",
+"j": "Microchemical Journal",
+"f": [
+"ec-sc"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.microc.2026.120690",
+"x": "2026-12-17 11:03"
+},
+{
+"id": "10.1016_j.jphotochem.2026.117982",
+"t": "CuCo2O4@Cu2O/NCQD S-scheme heterojunction enabling high-performance photo-assisted energy storage in Zn-ion hybrid supercapacitor",
+"j": "Journal of Photochemistry and Photobiology A: Chemistry",
+"f": [
+"ec-sc"
+],
+"d": "2026-12-17",
+"doi": "10.1016/j.jphotochem.2026.117982",
+"x": "2026-12-17 11:03"
+},
+{
+"id": "10.1039_d6qi02511k",
+"t": "Advances in electrocatalytic urea synthesis via the co-reduction of carbon dioxide and nitrate",
+"j": "Inorganic Chemistry Frontiers",
+"f": [
+"ec-n"
+],
+"d": "2026-12-17",
+"doi": "10.1039/d6qi02511k",
+"x": "2026-12-17 11:03",
+"hb": 1
+},
 {
 "id": "10.1021_acsami.6c18588",
 "t": "Resolving the Ion-Transport/Side-Reaction Trade-off via Anion-Decoy Solvation in Hydrogel Electrolytes for Durable Zinc Batteries",

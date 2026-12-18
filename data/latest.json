@@ -1,6 +1,658 @@
 {
-"updated": "2026-12-18 22:36",
+"updated": "2026-12-19 00:21",
 "papers": [
+{
+"id": "10.1016_j.est.2026.126374",
+"t": "High-precision parameter identification for lithium-iron-phosphate batteries in the voltage plateau region for robust state of charge fusion estimation",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-other"
+],
+"d": "2026-12-18",
+"doi": "10.1016/j.est.2026.126374",
+"x": "2026-12-19 00:05"
+},
+{
+"id": "10.1016_j.ijhydene.2026.159255",
+"t": "Modification of the Electron Structure of Ag@FeCo-LDH by Interfacial Engineering for Boosting Overall Water Splitting",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"ec-water"
+],
+"d": "2026-12-18",
+"doi": "10.1016/j.ijhydene.2026.159255",
+"x": "2026-12-19 00:05"
+},
+{
+"id": "10.1021_acsami.6c18947",
+"t": "Pulsed Electrosynthesis of Cyclohexanone Oxime on Mesoporous Intermetallic Ga1Pt1 by Engineering Dynamic NH2OH Formation–Desorption Equilibrium",
+"j": "ACS Applied Materials &amp; Interfaces",
+"f": [
+"ec-synth"
+],
+"d": "2026-12-18",
+"doi": "10.1021/acsami.6c18947",
+"x": "2026-12-19 00:05",
+"hb": 1
+},
+{
+"id": "10.1039_d6ta09683b",
+"t": "Quantifying the sub-bandgap photothermal feedback of metallic lead in degrading halide perovskite solar cells: a spectral design map",
+"j": "Journal of Materials Chemistry A",
+"f": [
+"psc-stab"
+],
+"d": "2026-12-18",
+"doi": "10.1039/d6ta09683b",
+"x": "2026-12-19 00:05",
+"hb": 1
+},
+{
+"id": "10.1016_j.enconman.2026.122499",
+"t": "Analysis of the interaction effects of microstructural defects in SOFC fuel electrodes using 3D + 1D modeling",
+"j": "Energy Conversion and Management",
+"f": [
+"ec-fc"
+],
+"d": "2026-12-18",
+"doi": "10.1016/j.enconman.2026.122499",
+"x": "2026-12-19 00:05"
+},
+{
+"id": "10.3390_foods15244595",
+"t": "Mechanistic Insights into the Adsorption of Micrometer-Sized PET Microplastics by Lactiplantibacillus plantarum WJ28",
+"j": "Foods",
+"f": [
+"mp"
+],
+"d": "2026-12-18",
+"doi": "10.3390/foods15244595",
+"x": "2026-12-19 00:05",
+"hb": 1
+},
+{
+"id": "10.1016_j.psep.2026.110074",
+"t": "Hierarchical removal of DOM from landfill leachate membrane concentrate by a sequential coagulation-adsorption process: Complementary roles of Fe-Ti composite and chitosan-modified biochar",
+"j": "Process Safety and Environmental Protection",
+"f": [
+"mem-process"
+],
+"d": "2026-12-16",
+"doi": "10.1016/j.psep.2026.110074",
+"x": "2026-12-19 00:05",
+"au": [
+"Chi Ma",
+"Wenli Yu",
+"Zhanglei Zo",
+"Yongqi Wan",
+"Mingxing Zhao",
+"Zhenxing Huang",
+"Wenquan Ruan",
+"Wansheng Shi"
+],
+"a": [],
+"kw": [
+"landfill leachate",
+"dissolved organic matter removal",
+"membrane concentrate",
+"coagulation-adsorption",
+"adsorption"
+],
+"tp": [
+"Landfill Environmental Impact Studies",
+"Waste Management and Disposal"
+]
+},
+{
+"id": "10.1016_j.measurement.2026.124239",
+"t": "Reliable state of health estimation in partial curve scenarios: A partialization framework for train–test alignment in space battery applications",
+"j": "Measurement",
+"f": [
+"ec-other"
+],
+"d": "2026-12-16",
+"doi": "10.1016/j.measurement.2026.124239",
+"x": "2026-12-19 00:05",
+"au": [
+"Roberto Giovanni Sbarra",
+"Michele Pasquali",
+"Giuliano Coppotelli",
+"Paolo Gaudenzi",
+"Davide di Ienno",
+"Carlo Ciancarelli"
+],
+"a": [
+"Sapienza University of Rome",
+"University of Sousse"
+],
+"kw": [
+"state of health estimation",
+"space batteries",
+"computational cost",
+"battery degradation",
+"model generalization",
+"energy storage"
+],
+"tp": [
+"Battery Modeling and Management",
+"Automotive Engineering"
+]
+},
+{
+"id": "10.1016_j.mtnano.2026.101022",
+"t": "A general electrochemical exfoliation route for preparing MBenes nanosheets towards superior lubrication and wear resistance in aqueous solution",
+"j": "Materials Today Nano",
+"f": [
+"ec-other"
+],
+"d": "2026-12-16",
+"doi": "10.1016/j.mtnano.2026.101022",
+"x": "2026-12-19 00:05",
+"au": [
+"Chenghao Pan",
+"Yinghao Wu",
+"Wenjie Zhao"
+],
+"a": [
+"Chinese Academy of Sciences",
+"University of Chinese Academy of Sciences",
+"Ningbo Institute of Industrial Technology",
+"State Key Laboratory of Advanced Marine Materials",
+"Northwestern Polytechnical University"
+],
+"c": [
+"Northwestern Polytechnical University",
+"Chinese Academy of Sciences",
+"Ningbo Institute of Industrial Technology",
+"State Key Laboratory of Advanced Marine Materials"
+],
+"kw": [
+"friction coefficient",
+"NH4F electrolyte",
+"electrochemical etching",
+"electrochemical exfoliation",
+"ultrathin nanosheets",
+"aqueous lubrication"
+],
+"tp": [
+"Lubricants and Their Additives",
+"Mechanical Engineering"
+]
+},
+{
+"id": "10.1016_j.polymertesting.2026.109480",
+"t": "Interfacial thermal welding and mechanical recovery behavior of solvent-regulated PVA ionic organohydrogels for durable wearable sensors",
+"j": "Polymer Testing",
+"f": [
+"ec-sensor"
+],
+"d": "2026-12-15",
+"doi": "10.1016/j.polymertesting.2026.109480",
+"x": "2026-12-19 00:05",
+"au": [
+"Animesh Sinha",
+"Junho Kim",
+"Hyeyun Kang",
+"Hongyun So"
+],
+"hb": 1,
+"a": [
+"Hanyang University"
+],
+"c": [
+"Hanyang University"
+],
+"kw": [
+"poly(ethylene glycol) diacrylate",
+"polyvinyl alcohol",
+"self-healing hydrogels",
+"glycerol",
+"calcium chloride",
+"viscoelasticity"
+],
+"tp": [
+"Polymer composites and self-healing",
+"Polymers and Plastics"
+]
+},
+{
+"id": "10.1016_j.surfcoat.2026.134272",
+"t": "Properties of Na5YSi4O12 glass-ceramic electrolyte prepared by microwave heating",
+"j": "Surface and Coatings Technology",
+"f": [
+"ec-ss",
+"ec-beyond"
+],
+"d": "2026-12-15",
+"doi": "10.1016/j.surfcoat.2026.134272",
+"x": "2026-12-19 00:05",
+"au": [
+"Sounthira Deepan",
+"Mohamed M. Abdelaal",
+"Shu-Yu Chen",
+"Vinoth Packianathan Thangam",
+"Jenn‐Kun Kuo",
+"Pin-Yi Chen",
+"Masashi Kotobuki"
+],
+"a": [
+"Ming Chi University of Technology",
+"King Fahd University of Petroleum and Minerals",
+"National Sun Yat-sen University",
+"Chang Gung University"
+],
+"c": [
+"Ming Chi University of Technology",
+"Chang Gung University"
+],
+"kw": [
+"glass-ceramic electrolytes",
+"critical current density",
+"microwave heating",
+"ionic conductivity",
+"crystallization",
+"solid-state sodium batteries"
+],
+"tp": [
+"Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
+"Electrical and Electronic Engineering"
+]
+},
+{
+"id": "10.1021_acs.langmuir.6c05836",
+"t": "Room-Temperature Spray Fabrication of Sodium Silicate-Based Superhydrophobic Surfaces for Oil–Water Separation",
+"j": "Langmuir",
+"f": [
+"oil-water"
+],
+"d": "2026-12-15",
+"doi": "10.1021/acs.langmuir.6c05836",
+"x": "2026-12-19 00:05",
+"au": [
+"Xueting Shi",
+"Chunmiao Chai",
+"Yan Wang",
+"Yanhua Liu",
+"Dianming Li",
+"Jianbin Zhang",
+"Libang Feng"
+],
+"hb": 1,
+"a": [
+"Lanzhou Jiaotong University"
+],
+"c": [
+"Lanzhou Jiaotong University"
+],
+"kw": [
+"oil-water separation",
+"hexadecyltrimethoxysilane",
+"sodium silicate",
+"ambient curing",
+"superhydrophobic surfaces",
+"spray coating"
+],
+"tp": [
+"Surface Modification and Superhydrophobicity",
+"Surfaces, Coatings and Films"
+]
+},
+{
+"id": "10.1016_j.applthermaleng.2026.134437",
+"t": "Experimental comparison of direct and indirect liquid thermal management systems for lithium-ion battery packs",
+"j": "Applied Thermal Engineering",
+"f": [
+"ec-li"
+],
+"d": "2026-12-15",
+"doi": "10.1016/j.applthermaleng.2026.134437",
+"x": "2026-12-19 00:05",
+"au": [
+"Fabio Boscarino",
+"Marco Maritano",
+"Saulius Pakštys",
+"Angelo Bonfitto"
+],
+"hb": 1,
+"a": [
+"Politecnico di Torino"
+],
+"c": [
+"Politecnico di Torino"
+],
+"kw": [
+"21700 cylindrical cells",
+"axial temperature gradient",
+"immersion cooling",
+"indirect liquid cooling",
+"lithium-ion battery packs",
+"temperature uniformity"
+],
+"tp": [
+"Battery Modeling and Management",
+"Automotive Engineering"
+]
+},
+{
+"id": "10.1039_d6ja00451b",
+"t": "Electrocatalytic vapor generation for spectral quantification of trace cadmium in rice promoted by non-metallic modified electrodes",
+"j": "Journal of Analytical Atomic Spectrometry",
+"f": [
+"ec-other"
+],
+"d": "2026-12-15",
+"doi": "10.1039/d6ja00451b",
+"x": "2026-12-19 00:05",
+"au": [
+"Li-li Yao",
+"Wen-wen Wu",
+"Kai Song",
+"Jing-wen Liao",
+"Xinan Yang",
+"Wangbing Zhang"
+],
+"hb": 1,
+"a": [],
+"kw": [
+"rice",
+"cadmium",
+"modified electrode",
+"electrocatalysis",
+"trace metal analysis",
+"heavy metal contamination"
+],
+"tp": [
+"Analytical chemistry methods development",
+"Analytical Chemistry"
+]
+},
+{
+"id": "10.1002_smsc.70459",
+"t": "Toward Selective Electrocatalytic Hydrogenation of Furfural via Palladium Surface Modification",
+"j": "Small Science",
+"f": [
+"ec-water",
+"ec-synth"
+],
+"d": "2026-12-15",
+"doi": "10.1002/smsc.70459",
+"x": "2026-12-19 00:05",
+"au": [
+"Nik Maselj",
+"Vasko Jovanovski",
+"Jan Trputec",
+"Alen Vižintin",
+"Martin Šala",
+"Kristina Mervič",
+"Nejc Hodnik",
+"Primož Jovanovič"
+],
+"hb": 1,
+"a": [
+"University of Ljubljana",
+"National Institute of Chemistry"
+],
+"c": [
+"National Institute of Chemistry"
+],
+"kw": [
+"proton-coupled electron transfer",
+"dicyanamide anion",
+"C–O bond cleavage",
+"biomass-derived oxygenates",
+"furfuryl alcohol",
+"palladium nanoparticles"
+],
+"tp": [
+"Catalysis for Biomass Conversion",
+"Catalysis"
+]
+},
+{
+"id": "10.1021_acsapm.6c04273",
+"t": "Multifunctional Gelatin/PVA-Based Conductive Hydrogels for Machine Learning-Assisted Wearable Sensors",
+"j": "ACS Applied Polymer Materials",
+"f": [
+"ec-sensor"
+],
+"d": "2026-12-15",
+"doi": "10.1021/acsapm.6c04273",
+"x": "2026-12-19 00:05",
+"au": [
+"Jiantao Cai",
+"Haoming Chen",
+"Zhe Xin",
+"Wenyan Yang",
+"Shixiang Zhou",
+"Yongqin Gu",
+"Tianxiang Nan",
+"Peizhong Feng",
+"Jun Ding",
+"Xueyu Tao"
+],
+"hb": 1,
+"a": [
+"China University of Mining and Technology",
+"National University of Singapore"
+],
+"c": [
+"National University of Singapore",
+"China University of Mining and Technology"
+],
+"kw": [
+"polyvinyl alcohol",
+"carbon nanotubes",
+"conductive hydrogels",
+"gelatin",
+"helix-coil transition",
+"strain sensors"
+],
+"tp": [
+"Advanced Sensor and Energy Harvesting Materials",
+"Biomedical Engineering"
+]
+},
+{
+"id": "10.1021_acs.chemmater.6c03155",
+"t": "Polymerizable Liquid−Liquid Phase Separation between Weak and Strong Electrolytes Enables Janus Hydrogels with Asymmetric Adhesion and Bidirectional Actuation",
+"j": "Chemistry of Materials",
+"f": [
+"ec-other"
+],
+"d": "2026-12-14",
+"doi": "10.1021/acs.chemmater.6c03155",
+"x": "2026-12-19 00:05",
+"au": [
+"Chuyin Shao",
+"Jie Li",
+"Zhonghe Yuan",
+"Weixiang Sun",
+"Zhen Tong",
+"Tao Wang"
+],
+"hb": 1,
+"a": [
+"South China University of Technology",
+"Jiangmen Polytechnic"
+],
+"c": [
+"Jiangmen Polytechnic",
+"South China University of Technology"
+],
+"kw": [
+"Janus hydrogel",
+"liquid-liquid phase separation",
+"ternary phase diagram",
+"soft actuators",
+"wettability",
+"interfacial stability"
+],
+"tp": [
+"Advanced Materials and Mechanics",
+"Mechanical Engineering"
+]
+},
+{
+"id": "10.1016_j.jallcom.2026.193117",
+"t": "Electronic structure and adsorption modulation in Ru, P–Co3O4 for enhanced overall water splitting",
+"j": "Journal of Alloys and Compounds",
+"f": [
+"ec-water"
+],
+"d": "2026-12-14",
+"doi": "10.1016/j.jallcom.2026.193117",
+"x": "2026-12-19 00:05",
+"au": [
+"Zhiwei Liu",
+"Zuyou Song",
+"Yulei Xu",
+"Jiayi Huang",
+"Rongxing He"
+],
+"a": [
+"Southwest University",
+"Sichuan University of Science and Engineering"
+],
+"c": [
+"Southwest University",
+"Sichuan University of Science and Engineering"
+],
+"kw": [
+"oxygen evolution reaction",
+"hydrogen evolution reaction",
+"overall water splitting",
+"alkaline electrolyzer",
+"bifunctional electrocatalysts",
+"interfacial charge transfer"
+],
+"tp": [
+"Electrocatalysts for Energy Conversion",
+"Renewable Energy, Sustainability and the Environment"
+]
+},
+{
+"id": "10.1021_acs.accounts.6c00560",
+"t": "Engineering Atomic and Electronic Structures of Electrocatalysts for Durable Zn-Air Batteries and Water Splitting",
+"j": "Accounts of Chemical Research",
+"f": [
+"ec-lis",
+"ec-water",
+"ec-fc"
+],
+"d": "2026-12-14",
+"doi": "10.1021/acs.accounts.6c00560",
+"x": "2026-12-19 00:05",
+"au": [
+"Ping Zhu",
+"Yunrui Li",
+"Chenhui Zhou",
+"Ying Han",
+"Haibing Meng",
+"Qinyuan Jiang",
+"Rufan Zhang"
+],
+"hb": 1,
+"a": [
+"Tsinghua University"
+],
+"c": [
+"Tsinghua University"
+],
+"kw": [
+"oxygen evolution reaction",
+"hydrogen evolution reaction",
+"oxygen reduction reaction",
+"metal-organic framework nanosheets",
+"water electrolysis",
+"bifunctional electrocatalysts"
+],
+"tp": [
+"Electrocatalysts for Energy Conversion",
+"Renewable Energy, Sustainability and the Environment"
+]
+},
+{
+"id": "10.1016_j.jallcom.2026.193070",
+"t": "Microwave-assisted synthesis of Ni-N-MoS2/CF composite electrodes for supercapacitors",
+"j": "Journal of Alloys and Compounds",
+"f": [
+"ec-sc"
+],
+"d": "2026-12-13",
+"doi": "10.1016/j.jallcom.2026.193070",
+"x": "2026-12-19 00:05",
+"au": [
+"Yongming Wang",
+"Jianhua Liu",
+"Tao Zhang",
+"Guozhen Zhao",
+"Jie He",
+"Shenghui Guo",
+"Zhen Xu"
+],
+"a": [
+"Kunming University of Science and Technology",
+"Nanjing University of Aeronautics and Astronautics"
+],
+"c": [
+"Kunming University of Science and Technology"
+],
+"kw": [
+"cycling stability",
+"microwave-assisted synthesis",
+"asymmetric supercapacitor",
+"supercapacitors",
+"charge transfer resistance",
+"energy density"
+],
+"tp": [
+"Supercapacitor Materials and Fabrication",
+"Electronic, Optical and Magnetic Materials"
+]
+},
+{
+"id": "10.26599_nr.2027.94909398",
+"t": "Cu-mediated multi-interface engineering for durable and kinetically enhanced 3D nano-Si anodes",
+"j": "Nano Research",
+"f": [
+"ec-li"
+],
+"d": "2026-12-07",
+"doi": "10.26599/nr.2027.94909398",
+"x": "2026-12-19 00:05",
+"au": [
+"Hongyang Li",
+"Yang Chu",
+"Wenyue Li",
+"Qiongqiong Lu",
+"Fang Di",
+"Lin Li",
+"Lixiang Li",
+"Baigang AN"
+],
+"hb": 1,
+"a": [
+"University of Science and Technology Liaoning",
+"Henan Academy of Sciences",
+"Nankai University"
+],
+"c": [
+"University of Science and Technology Liaoning",
+"Nankai University"
+],
+"kw": [
+"silicon carbide",
+"Cu3Si",
+"interfacial adhesion",
+"interfacial charge transfer",
+"lithium adsorption",
+"silicon anodes"
+],
+"tp": [
+"Lithium- and Sodium-Ion Battery Electrodes",
+"Electrical and Electronic Engineering"
+]
+},
 {
 "id": "10.1016_j.envres.2026.126423",
 "t": "MXene-based electrodes for the removal of heavy metals and radionuclides: a review of electrode architectures and interfacial mechanisms",

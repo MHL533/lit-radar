@@ -1,6 +1,147 @@
 {
-"updated": "2026-12-19 10:11",
+"updated": "2026-12-19 15:08",
 "papers": [
+{
+"id": "10.1021_acsami.6c19311",
+"t": "Robust Buried Interface Stability in Perovskite Solar Cells via Doped Lattice-Matched Bridge Structures",
+"j": "ACS Applied Materials &amp; Interfaces",
+"f": [
+"psc-stab",
+"psc-int"
+],
+"d": "2026-12-21",
+"doi": "10.1021/acsami.6c19311",
+"x": "2026-12-19 14:56",
+"hb": 1
+},
+{
+"id": "10.1016_j.est.2026.126376",
+"t": "Strategic business model for the integration of battery energy storage systems in the sub-transmission system of Delhi",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-other"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.est.2026.126376",
+"x": "2026-12-19 14:56"
+},
+{
+"id": "10.1016_j.est.2026.126347",
+"t": "Layered two-dimensional metal disulfide anodes for K-ion batteries: Mechanisms, performance, and perspectives",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-other"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.est.2026.126347",
+"x": "2026-12-19 14:56"
+},
+{
+"id": "10.1016_j.est.2026.126440",
+"t": "Zn2+ doping mediated phase structure regulation of α/β-Ni(OH)2 and its supercapacitive performance",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-sc"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.est.2026.126440",
+"x": "2026-12-19 14:56"
+},
+{
+"id": "10.1038_s41467-026-80998-4",
+"t": "Disulfonated stilbene promotes exciton dissociation in cobalt single-atom COFs for photo-fenton-like water decontamination",
+"j": "Nature Communications",
+"f": [
+"sac",
+"cof",
+"aop-water"
+],
+"d": "2026-12-19",
+"doi": "10.1038/s41467-026-80998-4",
+"x": "2026-12-19 14:56"
+},
+{
+"id": "10.1039_d6ta09495c",
+"t": "Structure-Guided Emerging Contaminant Removal by Covalent Organic Framework Membranes",
+"j": "Journal of Materials Chemistry A",
+"f": [
+"2d-mem"
+],
+"d": "2026-12-19",
+"doi": "10.1039/d6ta09495c",
+"x": "2026-12-19 14:56",
+"hb": 1
+},
+{
+"id": "10.1039_d6ta07245c",
+"t": "Metal Halide Perovskites: From Material Design to Electrochemical Energy Conversion and Storage",
+"j": "Journal of Materials Chemistry A",
+"f": [
+"ec-other"
+],
+"d": "2026-12-19",
+"doi": "10.1039/d6ta07245c",
+"x": "2026-12-19 14:56",
+"hb": 1
+},
+{
+"id": "10.1016_j.apenergy.2026.129611",
+"t": "Load-dependent coupling of lateral Pt allocation and operating conditions governs power–thermal trade-offs in PEM fuel cells",
+"j": "Applied Energy",
+"f": [
+"ec-fc"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.apenergy.2026.129611",
+"x": "2026-12-19 14:56"
+},
+{
+"id": "10.1016_j.apenergy.2026.129594",
+"t": "Cloud-edge collaborative diagnosis of battery internal short circuits using simulation-assisted semi-supervised broad learning",
+"j": "Applied Energy",
+"f": [
+"ec-other"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.apenergy.2026.129594",
+"x": "2026-12-19 14:56"
+},
+{
+"id": "10.1016_j.enconman.2026.122540",
+"t": "Optimal configuration design and assembly strategy for fast charged parallel-connected lithium-ion batteries based on integrated uncertainty and sensitivity analysis",
+"j": "Energy Conversion and Management",
+"f": [
+"ec-li"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.enconman.2026.122540",
+"x": "2026-12-19 14:56"
+},
+{
+"id": "10.1002_smll.77270",
+"t": "Electrochemical‐Kinetics‐Regulated CoNi‐LDH With H‐Vacancy Related Local Environments for Coupled H + and NH 4 + Storage",
+"j": "Small",
+"f": [
+"ec-other"
+],
+"d": "2026-12-18",
+"doi": "10.1002/smll.77270",
+"x": "2026-12-19 14:56",
+"hb": 1
+},
+{
+"id": "10.1002_inf2.70209",
+"t": "Challenge‐driven progress in scalable solution processing of perovskite for commercialization of perovskite/silicon tandem solar cells",
+"j": "InfoMat",
+"f": [
+"psc-tandem",
+"psc-module"
+],
+"d": "2026-12-18",
+"doi": "10.1002/inf2.70209",
+"x": "2026-12-19 14:56",
+"hb": 1
+},
 {
 "id": "10.1021_acsami.6c21699",
 "t": "In Situ Grown β-Ketoenamine Covalent Organic Framework-Nanocellulose Membranes for Efficient Solar-Driven Uranium Recovery from Seawater",

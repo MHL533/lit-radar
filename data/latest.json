@@ -1,6 +1,131 @@
 {
-"updated": "2026-12-20 02:03",
+"updated": "2026-12-20 06:49",
 "papers": [
+{
+"id": "10.1016_j.jece.2026.126315",
+"t": "Solar photocatalytic degradation of triazole fungicides in wastewater treatment plant effluents: Elucidation of transformation products via suspect and non-target screening strategies",
+"j": "Journal of Environmental Chemical Engineering",
+"f": [
+"aop-water"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.jece.2026.126315",
+"x": "2026-12-20 06:31"
+},
+{
+"id": "10.1016_j.est.2026.126361",
+"t": "Steered charging current-based state of charge balancing technique for modular battery pack",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-other"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.est.2026.126361",
+"x": "2026-12-20 06:31"
+},
+{
+"id": "10.1016_j.ijhydene.2026.159307",
+"t": "Interfacial Water Gates O2 Access to a Pt Nanoparticle at the PEMFC Triple-Phase Boundary: DFT-Fitted O2–Pt and Water–Pt Potentials",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"ec-fc"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.ijhydene.2026.159307",
+"x": "2026-12-20 06:31"
+},
+{
+"id": "10.1002_smll.77330",
+"t": "Selective Regulation of Free Amine Enables Oxidative‐Stable Electrolytes for High‐Efficiency Magnesium Metal Batteries",
+"j": "Small",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-19",
+"doi": "10.1002/smll.77330",
+"x": "2026-12-20 06:31",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77360",
+"t": "Lattice–Matched Heterointerface of RuO 2 and SnO 2 for Active and Robust Acidic Oxygen Evolution Through Oxide Path Mechanism",
+"j": "Small",
+"f": [
+"ec-water"
+],
+"d": "2026-12-19",
+"doi": "10.1002/smll.77360",
+"x": "2026-12-20 06:31",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77313",
+"t": "Modulating High‐Valent IO x Species to Alter Oxygen Evolution Pathways During Iodide Oxidation on CoOOH‐Ni(OH) 2 Nanoclusters",
+"j": "Small",
+"f": [
+"ec-water"
+],
+"d": "2026-12-19",
+"doi": "10.1002/smll.77313",
+"x": "2026-12-20 06:31",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.79985",
+"t": "Nanoarchitected Hydrogel Membranes With Tri‐Continuous Ion Pathways for Antibiofouling Salinity‐Gradient Energy Harvesting (Adv. Funct. Mater. 100/2026)",
+"j": "Advanced Functional Materials",
+"f": [
+"fouling"
+],
+"d": "2026-12-19",
+"doi": "10.1002/adfm.79985",
+"x": "2026-12-20 06:31"
+},
+{
+"id": "10.1021_acs.analchem.6c04826",
+"t": "Electrochemical Cytometry Reveals Differential Effects of Fingolimod on Vesicular Storage and Exocytotic Release",
+"j": "Analytical Chemistry",
+"f": [
+"ec-other"
+],
+"d": "2026-12-19",
+"doi": "10.1021/acs.analchem.6c04826",
+"x": "2026-12-20 06:31",
+"hb": 1
+},
+{
+"id": "10.1016_j.apenergy.2026.129628",
+"t": "Data-informed bi-level planning of battery-swapping infrastructure for heavy-duty electric trucks: A single-route case study",
+"j": "Applied Energy",
+"f": [
+"ec-other"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.apenergy.2026.129628",
+"x": "2026-12-20 06:31"
+},
+{
+"id": "10.1016_j.fuel.2026.142815",
+"t": "Construction of a dual-functional electrolyte based on molecular perovskites energetic materials and its electrochemical performance",
+"j": "Fuel",
+"f": [
+"ec-other"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.fuel.2026.142815",
+"x": "2026-12-20 06:31"
+},
+{
+"id": "10.1016_j.fuel.2026.142820",
+"t": "Operando parent-phase-selective Ru segregation in Ru-doped Co(OH)2/Co3O4 hybrids for durable alkaline hydrogen production via overall water splitting",
+"j": "Fuel",
+"f": [
+"ec-water"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.fuel.2026.142820",
+"x": "2026-12-20 06:31"
+},
 {
 "id": "10.1016_j.memsci.2026.126531",
 "t": "Fiber-Reinforced Homogeneous Ion-Exchange Membranes for Selective Cu(II) Capture and Continuous Removal in a Fiber-Integrated Split-Bed Electrodeionization System",

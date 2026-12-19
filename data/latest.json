@@ -1,6 +1,275 @@
 {
-"updated": "2026-12-19 17:08",
+"updated": "2026-12-19 21:44",
 "papers": [
+{
+"id": "10.1021_acsami.6c20427",
+"t": "Bifunctional Zincophilic−Hydrophobic Poly(triarylamine) Interface for Stable Zinc Metal Anodes",
+"j": "ACS Applied Materials &amp; Interfaces",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-21",
+"doi": "10.1021/acsami.6c20427",
+"x": "2026-12-19 21:33",
+"hb": 1
+},
+{
+"id": "10.1021_acsami.6c23797",
+"t": "Molecular Anchoring-Driven Stable Interphase Construction for Highly Reversible Aqueous Zinc-Ion Batteries",
+"j": "ACS Applied Materials &amp; Interfaces",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-21",
+"doi": "10.1021/acsami.6c23797",
+"x": "2026-12-19 21:33",
+"hb": 1
+},
+{
+"id": "10.1021_acsami.6c19764",
+"t": "Polyzwitterionic Bottle-Brush Architecture Combining Excellent Antifouling and Permeability in Ultrafiltration Membranes for Advanced Wastewater Treatment",
+"j": "ACS Applied Materials &amp; Interfaces",
+"f": [
+"uf-mf",
+"fouling"
+],
+"d": "2026-12-21",
+"doi": "10.1021/acsami.6c19764",
+"x": "2026-12-19 21:33",
+"hb": 1
+},
+{
+"id": "10.1016_j.marpolbul.2026.120754",
+"t": "Small microplastics (20–300 μm) throughout the Mediterranean water column: Spatial variability without a consistent vertical gradient",
+"j": "Marine Pollution Bulletin",
+"f": [
+"mp"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.marpolbul.2026.120754",
+"x": "2026-12-19 21:33"
+},
+{
+"id": "10.1016_j.envres.2026.126466",
+"t": "Modulating membrane transport as a strategy to mitigate 1-hydroxy-2-naphthoic acid toxicity and enhance phenanthrene biodegradation in Stutzerimonas frequens SL-6",
+"j": "Environmental Research",
+"f": [
+"mem-other"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.envres.2026.126466",
+"x": "2026-12-19 21:33",
+"au": [
+"Liwei Guo",
+"Daoshun Zhang",
+"Jianqing Ma",
+"Junyu Shi",
+"Zhao Baisuo",
+"Xiaoxia Zhang",
+"Haisheng Wang"
+],
+"hb": 1,
+"a": [
+"Chinese Academy of Agricultural Sciences",
+"Institute of Agricultural Resources and Regional Planning",
+"Ministry of Agriculture and Rural Affairs"
+],
+"kw": [
+"1-hydroxy-2-naphthoic acid",
+"phenanthrene biodegradation",
+"OmpW",
+"membrane transport",
+"polycyclic aromatic hydrocarbons",
+"membrane transporters"
+],
+"tp": [
+"Microbial bioremediation and biosurfactants",
+"Pollution"
+]
+},
+{
+"id": "10.1016_j.est.2026.126396",
+"t": "Adaptive compression and high-fidelity reconstruction of battery pack data via model-guided sampling integrated with principal component analysis",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-other"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.est.2026.126396",
+"x": "2026-12-19 21:33"
+},
+{
+"id": "10.1016_j.est.2026.126448",
+"t": "Interpretable machine learning-guided design of biomass-derived porous carbon electrodes toward high specific capacitance",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-other"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.est.2026.126448",
+"x": "2026-12-19 21:33"
+},
+{
+"id": "10.1016_j.est.2026.126301",
+"t": "Hydrogen-bond-reinforced polymer-in-network electrolyte for high-performance solid lithium metal batteries",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-li"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.est.2026.126301",
+"x": "2026-12-19 21:33"
+},
+{
+"id": "10.1016_j.est.2026.126416",
+"t": "Mechanically reinforced thermally insulating composite hydrogels for suppression of thermal runaway propagation and its mechanisms in LFP/NCM lithium-ion battery modules",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-li"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.est.2026.126416",
+"x": "2026-12-19 21:33"
+},
+{
+"id": "10.1016_j.est.2026.126436",
+"t": "Mathematical modeling and simulation of the degradation and capacity fade of lithium-ion battery using an improved coupled extended single particle models",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-li"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.est.2026.126436",
+"x": "2026-12-19 21:33"
+},
+{
+"id": "10.1016_j.ijhydene.2026.159077",
+"t": "Critical factors governing AEM water electrolyser anode catalyst layer performance through multiscale computational modelling",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"ec-water",
+"ec-fc"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.ijhydene.2026.159077",
+"x": "2026-12-19 21:33"
+},
+{
+"id": "10.1016_j.ijhydene.2026.159305",
+"t": "Experimental Study on the Lower Ignition Boundary of Underwater Hydrogen–Oxygen Bubbles in Water Electrolyzer Systems",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"ec-water"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.ijhydene.2026.159305",
+"x": "2026-12-19 21:33"
+},
+{
+"id": "10.1016_j.ijhydene.2026.159293",
+"t": "Enhancing Passive Cold Start Performance of PEM Fuel Cells Through Alternating Coolant Flow Thermal Management",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"ec-fc"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.ijhydene.2026.159293",
+"x": "2026-12-19 21:33"
+},
+{
+"id": "10.1016_j.ijhydene.2026.159323",
+"t": "HGR/CR-Guided Electrodeposition of Co-P/Ni Foam Catalysts for Durable Hydrogen Generation Via NaBH4 Hydrolysis in Seawater",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"ec-corr"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.ijhydene.2026.159323",
+"x": "2026-12-19 21:33"
+},
+{
+"id": "10.1002_smll.77319",
+"t": "Amino‐Functionalized Conjugated Molecular Bridge for Interfacial Modulation and Directed Hole Transport in Efficient Photoelectrochemical Water Splitting",
+"j": "Small",
+"f": [
+"ec-water"
+],
+"d": "2026-12-19",
+"doi": "10.1002/smll.77319",
+"x": "2026-12-19 21:33",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77216",
+"t": "Improved Carbon Capture Using Dendritic ZSM‐5 Nanoarchitectures for Enhanced Polymer‐Interface in Mixed Matrix Membranes",
+"j": "Small",
+"f": [
+"gas-sep"
+],
+"d": "2026-12-19",
+"doi": "10.1002/smll.77216",
+"x": "2026-12-19 21:33",
+"hb": 1
+},
+{
+"id": "10.1002_anie-26-25126",
+"t": "Regulating the Cation Concentration Gradient in Separators for High‐Performance Aqueous Zinc‐Ion Batteries",
+"j": "Angewandte Chemie International Edition",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-19",
+"doi": "10.1002/anie-26-25126",
+"x": "2026-12-19 21:33",
+"hb": 1
+},
+{
+"id": "10.1002_anie-26-24591",
+"t": "Synergistic Electrolyte Self‐Purifying and Li + Desolvation Regulation via a Permselective MOF‐Tethered‐Polyacrylamide Separator",
+"j": "Angewandte Chemie International Edition",
+"f": [
+"ec-other"
+],
+"d": "2026-12-19",
+"doi": "10.1002/anie-26-24591",
+"x": "2026-12-19 21:33",
+"hb": 1
+},
+{
+"id": "10.1002_anie.7529418",
+"t": "Hydrogen Bond Modulated Dopant‑Free Hole Transport Materials for High‑Performance Perovskite Solar Cells",
+"j": "Angewandte Chemie International Edition",
+"f": [
+"psc-int"
+],
+"d": "2026-12-19",
+"doi": "10.1002/anie.7529418",
+"x": "2026-12-19 21:33",
+"hb": 1
+},
+{
+"id": "10.1016_j.snb.2026.141441",
+"t": "Fabrication of 0D/2D ZMO nanospheres/GCN nanosheets composite for electrochemical detection of furaltadone in environmental samples: Experimental and DFT insights",
+"j": "Sensors and Actuators B: Chemical",
+"f": [
+"ec-sensor"
+],
+"d": "2026-12-19",
+"doi": "10.1016/j.snb.2026.141441",
+"x": "2026-12-19 21:33"
+},
+{
+"id": "10.1021_acs.analchem.6c04179",
+"t": "Interpretation of Current Profiles in Electromembrane Extraction",
+"j": "Analytical Chemistry",
+"f": [
+"mem-other"
+],
+"d": "2026-12-19",
+"doi": "10.1021/acs.analchem.6c04179",
+"x": "2026-12-19 21:33",
+"hb": 1
+},
 {
 "id": "10.1016_j.memsci.2026.126544",
 "t": "Revealing Co-Solvent Effects on the Organic Solvent Nanofiltration Performance of Porous Graphene Oxide Membranes",
@@ -29808,1698 +30077,6 @@
 "Spectroscopy"
 ],
 "tz": "溅射LiCoO2薄膜中Li/Co和Co/O原子比的实时光发射光谱监测"
-},
-{
-"id": "10.1016_j.est.2026.126136",
-"t": "Generalizable battery health prognostics under distribution shifts",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-other"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.est.2026.126136",
-"x": "2026-12-12 20:11",
-"tz": "分布变化下可泛化的电池健康预测"
-},
-{
-"id": "10.1016_j.est.2026.126262",
-"t": "An evolutionary multi-objective framework for optimizing lithium-ion battery design",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-li"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.est.2026.126262",
-"x": "2026-12-12 20:11",
-"tz": "基于进化的多目标框架优化锂离子电池设计"
-},
-{
-"id": "10.1016_j.apenergy.2026.129500",
-"t": "A three-dimensional multiphase model of proton exchange membrane electrolysis cell based on self-developed simulation platform",
-"j": "Applied Energy",
-"f": [
-"ec-water"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.apenergy.2026.129500",
-"x": "2026-12-12 20:11",
-"tz": "基于自主开发仿真平台的三维多相质子交换膜电解池模型"
-},
-{
-"id": "10.1016_j.apenergy.2026.129514",
-"t": "Adaptive zoom-in for local heterogeneity: A dynamically segmented modeling framework for PEMFCs",
-"j": "Applied Energy",
-"f": [
-"ec-fc"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.apenergy.2026.129514",
-"x": "2026-12-12 20:11",
-"tz": "自适应局部异质性放大：一种动态分段建模框架用于PEMFCs"
-},
-{
-"id": "10.1016_j.fuel.2026.142717",
-"t": "Comprehensive evaluation and mechanism of enhanced iron-based oxygen carriers for chemical looping hydrogen storage",
-"j": "Fuel",
-"f": [
-"cl-h2"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.fuel.2026.142717",
-"x": "2026-12-12 20:11",
-"tz": "增强型铁基载氧体的综合评价与作用机理研究"
-},
-{
-"id": "10.1016_j.memsci.2026.126523",
-"t": "Bilayer polyelectrolyte-mediated interfacial polymerization for high-performance Li+/Mg2+ separation membranes",
-"j": "Journal of Membrane Science",
-"f": [
-"mem-other"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.memsci.2026.126523",
-"x": "2026-12-12 18:18",
-"tz": "双层聚电解质介导的界面聚合制备高性能Li+/Mg2+分离膜"
-},
-{
-"id": "10.1016_j.memsci.2026.126522",
-"t": "Direct fluorination of alicyclic polyimide membrane for precise He/Ne separation",
-"j": "Journal of Membrane Science",
-"f": [
-"mem-other"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.memsci.2026.126522",
-"x": "2026-12-12 18:18",
-"tz": "直接氟化 Alicyclic 聚酰亚胺膜实现精确的 He/Ne 分离"
-},
-{
-"id": "10.1016_j.desal.2026.121132",
-"t": "Soft spray-assisted interface self-assembly for fabricating multifunctional inorganic-organic mixed-matrix membranes",
-"j": "Desalination",
-"f": [
-"pa-nf",
-"gas-sep"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.desal.2026.121132",
-"x": "2026-12-12 18:18",
-"au": [
-"Bingbing Chen",
-"Yuqi Wang",
-"Xing Gao",
-"Yuhang Li",
-"Xiaojiao Hou",
-"Junchao Ma",
-"Yu Fu"
-],
-"a": [
-"Northeastern University"
-],
-"kw": [
-"antibacterial membranes",
-"mixed matrix membranes",
-"desalination",
-"dye rejection",
-"nanofiltration",
-"in situ polymerization"
-],
-"tp": [
-"Membrane Separation Technologies",
-"Water Science and Technology"
-],
-"tz": "软喷射辅助界面自组装制备多功能无机-有机混合膜"
-},
-{
-"id": "10.1016_j.seppur.2026.141278",
-"t": "Interfacial synergy in Bi2SeO5@Fe3O4 dual-site catalysts for singlet oxygen-mediated peroxymonosulfate activation and sustainable tetracycline degradation",
-"j": "Separation and Purification Technology",
-"f": [
-"aop-water"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.seppur.2026.141278",
-"x": "2026-12-12 18:18",
-"au": [
-"Ruixue Fan",
-"Luqi Wang",
-"YUNQING LIU",
-"Hai Lin"
-],
-"a": [],
-"kw": [
-"tetracycline degradation",
-"peroxymonosulfate activation",
-"singlet oxygen",
-"dual-site catalysis",
-"non-radical pathway",
-"antibiotic residues"
-],
-"tp": [
-"Advanced oxidation water treatment",
-"Water Science and Technology"
-],
-"tz": "Bi2SeO5@Fe3O4 双位点催化剂的界面协同作用及其在单线态氧介导的过一硫酸盐激活和可持续四环素降解中的应用"
-},
-{
-"id": "10.1016_j.seppur.2026.141282",
-"t": "Coordination-driven Fe/Li competitive extraction for closed-loop recycling of spent LiFePO4 batteries",
-"j": "Separation and Purification Technology",
-"f": [
-"ec-li"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.seppur.2026.141282",
-"x": "2026-12-12 18:18",
-"tz": "配位驱动的Fe/Li竞争性提取用于废旧LiFePO4电池的闭环回收"
-},
-{
-"id": "10.1016_j.seppur.2026.141277",
-"t": "Design a dynamic surface SO2 capture-decomposition strategy to enhance the sulfur resistance of VOCs catalytic combustion",
-"j": "Separation and Purification Technology",
-"f": [
-"aop-gas"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.seppur.2026.141277",
-"x": "2026-12-12 18:18",
-"tz": "设计动态表面SO2捕获-分解策略以增强VOCs催化燃烧的硫稳定性"
-},
-{
-"id": "10.1016_j.cej.2026.185148",
-"t": "Earthworm choreographs pollutant fate, inter-pollutant association, and gut microbiome to disrupt microplastics- and PFOS/PFOA-burdened multipollutant nexus: A study of diversely contaminated kitchen waste-based vermicomposting systems",
-"j": "Chemical Engineering Journal",
-"f": [
-"mp"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.cej.2026.185148",
-"x": "2026-12-12 18:18",
-"au": [
-"Sudarshan Gogoi",
-"Neeharika Baruah",
-"Gayatri Gogoi",
-"Satya Sundar Bhattacharya"
-],
-"a": [],
-"kw": [
-"perfluorooctanoic acid",
-"microplastics",
-"PFOS",
-"vermicomposting",
-"earthworms",
-"kitchen waste"
-],
-"tp": [
-"Microplastics and Plastic Pollution",
-"Pollution"
-],
-"tz": "蚯蚓调控污染物命运、污染物间关联及肠道微生物群以扰乱微塑料和PFOS/PFOA负担下的多污染物网络：基于多样化污染厨房废物的 vermicomposting 系统研究"
-},
-{
-"id": "10.1016_j.cej.2026.185207",
-"t": "Reducing energy-gradient of secondary bond networks via hyperbranch-grafting nanocellulose for accelerating ion-transport in quasi-solid electrolytes",
-"j": "Chemical Engineering Journal",
-"f": [
-"ec-other"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.cej.2026.185207",
-"x": "2026-12-12 18:18",
-"au": [
-"Xi Yang",
-"Zi Ye",
-"Zhengxia Yu",
-"Kejie Huang",
-"Wenhan Chen",
-"Yanghuai Li",
-"Ning Yu",
-"Jin Huang",
-"Lin Gan"
-],
-"a": [],
-"kw": [
-"nanocellulose",
-"quasi-solid-state electrolyte",
-"ion transport",
-"ionic conductivity",
-"polymer electrolytes"
-],
-"tp": [
-"Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
-"Electrical and Electronic Engineering"
-],
-"tz": "通过超分支接枝纳米纤维素降低次级键网络的能量梯度以加速准固态电解质中的离子传输"
-},
-{
-"id": "10.1016_j.cej.2026.185286",
-"t": "Air-regenerable hierarchical conductive MOF coupled with a hygroscopic hydrogel and a carbon-zinc electrode for moisture-induced power generation",
-"j": "Chemical Engineering Journal",
-"f": [
-"ec-other"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.cej.2026.185286",
-"x": "2026-12-12 18:18",
-"tz": "具有空气再生分级导电MOF耦合吸湿凝胶和碳锌电极的湿度发电系统"
-},
-{
-"id": "10.1016_j.cej.2026.185305",
-"t": "Synergistic boron doping and Co2+ enrichment in Co3O4/TiO2 nanotube arrays for efficient nitrate-to-ammonia electrocatalysis",
-"j": "Chemical Engineering Journal",
-"f": [
-"ec-other"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.cej.2026.185305",
-"x": "2026-12-12 18:18",
-"tz": "硼协同掺杂与Co2+富集在Co3O4/TiO2纳米管阵列中实现高效的硝酸根电催化氨合成"
-},
-{
-"id": "10.1016_j.cej.2026.185188",
-"t": "Construction of persistent-range hydrogen-bonded gel polymer electrolyte with flame retardant for ultra-wide-temperature lithium metal batteries",
-"j": "Chemical Engineering Journal",
-"f": [
-"ec-li",
-"ec-ss"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.cej.2026.185188",
-"x": "2026-12-12 18:18",
-"tz": "构建具有阻燃性的持久氢键凝胶聚合物电解质用于超宽温区锂金属电池"
-},
-{
-"id": "10.1021_acs.est.6c14810",
-"t": "Extracellular Electron Transfer Coupled with Thiosulfate Metabolism Enables Selective Lithium Leaching from Spent Lithium-Ion Battery",
-"j": "Environmental Science & Technology",
-"f": [
-"ec-li"
-],
-"d": "2026-12-12",
-"doi": "10.1021/acs.est.6c14810",
-"x": "2026-12-12 18:18",
-"hb": 1,
-"tz": "外泌电子转移耦合硫代硫酸盐代谢实现废旧锂离子电池中锂的选择性溶解"
-},
-{
-"id": "10.1016_j.jhazmat.2026.144501",
-"t": "Radical-driven oxidative transformation of aromatic precursors into carbon dots for preferential fluorescence labeling of PET microplastics",
-"j": "Journal of Hazardous Materials",
-"f": [
-"mp-stain",
-"mp"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.jhazmat.2026.144501",
-"x": "2026-12-12 18:18",
-"tz": "自由基驱动的芳香前体氧化转化制备碳量子点及其对PET微塑料的优先荧光标记"
-},
-{
-"id": "10.1016_j.jece.2026.126278",
-"t": "Molecular conjugation engineering of graphitic carbon nitride for photoreforming of polyethylene terephthalate hydrolysate into value-added organic acids and hydrogen evolution",
-"j": "Journal of Environmental Chemical Engineering",
-"f": [
-"ec-water"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.jece.2026.126278",
-"x": "2026-12-12 18:18",
-"tz": "石墨化碳氮化物的分子共轭工程用于聚对苯二甲酸乙二醇酯水解液的光重整产增值有机酸和析氢反应"
-},
-{
-"id": "10.1016_j.marpolbul.2026.120718",
-"t": "Dose dependent response of microplastics on copepod faecal pellets",
-"j": "Marine Pollution Bulletin",
-"f": [
-"mp"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.marpolbul.2026.120718",
-"x": "2026-12-12 18:18",
-"tz": "微塑料对桡足类粪球剂量依赖性响应"
-},
-{
-"id": "10.1016_j.ecoenv.2026.121186",
-"t": "Lactational exposure to polystyrene nanoplastics disrupts maternal mammary barrier via ferroptosis and induces gut microbiota disturbance in breastfed offspring: Evidence from mice and mammary epithelial cells",
-"j": "Ecotoxicology and Environmental Safety",
-"f": [
-"mp"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.ecoenv.2026.121186",
-"x": "2026-12-12 18:18",
-"tz": "乳汁暴露于聚苯乙烯纳米塑料通过铁死亡破坏母体乳腺屏障并诱导哺乳后代肠道微生物群失调：基于小鼠和乳腺上皮细胞的证据"
-},
-{
-"id": "10.1016_j.ceramint.2026.155991",
-"t": "Structural and electrochemical properties of Sm3+-Modified NASICON-type Na3.2Zr2Si2.2P0.8O12 solid electrolytes",
-"j": "Ceramics International",
-"f": [
-"ec-other"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.ceramint.2026.155991",
-"x": "2026-12-12 18:18",
-"tz": "Sm3+改性NASICON型Na3.2Zr2Si2.2P0.8O12固体电解质的结构与电化学性能"
-},
-{
-"id": "10.1016_j.ceramint.2026.155994",
-"t": "High-temperature CMAS corrosion behavior and mechanism of medium-high entropy YTaO4-based ceramics",
-"j": "Ceramics International",
-"f": [
-"ec-corr"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.ceramint.2026.155994",
-"x": "2026-12-12 18:18",
-"tz": "高温CMAS腐蚀行为及机制研究：中高熵YTaO4基陶瓷"
-},
-{
-"id": "10.1016_j.ceramint.2026.155996",
-"t": "Effect of bias voltage on the structure and performance of magnetron sputtered Zr/ZrN coatings for proton exchange membrane fuel cell bipolar plates",
-"j": "Ceramics International",
-"f": [
-"ec-fc"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.ceramint.2026.155996",
-"x": "2026-12-12 18:18",
-"tz": "偏压电压对溅射沉积锆/锆氮涂层结构及性能的影响——质子交换膜燃料电池 bipolar 板材"
-},
-{
-"id": "10.1016_j.ceramint.2026.156001",
-"t": "NTE-assisted thermal-expansion compensation of BCFZY cathodes on acid-etched SDC electrolytes for durable IT-SOFCs",
-"j": "Ceramics International",
-"f": [
-"ec-fc"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.ceramint.2026.156001",
-"x": "2026-12-12 18:18",
-"tz": "NTE辅助热膨胀补偿的BCFZY正极在酸蚀SDC电解质上的应用及其在耐用IT-SOFC中的性能"
-},
-{
-"id": "10.1016_j.electacta.2026.150629",
-"t": "Synergistic FeN/CoN/MoO2 heterointerfaces accelerate polysulfides conversion in lithium–sulfur batteries",
-"j": "Electrochimica Acta",
-"f": [
-"ec-lis"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.electacta.2026.150629",
-"x": "2026-12-12 18:18",
-"au": [
-"Zhiqing Zhu",
-"Xiaojin Liu",
-"Zhihao Chen",
-"Feng Du",
-"Quan Li"
-],
-"a": [],
-"kw": [
-"lithium-sulfur batteries",
-"polysulfide conversion",
-"polysulfide shuttle suppression",
-"MoO2",
-"metal-nitrogen-carbon catalysts",
-"sulfur cathode"
-],
-"tp": [
-"Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
-"Electrical and Electronic Engineering"
-],
-"tz": "协同FeN/CoN/MoO2异质界面加速锂硫电池多硫化物转化"
-},
-{
-"id": "10.1016_j.electacta.2026.150631",
-"t": "Simultaneous Electronic Structure Regulation of PtNi Alloy and WO3-x Support for Enhanced CO Tolerance during Methanol Oxidation",
-"j": "Electrochimica Acta",
-"f": [
-"ec-fc"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.electacta.2026.150631",
-"x": "2026-12-12 18:18",
-"tz": "PtNi 合金和 WO3-x 支撑物的电子结构协同调控以提高甲醇氧化过程中的 CO 耐受性"
-},
-{
-"id": "10.1016_j.ensm.2026.105729",
-"t": "Operando Pressure Mapping Reveals and Regulates the Spatial Propagation of Structural-Heterogeneity-Associated Degradation in Lithium-Ion Batteries",
-"j": "Energy Storage Materials",
-"f": [
-"ec-li"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.ensm.2026.105729",
-"x": "2026-12-12 18:18",
-"au": [
-"Debo Chen",
-"Yuezheng Liu",
-"Chaoqiang Tan",
-"Xinyi Zhang",
-"Yingying Lu"
-],
-"a": [],
-"kw": [
-"lithium-ion batteries",
-"structural heterogeneity",
-"spatial propagation",
-"degradation"
-],
-"tp": [
-"Battery Modeling and Management",
-"Automotive Engineering"
-],
-"tz": "原位压力mapping揭示并调控锂离子电池中结构异质性相关退化的空间传播"
-},
-{
-"id": "10.1016_j.nanoen.2026.112703",
-"t": "Spatially resolved high-throughput screening of nanoscale interfaces in organic and perovskite photovoltaics",
-"j": "Nano Energy",
-"f": [
-"psc-int"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.nanoen.2026.112703",
-"x": "2026-12-12 18:18",
-"tz": "空间分辨的有机和钙钛矿光伏纳米界面高通量筛选"
-},
-{
-"id": "10.1016_j.est.2026.126248",
-"t": "A tri-level synergistic optimization strategy for battery swapping station coalition across user, market, and coalition tiers",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-other"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.est.2026.126248",
-"x": "2026-12-12 18:18",
-"tz": "跨用户、市场和联盟层级的三级协同优化策略"
-},
-{
-"id": "10.1016_j.ijhydene.2026.158663",
-"t": "A validated multiphase shunt-current model for alkaline water electrolysers",
-"j": "International Journal of Hydrogen Energy",
-"f": [
-"ec-water"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.ijhydene.2026.158663",
-"x": "2026-12-12 18:18",
-"tz": "碱性水电解槽的验证多相分流电流模型"
-},
-{
-"id": "10.1039_d6ta08951h",
-"t": "Beyond barrier variance: topology and structural priors shape filamentary spanning in solid electrolytes",
-"j": "Journal of Materials Chemistry A",
-"f": [
-"ec-ss"
-],
-"d": "2026-12-12",
-"doi": "10.1039/d6ta08951h",
-"x": "2026-12-12 18:18",
-"au": [
-"Dongwook Lee",
-"Jiwon Seo"
-],
-"hb": 1,
-"a": [],
-"kw": [
-"structural priors",
-"solid electrolytes",
-"electrolyte design",
-"solid-state batteries",
-"topology",
-"ionic conductivity"
-],
-"tp": [
-"Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
-"Electrical and Electronic Engineering"
-],
-"tz": "超越屏障变异：拓扑结构和先验信息塑造固体电解质中的 filamentary 覆盖"
-},
-{
-"id": "10.1039_d6ta08869d",
-"t": "Electromagnetic-Field-Assisted Solidification of Pb-Ag-Al Anodes with Improved Corrosion Resistance and Reduced Oxygen Evolution Overpotential",
-"j": "Journal of Materials Chemistry A",
-"f": [
-"ec-water",
-"ec-corr"
-],
-"d": "2026-12-12",
-"doi": "10.1039/d6ta08869d",
-"x": "2026-12-12 18:18",
-"hb": 1,
-"tz": "电磁场辅助铅银铝负极的固溶处理及其腐蚀耐受性的提高和析氧过电位的降低"
-},
-{
-"id": "10.1039_d6ta08179g",
-"t": "Nanoimprinted Sulfonated Polybenzimidazole Membranes with Well-Ordered Ion Nanochannels for Ultrastable Vanadium Redox Flow Batteries",
-"j": "Journal of Materials Chemistry A",
-"f": [
-"ec-beyond"
-],
-"d": "2026-12-12",
-"doi": "10.1039/d6ta08179g",
-"x": "2026-12-12 18:18",
-"hb": 1,
-"tz": "具有有序离子纳米通道的纳米印迹磺化聚苯并咪唑膜及其在超稳定的钒红氧化流电池中的应用"
-},
-{
-"id": "10.1016_j.corsci.2026.114487",
-"t": "A coupled dual-phase-field model for CMAS corrosion and multi-type microcrack evolution in EB-PVD thermal barri er coatings",
-"j": "Corrosion Science",
-"f": [
-"ec-corr"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.corsci.2026.114487",
-"x": "2026-12-12 18:18",
-"au": [
-"Gang Yan",
-"Yingying Jie",
-"Yitian Shao",
-"Junhui Luo",
-"Zhiyuan Liu",
-"Junhui Luo",
-"Yichun Zhou"
-],
-"a": [],
-"kw": [
-"microcrack evolution",
-"electron beam physical vapor deposition",
-"CMAS corrosion",
-"thermal barrier coatings"
-],
-"tp": [
-"High-Temperature Coating Behaviors",
-"Surfaces, Coatings and Films"
-],
-"tz": "耦合双相场模型：CMAS腐蚀及多类型微裂纹演化在EB-PVD热屏障涂层中的研究"
-},
-{
-"id": "10.1016_j.apenergy.2026.129556",
-"t": "Microenvironment engineering of direct glycerol fuel cells for the co-generation of electricity and selective chemicals: A critical review from purified to crude glycerol",
-"j": "Applied Energy",
-"f": [
-"ec-fc"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.apenergy.2026.129556",
-"x": "2026-12-12 18:18",
-"tz": "直接甘油燃料电池微环境工程：从纯化甘油到粗甘油的电能和选择性化学品联产综述"
-},
-{
-"id": "10.1016_j.fuel.2026.142690",
-"t": "Unravelling the combined effects of thermal modification and of the carbon support on catalytic performance of an amorphous electrocatalyst: Model case of enhanced ORR performance of Co-Ni-Se",
-"j": "Fuel",
-"f": [
-"ec-fc"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.fuel.2026.142690",
-"x": "2026-12-12 18:18",
-"tz": "热处理和碳支持对无定形电催化剂催化性能综合影响的探究：以Co-Ni-Se氧还原反应性能增强为例"
-},
-{
-"id": "10.1016_j.fuproc.2026.108688",
-"t": "Beyond “Pt doping”: an evidence-based framework for selecting platinum architectures for hydrogen evolution",
-"j": "Fuel Processing Technology",
-"f": [
-"ec-water"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.fuproc.2026.108688",
-"x": "2026-12-12 18:18",
-"tz": "超越“Pt掺杂”：基于证据的铂架构选择框架用于析氢反应"
-},
-{
-"id": "10.1016_j.talanta.2026.131105",
-"t": "Two-dimensional Ag3PO4 film-based electrochemical biosensor for hydrogen peroxide detection",
-"j": "Talanta",
-"f": [
-"ec-sensor"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.talanta.2026.131105",
-"x": "2026-12-12 18:18",
-"tz": "基于二维Ag3PO4薄膜的电化学生物传感器用于过氧化氢检测"
-},
-{
-"id": "10.1016_j.foodchem.2026.152657",
-"t": "Ultrasound-assisted aqueous two-phase extraction, depolymerisation and molecular imprinted polymer-based purification for procyasnidin B2 isolation from Zingiber mioga",
-"j": "Food Chemistry",
-"f": [
-"mip-sep"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.foodchem.2026.152657",
-"x": "2026-12-12 18:18",
-"tz": "超声辅助水两相萃取、降聚及分子印迹聚合物纯化分离姜黄素B2"
-},
-{
-"id": "10.1016_j.jhydrol.2026.136996",
-"t": "Physical-social asymmetry in urban flood resilience revealed by delayed human mobility response to extreme rainfall",
-"j": "Journal of Hydrology",
-"f": [
-"flood"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.jhydrol.2026.136996",
-"x": "2026-12-12 18:18",
-"au": [
-"Jiaxuan Zheng",
-"Ruidong Li",
-"Guangheng Ni",
-"Fuqiang Tian"
-],
-"a": [],
-"kw": [
-"urban flood resilience",
-"extreme rainfall",
-"human mobility",
-"social vulnerability",
-"flood risk"
-],
-"tp": [
-"Flood Risk Assessment and Management",
-"Global and Planetary Change"
-],
-"tz": "极端降雨下城市洪灾韧性中的人类移动响应延迟揭示的物理-社会不对称性"
-},
-{
-"id": "10.1016_j.egyai.2026.100996",
-"t": "Recent applications of AI methods in PEMFC membrane electrode assembly: a review",
-"j": "Energy and AI",
-"f": [
-"ec-fc"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.egyai.2026.100996",
-"x": "2026-12-12 18:18",
-"au": [
-"Yiquan Rui",
-"Xianzhi Chen",
-"Qing Du",
-"Jiawei Huang",
-"Yuze Hou",
-"Junfang Cheng",
-"Zhi Liu"
-],
-"a": [],
-"kw": [
-"membrane electrode assembly",
-"artificial intelligence",
-"proton exchange membrane fuel cells",
-"machine learning",
-"fuel cell performance prediction"
-],
-"tp": [
-"Fuel Cells and Related Materials",
-"Electrical and Electronic Engineering"
-],
-"tz": "人工智能方法在PEMFC膜电极组件中的 Recent 应用：一个综述"
-},
-{
-"id": "10.1016_j.rineng.2026.114741",
-"t": "Sustainable polyaniline/NiFe2O4-reinforced laser-carbonized polyimide with excellent synergistic effects for flexible planar micro-supercapacitor electrodes",
-"j": "Results in Engineering",
-"f": [
-"ec-sc"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.rineng.2026.114741",
-"x": "2026-12-12 18:18",
-"tz": "可持续的聚苯胺/NiFe2O4增强激光碳化聚酰亚胺柔性平面微超级电容器电极"
-},
-{
-"id": "10.1021_acs.orglett.6c04080",
-"t": "Electrosynthesis of Bis-spirocycles via a Radical Strain-Release Dearomatization Cascade",
-"j": "Organic Letters",
-"f": [
-"ec-synth"
-],
-"d": "2026-12-12",
-"doi": "10.1021/acs.orglett.6c04080",
-"x": "2026-12-12 18:18",
-"hb": 1,
-"tz": "电合成bish-spirocycles的自由基张力释放去芳香化级联反应"
-},
-{
-"id": "10.1016_j.coche.2026.101312",
-"t": "Reactive species engineering in single-atom catalyst-based electro-Fenton: from atomic design to selective oxidation",
-"j": "Current Opinion in Chemical Engineering",
-"f": [
-"sac",
-"ec-env"
-],
-"d": "2026-12-12",
-"doi": "10.1016/j.coche.2026.101312",
-"x": "2026-12-12 18:18",
-"au": [
-"Hugo Olvera‐Vargas",
-"Muhammad Hassan"
-],
-"a": [],
-"kw": [
-"single-atom catalysts",
-"selective oxidation",
-"electro-Fenton",
-"advanced oxidation processes",
-"atomic design",
-"electrocatalysis"
-],
-"tp": [
-"Advanced oxidation water treatment",
-"Water Science and Technology"
-],
-"tz": "基于单原子催化剂的电芬顿反应中活性物种工程：从原子设计到选择性氧化"
-},
-{
-"id": "10.1039_d6gc06151f",
-"t": "Tailored copper oxyhydroxide electrodes for highly efficient electro-oxidation of biomass derived 5-hydroxylfurfural to 2, 5-furandicarboxylic acid",
-"j": "Green Chemistry",
-"f": [
-"ec-other"
-],
-"d": "2026-12-12",
-"doi": "10.1039/d6gc06151f",
-"x": "2026-12-12 18:18",
-"hb": 1,
-"tz": "tailor-made 铜氧羟基化电极 用于 高效 电氧化 生物质衍生 5-羟基糠醛 至 2,5-呋喃二羧酸"
-},
-{
-"id": "10.1016_j.memsci.2026.126513",
-"t": "Dual-Ligand Framework-Function Decoupling for Synergistic Pore-Size and Lewis-Basic Site Engineering in UiO-66/PIM-1 Mixed Matrix Membranes toward Efficient CO2/N2 Separation",
-"j": "Journal of Membrane Science",
-"f": [
-"gas-sep",
-"2d-mem"
-],
-"d": "2026-12-11",
-"doi": "10.1016/j.memsci.2026.126513",
-"x": "2026-12-12 18:18",
-"au": [
-"Yuzheng Zhou",
-"Xiangwei Li",
-"Yuxuan Liang",
-"Yuchao Wang",
-"Zhe Wang"
-],
-"a": [
-"Changchun University of Technology"
-],
-"c": [
-"Changchun University of Technology"
-],
-"kw": [
-"PIM-1",
-"CO2/N2 separation",
-"UiO-66",
-"mixed matrix membranes",
-"CO2 adsorption",
-"metal-organic frameworks"
-],
-"tp": [
-"Membrane Separation and Gas Transport",
-"Filtration and Separation"
-],
-"tz": "双配体框架功能解耦对UiO-66/PIM-1混合矩阵膜中孔径和路易斯碱位点工程的协同优化及其在高效CO2/N2分离中的应用"
-},
-{
-"id": "10.1016_j.memsci.2026.126515",
-"t": "Sandwich-Structured GO-based Composite Membrane with Confined Phosphoric Acid for Durable Water Electrolysis",
-"j": "Journal of Membrane Science",
-"f": [
-"ec-water"
-],
-"d": "2026-12-11",
-"doi": "10.1016/j.memsci.2026.126515",
-"x": "2026-12-12 18:18",
-"au": [
-"Lin Zheng",
-"Xiangju Song",
-"Yanyu Zhao",
-"Tiantian Li",
-"Minghua Huang",
-"Guang-hui Wang",
-"Heqing Jiang"
-],
-"a": [
-"Chinese Academy of Sciences",
-"Qingdao Institute of Bioenergy and Bioprocess Technology",
-"University of Chinese Academy of Sciences",
-"Ocean University of China"
-],
-"c": [
-"Chinese Academy of Sciences",
-"Qingdao Institute of Bioenergy and Bioprocess Technology",
-"University of Chinese Academy of Sciences"
-],
-"kw": [
-"proton exchange membranes",
-"water electrolysis",
-"membrane durability",
-"proton conductivity",
-"graphene oxide",
-"acid leaching"
-],
-"tp": [
-"Fuel Cells and Related Materials",
-"Electrical and Electronic Engineering"
-],
-"tz": "基于GO的夹层结构复合膜在水电解中的持久性应用"
-},
-{
-"id": "10.1016_j.seppur.2026.141266",
-"t": "Nanoconfinement-mediated peroxymonosulfate activation over confined CuO within porous carbon spheres: Dominated by singlet oxygen and direct electron transfer for atrazine degradation in groundwater",
-"j": "Separation and Purification Technology",
-"f": [
-"aop-water"
-],
-"d": "2026-12-11",
-"doi": "10.1016/j.seppur.2026.141266",
-"x": "2026-12-12 18:18",
-"au": [
-"Haoxing Li",
-"Ziyi Guo",
-"Wei Wang",
-"Yijun Mo",
-"Jiahong Pan",
-"Shi‐Wen Lv",
-"Yanqing Cong"
-],
-"a": [
-"Zhejiang Gongshang University"
-],
-"c": [
-"Zhejiang Gongshang University"
-],
-"kw": [
-"peroxymonosulfate activation",
-"denitrogenation",
-"direct electron transfer",
-"porous carbon spheres",
-"atrazine degradation",
-"singlet oxygen"
-],
-"tp": [
-"Advanced oxidation water treatment",
-"Water Science and Technology"
-],
-"tz": "纳米限域介导的过一硫酸盐活化：CuO在多孔碳球内的限域效应主要依赖单线态氧和直接电子转移降解地下水中 atrazine"
-},
-{
-"id": "10.1016_j.seppur.2026.141272",
-"t": "Site-differentiated FeMn cooperation orchestrates coupled radical-nonradical PMS activation over porous MnFe2O4 for pollutant degradation",
-"j": "Separation and Purification Technology",
-"f": [
-"aop-water"
-],
-"d": "2026-12-11",
-"doi": "10.1016/j.seppur.2026.141272",
-"x": "2026-12-12 18:18",
-"au": [
-"Fangying Hu",
-"Dexin Wu",
-"Xiaoliang Zhu",
-"Qiulan Lin",
-"Xiping Feng",
-"Yufan Chen",
-"Jibo Dou",
-"Yunfei He",
-"Jiafeng Ding"
-],
-"a": [
-"Hangzhou Normal University",
-"University of Technology Sydney"
-],
-"c": [
-"Hangzhou Normal University"
-],
-"kw": [
-"peroxymonosulfate activation",
-"manganese ferrite",
-"antibiotic removal",
-"ofloxacin degradation",
-"interfacial electron transfer",
-"spinel oxides"
-],
-"tp": [
-"Advanced oxidation water treatment",
-"Water Science and Technology"
-],
-"tz": "位点差异化Fe-Mn协同促进多孔MnFe2O4上耦合的自由基-非自由基PMS激活以降解污染物"
-},
-{
-"id": "10.1016_j.envint.2026.110655",
-"t": "Mixture risk assessment of micropollutants in southern Swedish surface waters: Molecular interaction mapping reveals biological targets beyond the standard test battery",
-"j": "Environment International",
-"f": [
-"ec-other"
-],
-"d": "2026-12-11",
-"doi": "10.1016/j.envint.2026.110655",
-"x": "2026-12-12 18:18",
-"au": [
-"Patrik Svedberg",
-"Mikael B. Gustavsson",
-"Werner Brack",
-"Martin Krayer Von Krauss",
-"Eric Carmona",
-"Thomas Backhaus",
-"Pedro A. Inostroza"
-],
-"hb": 1,
-"a": [
-"University of Gothenburg",
-"Goethe University Frankfurt",
-"Helmholtz Centre for Environmental Research",
-"Leibniz Institute for Tropospheric Research",
-"RWTH Aachen University"
-],
-"c": [
-"University of Gothenburg",
-"RWTH Aachen University"
-],
-"kw": [
-"aquatic fungi",
-"diclofenac",
-"DEET",
-"mixture risk assessment",
-"micropollutants",
-"ivermectin"
-],
-"tp": [
-"Pharmaceutical and Antibiotic Environmental Impacts",
-"Pollution"
-],
-"tz": "瑞典南部地表水中微污染物的混合风险评估：分子相互作用映射揭示超出标准测试电池的生物靶标"
-},
-{
-"id": "10.1016_j.marpolbul.2026.120679",
-"t": "Tracing plastic in beach sands: Multi-scale characterisation of macro- and microplastics and coarse-particle incorporation in the Gulf of Tunis (southern Mediterranean)",
-"j": "Marine Pollution Bulletin",
-"f": [
-"mp"
-],
-"d": "2026-12-11",
-"doi": "10.1016/j.marpolbul.2026.120679",
-"x": "2026-12-12 18:18",
-"au": [
-"Chairi Raja",
-"Amri Ahlem",
-"Chaibi Wala",
-"El Mekki Amine"
-],
-"a": [],
-"kw": [
-"macroplastics",
-"Gulf of Tunis",
-"multiscale characterization",
-"microplastics",
-"beach sand",
-"coarse particles"
-],
-"tp": [
-"Microplastics and Plastic Pollution",
-"Pollution"
-],
-"tz": "Tunisia海湾海滩砂中微塑料及宏观塑料的多尺度特征分析及粗颗粒 Incorporation"
-},
-{
-"id": "10.1016_j.jcis.2026.142195",
-"t": "Atomic nitrogen bridges govern the geometry of three-atom platinum clusters and their hydrogen evolution kinetics",
-"j": "Journal of Colloid and Interface Science",
-"f": [
-"ec-water"
-],
-"d": "2026-12-11",
-"doi": "10.1016/j.jcis.2026.142195",
-"x": "2026-12-12 18:18",
-"au": [
-"Jie Gan",
-"Yueyue Sun",
-"Mengdan Luo",
-"Maojiang Zhang",
-"Yan Liu",
-"Linxin Liu",
-"Zhongfeng Tang"
-],
-"a": [
-"Chinese Academy of Sciences",
-"Chizhou University",
-"Shanghai Institute of Applied Physics"
-],
-"c": [
-"Chizhou University",
-"Chinese Academy of Sciences",
-"Shanghai Institute of Applied Physics"
-],
-"kw": [
-"hydrogen evolution reaction",
-"structure-kinetics relationship",
-"cluster geometry",
-"catalyst stability",
-"nitrogen coordination",
-"Heyrovsky step"
-],
-"tp": [
-"Electrocatalysts for Energy Conversion",
-"Renewable Energy, Sustainability and the Environment"
-],
-"tz": "原子氮桥控制三原子铂簇的几何结构及其析氢动力学"
-},
-{
-"id": "10.1016_j.jcis.2026.142196",
-"t": "Synergistic trimetallic CuCoNi- layered double hydroxide nanocages derived from ZIF-67 for enhanced electrocatalytic nitrate reduction to ammonia via d-band center engineering",
-"j": "Journal of Colloid and Interface Science",
-"f": [
-"ec-n"
-],
-"d": "2026-12-11",
-"doi": "10.1016/j.jcis.2026.142196",
-"x": "2026-12-12 18:18",
-"au": [
-"Jie Li",
-"Dejun Wang",
-"Chengjingmeng Zhang",
-"Fei Li",
-"Shanna An",
-"Jian Tian"
-],
-"a": [
-"Zhoukou Normal University",
-"Shandong University of Science and Technology"
-],
-"c": [
-"Shandong University of Science and Technology"
-],
-"kw": [
-"electrochemical nitrate reduction",
-"catalyst stability",
-"ammonia synthesis",
-"ZIF-67",
-"Faradaic efficiency",
-"metal-organic framework derived catalysts"
-],
-"tp": [
-"Ammonia Synthesis and Nitrogen Reduction",
-"Catalysis"
-],
-"tz": "CuCoNi协同三金属层状双氢氧化物纳米笼衍生自ZIF-67的电催化硝酸盐还原为氨研究通过d带中心工程"
-},
-{
-"id": "10.1002_aenm.71950",
-"t": "Crystal‐Facet‐Induced Spin Rearrangement Facilitating Bidirectional Catalysis of Polysulfides in Lithium‐Sulfur Batteries",
-"j": "Advanced Energy Materials",
-"f": [
-"ec-lis"
-],
-"d": "2026-12-11",
-"doi": "10.1002/aenm.71950",
-"x": "2026-12-12 18:18",
-"hb": 1,
-"tz": "晶面诱导的自旋重排促进锂硫电池多硫化物的双向催化"
-},
-{
-"id": "10.1021_acsenergylett.6c03040",
-"t": "Ion Aggregation Disrupts Water Hydrogen Bond Networks at Electrochemical Interfaces",
-"j": "ACS Energy Letters",
-"f": [
-"ec-other"
-],
-"d": "2026-12-11",
-"doi": "10.1021/acsenergylett.6c03040",
-"x": "2026-12-12 18:18",
-"au": [
-"Seth R. Anderson",
-"Samuel G. Johnstone",
-"Evan D. Grothen",
-"Maximilian Jaugstetter",
-"Matthew A. Gebbie"
-],
-"hb": 1,
-"a": [
-"University of Wisconsin–Madison",
-"Lawrence Berkeley National Laboratory",
-"University of Twente"
-],
-"kw": [
-"ion aggregation",
-"oxygen K-edge",
-"electrochemical interfaces",
-"interfacial water",
-"gold electrode",
-"electrocatalysis"
-],
-"tp": [
-"Spectroscopy and Quantum Chemical Studies",
-"Atomic and Molecular Physics, and Optics"
-],
-"tz": "离子聚集破坏了电化学界面处的水氢键网络"
-},
-{
-"id": "10.1016_j.est.2026.126214",
-"t": "Zinc-ion structural batteries for multifunctional energy storage: Materials, architectures, and perspectives",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-beyond",
-"ec-synth"
-],
-"d": "2026-12-11",
-"doi": "10.1016/j.est.2026.126214",
-"x": "2026-12-12 18:18",
-"au": [
-"Yizhen Zhao",
-"Zhe Wang",
-"Penglu Yu",
-"Yankun Chen",
-"Ziyang Lv",
-"Jinle Lan",
-"Lei Ge",
-"于运花",
-"Xiaolong Jia",
-"杨晓平"
-],
-"a": [
-"Beijing University of Chemical Technology"
-],
-"c": [
-"Beijing University of Chemical Technology"
-],
-"kw": [
-"structural batteries",
-"mechano-electrochemical coupling",
-"failure mechanisms",
-"lifetime prediction",
-"multifunctional energy storage",
-"zinc-ion batteries"
-],
-"tp": [
-"Aqueous and Flow Batteries",
-"Electrical and Electronic Engineering"
-],
-"tz": "锌离子结构电池多功能储能：材料、架构与展望"
-},
-{
-"id": "10.1016_j.est.2026.125835",
-"t": "Recent advances in MXene-based nanocomposites as cathodes for high-performance zinc-ion batteries: Insights from density functional theory and machine learning approaches",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-beyond"
-],
-"d": "2026-12-11",
-"doi": "10.1016/j.est.2026.125835",
-"x": "2026-12-12 18:18",
-"au": [
-"Abdullahi Biodun Olabintan",
-"Musa O. Azeez",
-"Basiru O. Yusuf",
-"Kabiru Haruna",
-"Abbas A. Abdullahi",
-"Afeez Gbadamosi",
-"Kayode Adesina Adegoke",
-"Amir Al‐Ahmed",
-"Tawfik A. Saleh"
-],
-"a": [],
-"kw": [
-"zinc-ion batteries",
-"machine learning",
-"MXene",
-"nanocomposites",
-"cathode materials",
-"density functional theory"
-],
-"tp": [
-"MXene and MAX Phase Materials",
-"Materials Chemistry"
-],
-"tz": "MXene基纳米复合材料作为高性能锌离子电池正极的 recent进展：从密度泛函理论与机器学习视角探讨"
-},
-{
-"id": "10.1016_j.ijhydene.2026.158994",
-"t": "Decoupling Particle Size and Dispersion from Ordering Degree in PtCu Intermetallics for ORR Performance",
-"j": "International Journal of Hydrogen Energy",
-"f": [
-"ec-fc"
-],
-"d": "2026-12-11",
-"doi": "10.1016/j.ijhydene.2026.158994",
-"x": "2026-12-12 18:18",
-"au": [
-"Yan Yang",
-"Juan Yang",
-"Yongfei Liu",
-"Wenying Ning",
-"Zixin Dong",
-"Zonglin Wu",
-"Yuebu Jizi",
-"Mengzhen Nong",
-"Yang Xikun",
-"Wei Li"
-],
-"a": [
-"Kunming University of Science and Technology"
-],
-"c": [
-"Kunming University of Science and Technology"
-],
-"kw": [
-"oxygen reduction reaction",
-"atomic ordering",
-"particle dispersion",
-"electrocatalyst stability",
-"annealing",
-"particle size"
-],
-"tp": [
-"Electrocatalysts for Energy Conversion",
-"Renewable Energy, Sustainability and the Environment"
-],
-"tz": "解耦PtCu互化合物中颗粒尺寸、分散度与有序度的关系以提升ORR性能"
-},
-{
-"id": "10.1016_j.ijhydene.2026.159194",
-"t": "Grid-Grooved Membrane Electrode Assembly with Tailored Mass Transport Efficiency for High-Performance AEMWE via Electric-Field-Driven 3D Printing and Hot Embossing",
-"j": "International Journal of Hydrogen Energy",
-"f": [
-"ec-water",
-"ec-fc"
-],
-"d": "2026-12-11",
-"doi": "10.1016/j.ijhydene.2026.159194",
-"x": "2026-12-12 18:18",
-"au": [
-"Haohui Qin",
-"Chaofan Li",
-"Fan Zhang",
-"Kunyu Li",
-"Wen Han",
-"Bin Dong",
-"Fei Wang",
-"Hongbo Lan"
-],
-"a": [
-"Qingdao University of Technology",
-"Changzhou University"
-],
-"c": [
-"Changzhou University",
-"Qingdao University of Technology"
-],
-"kw": [
-"hot embossing",
-"electrochemically active surface area",
-"membrane electrode assembly",
-"anion exchange membrane water electrolysis",
-"voltage decay",
-"durability"
-],
-"tp": [
-"Fuel Cells and Related Materials",
-"Electrical and Electronic Engineering"
-],
-"tz": "电场驱动3D打印与热压印制备的网格沟槽膜电极堆及其 tailored 的质量传输效率以实现高性能AEMWE"
-},
-{
-"id": "10.1002_adfm.79729",
-"t": "A Two‐Stage Graphene Oxide Composite Membrane System for Recycling Lithium From Spent Lithium Iron Phosphate",
-"j": "Advanced Functional Materials",
-"f": [
-"2d-mem",
-"mem-process"
-],
-"d": "2026-12-11",
-"doi": "10.1002/adfm.79729",
-"x": "2026-12-12 18:18",
-"hb": 1,
-"tz": "一种两阶段石墨烯氧化物复合膜系统用于回收锂离子从废旧锂铁磷酸盐中"
-},
-{
-"id": "10.1002_adfm.80064",
-"t": "Ultrathin Sulfonated COF/Graphene Heterointerfaces Direct Confined Zn (002) Deposition for Ultra‐Stable Dendrite‐Free Zinc Metal Anodes",
-"j": "Advanced Functional Materials",
-"f": [
-"ec-beyond"
-],
-"d": "2026-12-11",
-"doi": "10.1002/adfm.80064",
-"x": "2026-12-12 18:18",
-"hb": 1,
-"tz": "超薄磺化COF/石墨烯异质结直接限域锌(002)沉积用于超稳定无枝晶锌金属负极"
-},
-{
-"id": "10.1021_jacs.6c20913",
-"t": "Dual-Descriptor Solvent Screening Enables Rapid Presodiation of Hard Carbon Anodes",
-"j": "Journal of the American Chemical Society",
-"f": [
-"ec-beyond"
-],
-"d": "2026-12-11",
-"doi": "10.1021/jacs.6c20913",
-"x": "2026-12-12 18:18",
-"au": [
-"Shuaiqi Wang",
-"Yi Yang",
-"Xiang Chen",
-"Yao-Peng Chen",
-"Yi‐Lin Niu",
-"Chong Yan",
-"Han-Bing Zhu",
-"Zhou‐Qing Xue",
-"Hao Wang",
-"Jiang-Kui Hu",
-"Jia‐Qi Huang",
-"Qiang Zhang"
-],
-"hb": 1,
-"a": [
-"Tsinghua University",
-"Beijing Institute of Technology",
-"Laboratoire de physique des Solides"
-],
-"c": [
-"Tsinghua University"
-],
-"kw": [
-"1,2-dimethoxyethane",
-"Coulombic efficiency",
-"hard carbon anode",
-"presodiation",
-"solvent screening",
-"sodium-ion batteries"
-],
-"tp": [
-"Lithium- and Sodium-Ion Battery Electrodes",
-"Electrical and Electronic Engineering"
-],
-"tz": "双描述子溶剂筛选法实现硬碳负极快速钠化"
-},
-{
-"id": "10.1021_jacs.6c17905",
-"t": "Cooperative Electronic Programming by Phenanthroline Pockets, Ethynyl Bridges, and Pyrene Cores in a One-Dimensional Covalent Organic Framework for Chemoselective Nitrate-to-Ammonia Electrosynthesis",
-"j": "Journal of the American Chemical Society",
-"f": [
-"ec-n"
-],
-"d": "2026-12-11",
-"doi": "10.1021/jacs.6c17905",
-"x": "2026-12-12 18:18",
-"au": [
-"Tsukasa Irie",
-"Ghosh Ghosh",
-"Riki Nakatani",
-"Hayato Orui",
-"Chaoqi Chen",
-"Saranya Sasikumar",
-"Tokuhisa Kawawaki",
-"Thapa Thapa",
-"Das",
-"Negishi Yuichi"
-],
-"hb": 1,
-"a": [
-"Tohoku University",
-"SRM University, Andhra Pradesh"
-],
-"c": [
-"SRM University, Andhra Pradesh",
-"Tohoku University"
-],
-"kw": [
-"covalent organic frameworks",
-"chemoselectivity",
-"copper electrocatalysis",
-"Faradaic efficiency",
-"reaction pathways"
-],
-"tp": [
-"Ammonia Synthesis and Nitrogen Reduction",
-"Catalysis"
-],
-"tz": "基于菲咯啉口袋、乙炔桥和芘核心的一维共价有机框架的化学选择性硝酸根到氨的电合成电子协同编程"
-},
-{
-"id": "10.1021_acs.analchem.6c06778",
-"t": "Target-Induced Dual-to-Triple Interface Built-In Electric Field and Photothermal Amplification in CuInS2/CuS/In2S3 Ternary Heterojunction for Ultrasensitive Photoelectrochemical Detection of Lead Ions",
-"j": "Analytical Chemistry",
-"f": [
-"ec-sensor"
-],
-"d": "2026-12-11",
-"doi": "10.1021/acs.analchem.6c06778",
-"x": "2026-12-12 18:18",
-"au": [
-"Wentao Zeng",
-"Yamin Fu",
-"Zhaoxin Lin",
-"Yanqing Li",
-"Yan Chen",
-"Qinhe Pan"
-],
-"hb": 1,
-"a": [
-"Hainan University",
-"Jilin University"
-],
-"kw": [
-"food safety",
-"lead ion detection",
-"built-in electric field",
-"interfacial charge transfer",
-"photoelectrochemical sensor",
-"hydrothermal synthesis"
-],
-"tp": [
-"Advanced Photocatalysis Techniques",
-"Renewable Energy, Sustainability and the Environment"
-],
-"tz": "目标诱导CuInS2/CuS/In2S3三元异质结双界面转三界面内置电场及光热放大用于铅离子超灵敏光电化学检测"
-},
-{
-"id": "10.1021_acsnano.6c16522",
-"t": "Engineering Fluorinated Channels with High Polarity in Metal–Organic Frameworks Toward Ultra-Stable Lithium Metal Batteries",
-"j": "ACS Nano",
-"f": [
-"ec-li",
-"ec-ss"
-],
-"d": "2026-12-11",
-"doi": "10.1021/acsnano.6c16522",
-"x": "2026-12-12 18:18",
-"au": [
-"Shaowei Li",
-"Ziang Ren",
-"Ke Yue",
-"Jiale Zheng",
-"Chenglong Li",
-"Yiqun Wu",
-"Tianyi Shen",
-"Yao Wang",
-"Peng Shi",
-"Shihui Zou",
-"Yujing Liu",
-"Jianwei Nai"
-],
-"an": 15,
-"hb": 1,
-"a": [
-"Zhejiang University of Technology"
-],
-"kw": [
-"LiNi0.8Co0.1Mn0.1O2 cathode",
-"solid electrolyte interphase",
-"lithium metal batteries",
-"fluorinated metal-organic frameworks",
-"lithium dendrite suppression",
-"dipole moment"
-],
-"tp": [
-"Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
-"Electrical and Electronic Engineering"
-],
-"tz": "工程化高极性氟化通道的金属有机框架 toward 超稳定锂金属电池"
-},
-{
-"id": "10.1016_j.apenergy.2026.129460",
-"t": "Integrated design and verification of a dual-stack air-cooling PEMFC power system for a blended-wing-body UAV",
-"j": "Applied Energy",
-"f": [
-"ec-fc"
-],
-"d": "2026-12-11",
-"doi": "10.1016/j.apenergy.2026.129460",
-"x": "2026-12-12 18:18",
-"au": [
-"Xiaoxi Li",
-"Hongzuo Che",
-"Kehan Zhou",
-"Yang Meng",
-"Gonghe Zhang",
-"Jiaqi Wang",
-"Yuchen Han",
-"Linxin Li",
-"Zhiwei Liu",
-"Xiaojun Yan"
-],
-"a": [],
-"kw": [
-"blended-wing-body aircraft",
-"proton exchange membrane fuel cells",
-"UAV power systems",
-"air-cooled fuel cell",
-"fuel cell system design",
-"unmanned aerial vehicles"
-],
-"tp": [
-"Fuel Cells and Related Materials",
-"Electrical and Electronic Engineering"
-],
-"tz": "集成设计与验证：适用于混合翼身无人机的双堆空气冷却PEMFC电源系统"
-},
-{
-"id": "10.1016_j.enconman.2026.122414",
-"t": "Assessment of the specific energy consumption and loss mechanisms of electrochemical hydrogen compression: Influence of design parameter and application-dependent optimal design",
-"j": "Energy Conversion and Management",
-"f": [
-"ec-other"
-],
-"d": "2026-12-11",
-"doi": "10.1016/j.enconman.2026.122414",
-"x": "2026-12-12 18:18",
-"au": [
-"Nils-Eric Rahm",
-"Patrick Trinke",
-"Boris Bensmann",
-"Richard Hanke‐Rauschenbach"
-],
-"a": [],
-"kw": [
-"specific energy consumption",
-"electrochemical hydrogen compression",
-"energy loss mechanisms",
-"design parameters",
-"optimal design",
-"hydrogen storage"
-],
-"tp": [
-"Fuel Cells and Related Materials",
-"Electrical and Electronic Engineering"
-],
-"tz": "电化学氢气压缩的特定能耗评估及损失机制：设计参数影响与应用依赖性优化设计"
-},
-{
-"id": "10.1016_j.aca.2026.346682",
-"t": "Dual-ligand mediated covalently integrated MOF/MIP electrochemiluminescence sensor for aspartame detection",
-"j": "Analytica Chimica Acta",
-"f": [
-"ec-sensor"
-],
-"d": "2026-12-11",
-"doi": "10.1016/j.aca.2026.346682",
-"x": "2026-12-12 18:18",
-"au": [
-"Zihao Huang",
-"Ying Lü",
-"Yuanxiang Huang",
-"Rui Huang",
-"Xiaoping Wei",
-"Jianping Li"
-],
-"a": [
-"Guilin University of Technology",
-"Guangxi Key Laboratory of Electrochemical and Magnetochemical Functional Materials"
-],
-"c": [
-"Guilin University of Technology",
-"Guangxi Key Laboratory of Electrochemical and Magnetochemical Functional Materials"
-],
-"kw": [
-"electrochemiluminescence sensor",
-"metal-organic frameworks",
-"molecularly imprinted polymers",
-"zirconium MOF",
-"charge transfer",
-"dopamine oxidation"
-],
-"tp": [
-"Analytical chemistry methods development",
-"Analytical Chemistry"
-],
-"tz": "双配体介导共价整合MOF/MIP电化学发光传感器用于阿斯巴甜检测"
-},
-{
-"id": "10.1016_j.jenvman.2026.131605",
-"t": "Quantifying the contribution of environmental water to floodplain inundation in the Murray-Darling Basin: a counterfactual modelling approach",
-"j": "Journal of Environmental Management",
-"f": [
-"flood"
-],
-"d": "2026-12-11",
-"doi": "10.1016/j.jenvman.2026.131605",
-"x": "2026-12-12 18:18",
-"au": [
-"Jin Teng",
-"Ang Yang",
-"Matthew S. Gibbs",
-"Heather M. McGinness",
-"Micha V. Jackson",
-"R. Doble",
-"Catherine Ticehurst",
-"D. Post",
-"Linda Merrin",
-"M. Connolly",
-"D. King"
-],
-"a": [],
-"kw": [
-"counterfactual modeling",
-"environmental water",
-"floodplain inundation",
-"Murray-Darling Basin",
-"floodplain wetlands",
-"environmental flows"
-],
-"tp": [
-"Flood Risk Assessment and Management",
-"Global and Planetary Change"
-],
-"tz": "量化环境水对墨累-达令盆地洪泛区淹没贡献的评估：反事实建模方法"
-},
-{
-"id": "10.1038_d41586-026-03691-y",
-"t": "Tracking microplastics in wild ecosystems",
-"j": "Nature",
-"f": [
-"mp"
-],
-"d": "2026-12-11",
-"doi": "10.1038/d41586-026-03691-y",
-"x": "2026-12-12 18:18",
-"au": [
-"Tamara Susan Galloway",
-"Ceri N. Lewis"
-],
-"a": [
-"University of Exeter"
-],
-"c": [
-"University of Exeter"
-],
-"kw": [
-"microplastics",
-"microplastic accumulation",
-"wildlife contamination",
-"ecosystem impacts",
-"environmental pollutants"
-],
-"tp": [
-"Microplastics and Plastic Pollution",
-"Pollution"
-],
-"tz": "追踪野生生态系统中的微塑料"
 }
 ]
 }

@@ -1,6 +1,135 @@
 {
-"updated": "2026-12-20 17:14",
+"updated": "2026-12-20 21:58",
 "papers": [
+{
+"id": "10.1016_j.ijhydene.2026.159281",
+"t": "Integrated Electrochemical Process Modelling and Techno-Economic Assessment of Micro-Mesh Alkaline Seawater Electrolysis for Green Hydrogen Production",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"ec-water"
+],
+"d": "2026-12-20",
+"doi": "10.1016/j.ijhydene.2026.159281",
+"x": "2026-12-20 21:46"
+},
+{
+"id": "10.1016_j.ijhydene.2026.159321",
+"t": "Mn–Mo Synergistically Regulated NiCoP-Based Multicomponent Phosphides for Efficient Alkaline Hydrogen Evolution and Water Electrolysis",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"ec-water"
+],
+"d": "2026-12-20",
+"doi": "10.1016/j.ijhydene.2026.159321",
+"x": "2026-12-20 21:46"
+},
+{
+"id": "10.1002_smll.77235",
+"t": "Hydrogen‐Bonded Organic Frameworks for Rechargeable Batteries: From Molecular Design to Energy‐Storage Functions",
+"j": "Small",
+"f": [
+"ec-other"
+],
+"d": "2026-12-20",
+"doi": "10.1002/smll.77235",
+"x": "2026-12-20 21:46",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77306",
+"t": "Unveiling the Unique Chain Effect of Special Ni 3 Fe Sites in Boosting Alkaline Hydrogen Evolution With Dual Hydrogen Spillover Pathways",
+"j": "Small",
+"f": [
+"ec-water"
+],
+"d": "2026-12-20",
+"doi": "10.1002/smll.77306",
+"x": "2026-12-20 21:46",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77229",
+"t": "Interfacial Carbon‐Oxygen Coupling for Carbon‐Intermediate Removal in Exsolution‐Based SOFC Anodes",
+"j": "Small",
+"f": [
+"ec-fc"
+],
+"d": "2026-12-20",
+"doi": "10.1002/smll.77229",
+"x": "2026-12-20 21:46",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77321",
+"t": "Covalent Interface Coupling Stabilizes High‐Performance Perovskite Solar Cells",
+"j": "Small",
+"f": [
+"psc-stab",
+"psc-int"
+],
+"d": "2026-12-20",
+"doi": "10.1002/smll.77321",
+"x": "2026-12-20 21:46",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77292",
+"t": "Direct Arylation Polymerization of Coplanar Conjugated Polyelectrolyte as Anode Interlayer for Efficient Organic Solar Cells",
+"j": "Small",
+"f": [
+"ec-other"
+],
+"d": "2026-12-20",
+"doi": "10.1002/smll.77292",
+"x": "2026-12-20 21:46",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77278",
+"t": "Direct Ink Writing of MXene‐Based Micro‐Supercapacitors: From Ink Rheology to Device Architecture",
+"j": "Small",
+"f": [
+"ec-sc"
+],
+"d": "2026-12-20",
+"doi": "10.1002/smll.77278",
+"x": "2026-12-20 21:46",
+"hb": 1
+},
+{
+"id": "10.1038_s41467-026-81307-9",
+"t": "Lewis acidity engineering on catalyst surfaces promotes electrochemical hydrogenation of α-H-free aromatic aldehydes",
+"j": "Nature Communications",
+"f": [
+"ec-synth"
+],
+"d": "2026-12-20",
+"doi": "10.1038/s41467-026-81307-9",
+"x": "2026-12-20 21:46"
+},
+{
+"id": "10.1038_s41467-026-81329-3",
+"t": "Positional-isomer engineering for high-temperature capacitive energy storage in polyimides at 250 °C.",
+"j": "Nature Communications",
+"f": [
+"ec-sc"
+],
+"d": "2026-12-20",
+"doi": "10.1038/s41467-026-81329-3",
+"x": "2026-12-20 21:46"
+},
+{
+"id": "10.1111_1749-4877.70251",
+"t": "Environmental and Trait‐Based Associations of Heavy Metals and Microplastics in Frogs and Snakes",
+"j": "Integrative Zoology",
+"f": [
+"mp"
+],
+"d": "2026-12-20",
+"doi": "10.1111/1749-4877.70251",
+"x": "2026-12-20 21:46",
+"hb": 1
+},
 {
 "id": "10.1016_j.cej.2026.185526",
 "t": "Modulating the built-in electric field intensity of S-scheme heterojunction and deciphering its correlation with Photoelectrochemical activity for seawater splitting",
@@ -30084,78 +30213,6 @@
 "Electrical and Electronic Engineering"
 ],
 "tz": "基于钒的正极在水系锰电池中的储能机制"
-},
-{
-"id": "10.1016_j.apcatb.2026.127926",
-"t": "Bioinspired microenvironment engineering of porous framework catalysts for high-efficiency nitrogen electroreduction",
-"j": "Applied Catalysis B: Environment and Energy",
-"f": [
-"ec-other"
-],
-"d": "2026-12-13",
-"doi": "10.1016/j.apcatb.2026.127926",
-"x": "2026-12-13 17:55",
-"tz": "仿生多孔框架催化剂微环境工程及其在高效氮电还原中的应用"
-},
-{
-"id": "10.1016_j.jece.2026.126284",
-"t": "Engineering Interfacial Electron Transfer in MOF-Integrated BiOCl/MoSe₂ S-Scheme Heterojunction for Sulfanilamide Photodegradation",
-"j": "Journal of Environmental Chemical Engineering",
-"f": [
-"mof"
-],
-"d": "2026-12-13",
-"doi": "10.1016/j.jece.2026.126284",
-"x": "2026-12-13 17:55",
-"tz": "MOF 整合 BiOCl/MoSe₂ S-Scheme 异质结界面电子转移工程化及其在对氨基苯磺酰胺光解中的应用"
-},
-{
-"id": "10.1016_j.snb.2026.141414",
-"t": "An Electrochemical Biosensor Coupling Enhanced G4 DNAzyme Catalysis with Chronocoulometric Readout for Ultrasensitive Detection of EML4–ALK Variant 1",
-"j": "Sensors and Actuators B: Chemical",
-"f": [
-"ec-sensor"
-],
-"d": "2026-12-13",
-"doi": "10.1016/j.snb.2026.141414",
-"x": "2026-12-13 17:55",
-"tz": "一种结合增强G4 DNAzyme催化作用与chrono电容读出的电化学生物传感器用于超灵敏检测EML4–ALK变异1"
-},
-{
-"id": "10.1016_j.apenergy.2026.129457",
-"t": "Multi-agent based stochastic game equilibrium model and comprehensive synergistic effect evaluation method for inter-provincial entities toward national unified electricity, carbon and green certificate coupling market",
-"j": "Applied Energy",
-"f": [
-"abm"
-],
-"d": "2026-12-13",
-"doi": "10.1016/j.apenergy.2026.129457",
-"x": "2026-12-13 17:55",
-"tz": "基于多智能体的随机博弈均衡模型及跨省实体国家级统一电力、碳及绿色证书联动市场综合协同效应评价方法"
-},
-{
-"id": "10.1016_j.enconman.2026.122526",
-"t": "Thermodynamic distinction between open- and closed-loop SOFC systems: Implications for Rankine cycle hybridization",
-"j": "Energy Conversion and Management",
-"f": [
-"ec-fc"
-],
-"d": "2026-12-13",
-"doi": "10.1016/j.enconman.2026.122526",
-"x": "2026-12-13 17:55",
-"tz": "开环与闭环SOFC系统热力学差异：对朗肯循环联合循环的影响"
-},
-{
-"id": "10.1016_j.ccr.2026.218908",
-"t": "A comprehensive review of electrode materials, energy storage mechanisms, electrolytes, and future perspectives for emerging aqueous copper-ion batteries",
-"j": "Coordination Chemistry Reviews",
-"f": [
-"ec-other"
-],
-"d": "2026-12-13",
-"doi": "10.1016/j.ccr.2026.218908",
-"x": "2026-12-13 17:55",
-"tz": "新兴水系铜离子电池的电极材料、储能机制、电解质及未来展望综述"
 }
 ]
 }

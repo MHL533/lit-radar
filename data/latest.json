@@ -1,6 +1,137 @@
 {
-"updated": "2026-12-22 12:04",
+"updated": "2026-12-22 16:37",
 "papers": [
+{
+"id": "10.1016_j.marpolbul.2026.120751",
+"t": "Hidden plastic burden in the Black Sea: Characterization and biodegradability assessment of microplastics in Oncorhynchus mykiss (rainbow trout, Turkish salmon) and Dicentrarchus labrax (European seabass)",
+"j": "Marine Pollution Bulletin",
+"f": [
+"mp"
+],
+"d": "2026-12-22",
+"doi": "10.1016/j.marpolbul.2026.120751",
+"x": "2026-12-22 15:56"
+},
+{
+"id": "10.1016_j.est.2026.126313",
+"t": "Adaptive data-physics fusion framework for robust lithium-ion battery state of charge estimation across wide temperature ranges and dynamic load profiles",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-li"
+],
+"d": "2026-12-22",
+"doi": "10.1016/j.est.2026.126313",
+"x": "2026-12-22 15:56"
+},
+{
+"id": "10.1021_jacs.6c21147",
+"t": "Ligand-Induced Electronic Regulation of Cobalt(II) Phthalocyanine Enables Selective Hydroxylamine Electrosynthesis from Flue Gas",
+"j": "Journal of the American Chemical Society",
+"f": [
+"ec-synth"
+],
+"d": "2026-12-22",
+"doi": "10.1021/jacs.6c21147",
+"x": "2026-12-22 15:56",
+"hb": 1
+},
+{
+"id": "10.1021_jacs.6c22322",
+"t": "Elucidating Moist Air-Induced Degradation of Sodium Iron Sulfate Cathode for Sodium-Ion Batteries",
+"j": "Journal of the American Chemical Society",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-22",
+"doi": "10.1021/jacs.6c22322",
+"x": "2026-12-22 15:56",
+"hb": 1
+},
+{
+"id": "10.1021_jacs.6c17796",
+"t": "Engineering Reaction-Derived Cathode Interphases for Thermally Resilient Sodium–Sulfur Batteries",
+"j": "Journal of the American Chemical Society",
+"f": [
+"ec-lis"
+],
+"d": "2026-12-22",
+"doi": "10.1021/jacs.6c17796",
+"x": "2026-12-22 15:56",
+"hb": 1
+},
+{
+"id": "10.1039_d6ta09350g",
+"t": "Intramolecular D/A Heterojunctions Enable Efficient Exciton Dissociation of Intramolecular Charge-Transfer States for Near-Infrared Hydrogen Evolution at 805 nm",
+"j": "Journal of Materials Chemistry A",
+"f": [
+"ec-water"
+],
+"d": "2026-12-22",
+"doi": "10.1039/d6ta09350g",
+"x": "2026-12-22 15:56",
+"hb": 1
+},
+{
+"id": "10.1039_d6ta07420k",
+"t": "Nature-Derived Materials-Based Nanofluidic Membranes in Advancing Sustainable Blue Energy Technologies: State-of-the-Art, Computational Insights, and Opportunities.",
+"j": "Journal of Materials Chemistry A",
+"f": [
+"osmotic-energy",
+"mem-model"
+],
+"d": "2026-12-22",
+"doi": "10.1039/d6ta07420k",
+"x": "2026-12-22 15:56",
+"hb": 1
+},
+{
+"id": "10.1039_d6ta08910k",
+"t": "Understanding the effects of moisture-exposed precursors on the electrochemical performance of argyrodite Li 6 PS 5 Cl solid electrolytes for all-solid-state lithium batteries",
+"j": "Journal of Materials Chemistry A",
+"f": [
+"ec-li",
+"ec-ss"
+],
+"d": "2026-12-22",
+"doi": "10.1039/d6ta08910k",
+"x": "2026-12-22 15:56",
+"hb": 1
+},
+{
+"id": "10.1016_j.apenergy.2026.129537",
+"t": "Degradation-aware model predictive control of second-life batteries for PV-integrated buildings under day-ahead pricing",
+"j": "Applied Energy",
+"f": [
+"ec-other"
+],
+"d": "2026-12-22",
+"doi": "10.1016/j.apenergy.2026.129537",
+"x": "2026-12-22 15:56"
+},
+{
+"id": "10.1039_d6gc04327e",
+"t": "Polyethylene Terephthalate Upcycling Through Electrochemical and Photoelectrochemical Systems for Sustainable Chemical Production",
+"j": "Green Chemistry",
+"f": [
+"ec-other"
+],
+"d": "2026-12-22",
+"doi": "10.1039/d6gc04327e",
+"x": "2026-12-22 15:56",
+"hb": 1
+},
+{
+"id": "10.1002_cjoc.70834",
+"t": "D‐A Type Cathode Interlayer Material Enables High‐Voltage and High‐Efficiency Organic Photovoltaics through Multiple Interactions",
+"j": "Chinese Journal of Chemistry",
+"f": [
+"ec-other"
+],
+"d": "2026-12-21",
+"doi": "10.1002/cjoc.70834",
+"x": "2026-12-22 15:56",
+"hb": 1
+},
 {
 "id": "10.1016_j.desal.2026.121191",
 "t": "High-purity potassium recovery from simulated seawater reverse osmosis concentrate using Prussian blue electrode-based hybrid capacitive deionization",

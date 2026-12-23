@@ -1,6 +1,400 @@
 {
-"updated": "2026-12-23 04:24",
+"updated": "2026-12-23 11:44",
 "papers": [
+{
+"id": "10.1016_j.memsci.2026.126535",
+"t": "Explainable risk-gated fusion for membrane biofouling detection and biofilm thickness prediction",
+"j": "Journal of Membrane Science",
+"f": [
+"fouling"
+],
+"d": "2026-12-23",
+"doi": "10.1016/j.memsci.2026.126535",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.desal.2026.121195",
+"t": "From prediction to operation: Causally informed optimization of PFAS rejection by polyamide membranes",
+"j": "Desalination",
+"f": [
+"mem-other"
+],
+"d": "2026-12-23",
+"doi": "10.1016/j.desal.2026.121195",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.watres.2026.127589",
+"t": "Kinetically decoupled capacitive-Faradaic storage enables rapid lithium capture and staged ion recovery in hybrid capacitive deionization",
+"j": "Water Research",
+"f": [
+"ec-env"
+],
+"d": "2026-12-23",
+"doi": "10.1016/j.watres.2026.127589",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.cej.2026.185724",
+"t": "Amphiphilic polymer induced air-water interfacial fabrication of ultrathin Hofmann-type coordination network membranes for efficient He separation from Kr and Xe",
+"j": "Chemical Engineering Journal",
+"f": [
+"mem-other"
+],
+"d": "2026-12-23",
+"doi": "10.1016/j.cej.2026.185724",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.jece.2026.126357",
+"t": "Bifunctional Cu-Modified g-C3N4 for Visible-Light CO2 Photoreduction and NO3− Electroreduction to Value-Added Products",
+"j": "Journal of Environmental Chemical Engineering",
+"f": [
+"ec-other"
+],
+"d": "2026-12-23",
+"doi": "10.1016/j.jece.2026.126357",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.ceramint.2026.156132",
+"t": "Enhanced electrical conductivity and electrochemical response of Sr-doped cobalt free Nd2-xSrxMnFeO5+δ double perovskite for intermediate temperature SOFCs",
+"j": "Ceramics International",
+"f": [
+"ec-fc"
+],
+"d": "2026-12-23",
+"doi": "10.1016/j.ceramint.2026.156132",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.electacta.2026.150671",
+"t": "Programming Oxidative Pathway Selection via Electrosynthesis: The Case of Riminophenazines",
+"j": "Electrochimica Acta",
+"f": [
+"ec-synth"
+],
+"d": "2026-12-23",
+"doi": "10.1016/j.electacta.2026.150671",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.est.2026.126495",
+"t": "High interface stability and excellent thermal stability of Ni-rich LiNi0.8Co0.15Al0.05O2 cathode material via in-situ Nd dual-functional modification",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-li"
+],
+"d": "2026-12-23",
+"doi": "10.1016/j.est.2026.126495",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.est.2026.126499",
+"t": "Cationic polymer binder for interfacial regulation and stress dissipation in aqueous zinc batteries",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-23",
+"doi": "10.1016/j.est.2026.126499",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.est.2026.126502",
+"t": "Titanium-based redox flow batteries: Chemistries, shared bottlenecks, and potential application niches",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-23",
+"doi": "10.1016/j.est.2026.126502",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1039_d6ta07997k",
+"t": "Activating anthraquinone via H-bond engineering for metal-free CO2 electroreduction to CO",
+"j": "Journal of Materials Chemistry A",
+"f": [
+"ec-co2"
+],
+"d": "2026-12-23",
+"doi": "10.1039/d6ta07997k",
+"x": "2026-12-23 11:07",
+"hb": 1
+},
+{
+"id": "10.1039_d6ta08506g",
+"t": "Inverse SDC-on-Ni Architecture Balances Ni Accessibility and Redox-Active Interfaces for Durable Methanol-Fueled Solid Oxide Fuel Cells",
+"j": "Journal of Materials Chemistry A",
+"f": [
+"ec-fc"
+],
+"d": "2026-12-23",
+"doi": "10.1039/d6ta08506g",
+"x": "2026-12-23 11:07",
+"hb": 1
+},
+{
+"id": "10.1039_d6ta08979h",
+"t": "Composition-Dependent Regulation of Oxygen Reduction Reaction in Deep Eutectic Solvents: Hydrogen-Bonding Networks and Hydrophobic Microdomains",
+"j": "Journal of Materials Chemistry A",
+"f": [
+"ec-fc"
+],
+"d": "2026-12-23",
+"doi": "10.1039/d6ta08979h",
+"x": "2026-12-23 11:07",
+"hb": 1
+},
+{
+"id": "10.1016_j.corsci.2026.114497",
+"t": "Corrosion behavior of an L12-type chemically complex intermetallic alloy in liquid Pb-Bi eutectic and pure Pb at 800 ℃",
+"j": "Corrosion Science",
+"f": [
+"ec-corr"
+],
+"d": "2026-12-23",
+"doi": "10.1016/j.corsci.2026.114497",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.corsci.2026.114510",
+"t": "Spatial localization of cathodic sites in iron corrosion: role of corrosion product layers and metal microstructure",
+"j": "Corrosion Science",
+"f": [
+"ec-corr"
+],
+"d": "2026-12-23",
+"doi": "10.1016/j.corsci.2026.114510",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.fuel.2026.142696",
+"t": "Upcycling gasification slag into carbon-supported transition metal selenide electrocatalysts for hydrogen evolution and oxygen evolution",
+"j": "Fuel",
+"f": [
+"ec-water"
+],
+"d": "2026-12-23",
+"doi": "10.1016/j.fuel.2026.142696",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.seppur.2026.141430",
+"t": "Sequence-dependent assembly of LDH and MoS2 on activated carbon fibers for sustained PMS activation and oil-water separation",
+"j": "Separation and Purification Technology",
+"f": [
+"oil-water",
+"aop-water"
+],
+"d": "2026-12-22",
+"doi": "10.1016/j.seppur.2026.141430",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.cej.2026.185721",
+"t": "Redirecting soluble polytellurides toward crystalline conversion for durable sodium storage",
+"j": "Chemical Engineering Journal",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-22",
+"doi": "10.1016/j.cej.2026.185721",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.cej.2026.185728",
+"t": "Quasi-suspended dynamic catalytic membrane with fluidized GAC and PMS: removal of refractory organics and mitigation of membrane fouling in chloride-rich organic wastewater",
+"j": "Chemical Engineering Journal",
+"f": [
+"cat-mem",
+"fouling",
+"aop-water"
+],
+"d": "2026-12-22",
+"doi": "10.1016/j.cej.2026.185728",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.cej.2026.185714",
+"t": "Charge–spin reorganization in Ru-substituted NiFe2O4 spinel for lattice-oxygen-mediated oxygen evolution",
+"j": "Chemical Engineering Journal",
+"f": [
+"ec-water"
+],
+"d": "2026-12-22",
+"doi": "10.1016/j.cej.2026.185714",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.cej.2026.185716",
+"t": "Ru2P/Ru bifunctional heterostructured electrocatalysts derived from Cucurbituril for hydrazine-assisted alkaline seawater hydrogen production",
+"j": "Chemical Engineering Journal",
+"f": [
+"ec-other"
+],
+"d": "2026-12-22",
+"doi": "10.1016/j.cej.2026.185716",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.ecoenv.2026.121212",
+"t": "Size-resolved placental microplastics and the maternal–neonatal thyroid axis: Evidence from a birth cohort",
+"j": "Ecotoxicology and Environmental Safety",
+"f": [
+"mp"
+],
+"d": "2026-12-22",
+"doi": "10.1016/j.ecoenv.2026.121212",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.jcis.2026.142258",
+"t": "Mixed ionic-electronic conducting Polysiloxane networks for efficient electrochromic smart windows",
+"j": "Journal of Colloid and Interface Science",
+"f": [
+"ec-other"
+],
+"d": "2026-12-22",
+"doi": "10.1016/j.jcis.2026.142258",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.electacta.2026.150667",
+"t": "Dual-Scale Modulation of Electronic Structure and Interfacial Ionic Diffusion in Co-Doped Ni(OH)₂ Electrodes: A DFT and MD Study",
+"j": "Electrochimica Acta",
+"f": [
+"ec-other"
+],
+"d": "2026-12-22",
+"doi": "10.1016/j.electacta.2026.150667",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.electacta.2026.150681",
+"t": "Molten-salt synthesis of Sm-modified RuO2 with improved activity and durability for acidic oxygen evolution",
+"j": "Electrochimica Acta",
+"f": [
+"ec-water"
+],
+"d": "2026-12-22",
+"doi": "10.1016/j.electacta.2026.150681",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.electacta.2026.150682",
+"t": "Electronic Redistribution-Engineered Bismuth–Copper Bimetallic Nanosheets for Efficient Urea Electrosynthesis from Nitrate and Carbon Dioxide",
+"j": "Electrochimica Acta",
+"f": [
+"ec-n"
+],
+"d": "2026-12-22",
+"doi": "10.1016/j.electacta.2026.150682",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.electacta.2026.150685",
+"t": "Synergistic Metal Oxide/Coordination Compound composites for Sensitive and Selective Electrochemical detection of Uric Acid",
+"j": "Electrochimica Acta",
+"f": [
+"ec-sensor"
+],
+"d": "2026-12-22",
+"doi": "10.1016/j.electacta.2026.150685",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.ensm.2026.105737",
+"t": "Decoupled Bulk and Interfacial Chemistry via Flame-Retardant Quasi-Solid-State Electrolyte for High-Voltage Lithium Metal Batteries",
+"j": "Energy Storage Materials",
+"f": [
+"ec-li",
+"ec-ss"
+],
+"d": "2026-12-22",
+"doi": "10.1016/j.ensm.2026.105737",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.est.2026.126388",
+"t": "Fuzzy active disturbance rejection control-based energy management with soft arbitration for battery–supercapacitor hybrid energy storage systems of quadruped robots",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-sc"
+],
+"d": "2026-12-22",
+"doi": "10.1016/j.est.2026.126388",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.ijhydene.2026.159303",
+"t": "Life Cycle Assessment of Fabricating Positrode Composites via Infiltration for Protonic Ceramic Electrolysis Cells (PCECs)",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"ec-water",
+"ec-fc"
+],
+"d": "2026-12-22",
+"doi": "10.1016/j.ijhydene.2026.159303",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1039_d6ta06390j",
+"t": "Mechanochemical Synthesis and Redox Mechanism of Na-excess Cation-Disordered Rocksalt Cathodes",
+"j": "Journal of Materials Chemistry A",
+"f": [
+"ec-other"
+],
+"d": "2026-12-22",
+"doi": "10.1039/d6ta06390j",
+"x": "2026-12-23 11:07",
+"hb": 1
+},
+{
+"id": "10.1016_j.trac.2026.119367",
+"t": "Molecularly Imprinted Polymers as Smart Recognition Materials for Decentralized Amino Acids Sensing: Applications Across Diverse Fields",
+"j": "TrAC Trends in Analytical Chemistry",
+"f": [
+"mip-sensor"
+],
+"d": "2026-12-22",
+"doi": "10.1016/j.trac.2026.119367",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.microc.2026.120763",
+"t": "A ternary carbon nanofiber@ca-montmorillonite@super P Li nanocomposite with hierarchical conductive network for ultrasensitive electrochemical detection of methyl parathion",
+"j": "Microchemical Journal",
+"f": [
+"ec-sensor"
+],
+"d": "2026-12-22",
+"doi": "10.1016/j.microc.2026.120763",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.jcou.2026.103663",
+"t": "Confinement engineering of copper crystallites in ordered porous frameworks for CO2 electroreduction: Structure–performance relationships and mechanistic insights",
+"j": "Journal of CO2 Utilization",
+"f": [
+"ec-co2"
+],
+"d": "2026-12-22",
+"doi": "10.1016/j.jcou.2026.103663",
+"x": "2026-12-23 11:07"
+},
+{
+"id": "10.1016_j.matdes.2026.117886",
+"t": "Enhanced photoelectrochemical water splitting performance of sputtered WO3 thin films through Al–Ti Co-Doping",
+"j": "Materials &amp; Design",
+"f": [
+"ec-water"
+],
+"d": "2026-12-22",
+"doi": "10.1016/j.matdes.2026.117886",
+"x": "2026-12-23 11:07"
+},
 {
 "id": "10.1016_j.memsci.2026.126564",
 "t": "Laser-induced defect engineering of UiO-66-NH2 mixed matrix membrane for efficient CO2/N2 and CH4/N2 separation",

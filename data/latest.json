@@ -1,6 +1,78 @@
 {
-"updated": "2026-12-25 16:55",
+"updated": "2026-12-25 18:31",
 "papers": [
+{
+"id": "10.1021_jacs.6c25011",
+"t": "Electrochemical Transcarbonylation of Carboxylic Acids for the Synthesis of Chiral Ketones",
+"j": "Journal of the American Chemical Society",
+"f": [
+"ec-other"
+],
+"d": "2026-12-25",
+"doi": "10.1021/jacs.6c25011",
+"x": "2026-12-25 17:56",
+"hb": 1
+},
+{
+"id": "10.1021_jacs.6c16202",
+"t": "Anion-Mediated Proton Delivery Governs Interfacial Charge Accumulation in Sulfate Electrolytes",
+"j": "Journal of the American Chemical Society",
+"f": [
+"ec-other"
+],
+"d": "2026-12-25",
+"doi": "10.1021/jacs.6c16202",
+"x": "2026-12-25 17:56",
+"hb": 1
+},
+{
+"id": "10.1039_d6ta07664e",
+"t": "Recent advances in MOFs and MOF-derived electrocatalysts for efficient water electrolysis",
+"j": "Journal of Materials Chemistry A",
+"f": [
+"ec-water"
+],
+"d": "2026-12-25",
+"doi": "10.1039/d6ta07664e",
+"x": "2026-12-25 17:56",
+"hb": 1
+},
+{
+"id": "10.1021_acsenergylett.6c03473",
+"t": "Chirality-Dependent Oxygen Evolution in Chiral-Molecule-Modified Plasmonic Photoanodes",
+"j": "ACS Energy Letters",
+"f": [
+"ec-water"
+],
+"d": "2026-12-24",
+"doi": "10.1021/acsenergylett.6c03473",
+"x": "2026-12-25 17:56",
+"hb": 1
+},
+{
+"id": "10.1021_acsami.6c22039",
+"t": "Carbon Nanotube-Guided Interface Engineering of Nickel Metal Organic Framework for Electrocatalytic Nitrogen Reduction to Ammonia",
+"j": "ACS Applied Materials &amp; Interfaces",
+"f": [
+"ec-n"
+],
+"d": "2026-12-24",
+"doi": "10.1021/acsami.6c22039",
+"x": "2026-12-25 17:56",
+"hb": 1
+},
+{
+"id": "10.1021_acssuschemeng.6c13396",
+"t": "CeO2 Heterointerface Engineering on Cu3Al Layered Double Hydroxides for Selective CO2 Electroreduction to C2+ Products: Synergistic Electronic Modulation and Oxygen Vacancy Effects",
+"j": "ACS Sustainable Chemistry &amp; Engineering",
+"f": [
+"ec-co2"
+],
+"d": "2026-12-24",
+"doi": "10.1021/acssuschemeng.6c13396",
+"x": "2026-12-25 17:56",
+"hb": 1
+},
 {
 "id": "10.1016_j.memsci.2026.126571",
 "t": "Pemion-polyethyleneimine polyelectrolyte complex nanofiltration membranes with tunable and competitive separation performance",
@@ -26616,275 +26688,6 @@
 "x": "2026-12-18 22:22",
 "hb": 1,
 "tz": "格罗索斯质子传输实现选择性硝酸根到氨的电催化"
-},
-{
-"id": "10.1016_j.seppur.2026.141352",
-"t": "Navigating the conflict between membrane fouling mitigation and nitrogen accumulation in electrified membrane bioreactors",
-"j": "Separation and Purification Technology",
-"f": [
-"mbr",
-"fouling",
-"ec-env"
-],
-"d": "2026-12-18",
-"doi": "10.1016/j.seppur.2026.141352",
-"x": "2026-12-18 17:13",
-"tz": "电渗膜生物反应器中膜污染抑制与氮积累之间的矛盾解析"
-},
-{
-"id": "10.1016_j.seppur.2026.141357",
-"t": "Flame-induced self-roughening: Bionic fabrication, self-repairing, and oil-water separation applications of superhydrophobic foamed nickel",
-"j": "Separation and Purification Technology",
-"f": [
-"oil-water"
-],
-"d": "2026-12-18",
-"doi": "10.1016/j.seppur.2026.141357",
-"x": "2026-12-18 17:13",
-"tz": "火焰诱导自粗糙化：仿生制备及其自修复与油水分离应用的超疏水泡沫镍"
-},
-{
-"id": "10.1016_j.cej.2026.185516",
-"t": "Controlled evaluation of hardness-driven matrix limitations in electrochemical nitrate-to-ammonia conversion in simulated RO brines",
-"j": "Chemical Engineering Journal",
-"f": [
-"ec-other"
-],
-"d": "2026-12-18",
-"doi": "10.1016/j.cej.2026.185516",
-"x": "2026-12-18 17:13",
-"tz": "电化学硝酸根转化为氨在模拟反渗透盐水中的硬度驱动矩阵限制的控制评价"
-},
-{
-"id": "10.1016_j.cej.2026.185454",
-"t": "Unraveling the roles of surface chemical and closed porosity in sodium storage of biomass hard carbon via sequence-regulated pretreatment",
-"j": "Chemical Engineering Journal",
-"f": [
-"ec-beyond"
-],
-"d": "2026-12-18",
-"doi": "10.1016/j.cej.2026.185454",
-"x": "2026-12-18 17:13",
-"tz": "序列调控预处理下生物质硬碳储钠中表面化学和闭孔作用解析"
-},
-{
-"id": "10.1016_j.cej.2026.185539",
-"t": "Unveiling interfacial behavior and driven force of chloride ions in regulating photo-Fenton pathway for enhancing saline wastewater decontamination",
-"j": "Chemical Engineering Journal",
-"f": [
-"aop-water"
-],
-"d": "2026-12-18",
-"doi": "10.1016/j.cej.2026.185539",
-"x": "2026-12-18 17:13",
-"tz": "揭示氯离子在调节光芬顿途径中界面行为及其驱动力以增强咸水污水净化"
-},
-{
-"id": "10.1016_j.jhazmat.2026.144555",
-"t": "A practical Raman spectroscopy-based framework for single-particle analysis of small microplastics (1–5 μm) and nanoplastics (200–1000nm) in environmental samples",
-"j": "Journal of Hazardous Materials",
-"f": [
-"mp"
-],
-"d": "2026-12-18",
-"doi": "10.1016/j.jhazmat.2026.144555",
-"x": "2026-12-18 17:13",
-"tz": "基于拉曼光谱的实用单颗粒分析框架：环境样品中小微塑料（1-5 μm）和纳米塑料（200-1000 nm）的分析"
-},
-{
-"id": "10.1016_j.jhazmat.2026.144553",
-"t": "Redox–Phosphate Coupling Enables Integrated Recycling of Spent LFP and NCM Cathodes",
-"j": "Journal of Hazardous Materials",
-"f": [
-"ec-li"
-],
-"d": "2026-12-18",
-"doi": "10.1016/j.jhazmat.2026.144553",
-"x": "2026-12-18 17:13",
-"tz": "氧化还原-磷酸耦合实现废旧LFP和NCM正极的集成回收"
-},
-{
-"id": "10.1016_j.jcis.2026.142224",
-"t": "Core-shell engineering enables long-life FeMn-based Prussian blue cathodes for sodium-ion batteries",
-"j": "Journal of Colloid and Interface Science",
-"f": [
-"ec-beyond"
-],
-"d": "2026-12-18",
-"doi": "10.1016/j.jcis.2026.142224",
-"x": "2026-12-18 17:13",
-"tz": "核壳工程使FeMn基普鲁士蓝正极在钠离子电池中实现长循环寿命"
-},
-{
-"id": "10.1016_j.ceramint.2026.156009",
-"t": "Comparative Study of Charge Transport and Oxygen Evolution Activity in Oxygen-Deficient Perovskites Ca2/3Sr2/3Ba2/3Fe1.5Co0.5O6 and Ca2/3Sr2/3Ba2/3Fe0.5Co1.5O6.",
-"j": "Ceramics International",
-"f": [
-"ec-water"
-],
-"d": "2026-12-18",
-"doi": "10.1016/j.ceramint.2026.156009",
-"x": "2026-12-18 17:13",
-"tz": "氧缺陷钙钛矿Ca2/3Sr2/3Ba2/3Fe1.5Co0.5O6和Ca2/3Sr2/3Ba2/3Fe0.5Co1.5O6的电荷传输与析氧活性对比研究"
-},
-{
-"id": "10.1016_j.electacta.2026.150659",
-"t": "Extending the Low-Temperature Operating Range of Vanadium Electrolytes via Methanesulfonic Acid-Induced Crystallization Inhibition",
-"j": "Electrochimica Acta",
-"f": [
-"ec-other"
-],
-"d": "2026-12-18",
-"doi": "10.1016/j.electacta.2026.150659",
-"x": "2026-12-18 17:13",
-"tz": "甲烷磺酸诱导的结晶抑制扩展钒电解质的低温工作范围"
-},
-{
-"id": "10.1016_j.electacta.2026.150658",
-"t": "Multisite Interfaces Enhance Nitrate Adsorption and Active Hydrogen Utilization for Efficient Ammonia Electrosynthesis",
-"j": "Electrochimica Acta",
-"f": [
-"ec-n"
-],
-"d": "2026-12-18",
-"doi": "10.1016/j.electacta.2026.150658",
-"x": "2026-12-18 17:13",
-"tz": "多相界面增强硝酸根吸附与活性氢利用以实现高效氨电合成"
-},
-{
-"id": "10.1016_j.electacta.2026.150655",
-"t": "Interplay of MEA Architecture and Supporting Electrolyte in Governing Ion Transport in AEM and PEM Water Electrolysis",
-"j": "Electrochimica Acta",
-"f": [
-"ec-water"
-],
-"d": "2026-12-18",
-"doi": "10.1016/j.electacta.2026.150655",
-"x": "2026-12-18 17:13",
-"tz": "MEA结构与支撑电解质对AEM和PEM水电解中离子传输的相互作用研究"
-},
-{
-"id": "10.1016_j.electacta.2026.150661",
-"t": "Dual-functional role of Co doping in RuO2 for simultaneously enhanced activity and durability toward acidic oxygen evolution",
-"j": "Electrochimica Acta",
-"f": [
-"ec-water"
-],
-"d": "2026-12-18",
-"doi": "10.1016/j.electacta.2026.150661",
-"x": "2026-12-18 17:13",
-"tz": "Co掺杂在RuO2中的双重功能作用：同时提高酸性析氧反应的活性和耐久性"
-},
-{
-"id": "10.1016_j.electacta.2026.150663",
-"t": "Key role of FeMnTi interlayer in Ru-Ir@Ti anode for excellent long-term stability and enhanced electrochemical performance",
-"j": "Electrochimica Acta",
-"f": [
-"ec-other"
-],
-"d": "2026-12-18",
-"doi": "10.1016/j.electacta.2026.150663",
-"x": "2026-12-18 17:13",
-"tz": "FeMnTi 间层在 Ru-Ir@Ti 阳极中对优异长期稳定性和增强电化学性能的关键作用"
-},
-{
-"id": "10.1016_j.ensm.2026.105740",
-"t": "Structurally Compatible Surface-to-Bulk Gradient Architecture for Stabilizing Ultrahigh-Nickel Layered Oxide Cathodes",
-"j": "Energy Storage Materials",
-"f": [
-"ec-li"
-],
-"d": "2026-12-18",
-"doi": "10.1016/j.ensm.2026.105740",
-"x": "2026-12-18 17:13",
-"tz": "结构兼容的表面到体相梯度架构用于稳定超高镍层状氧化物正极"
-},
-{
-"id": "10.1016_j.est.2026.126247",
-"t": "An improved Human Memory Optimization for hybrid renewable energy systems with photovoltaics, biomass-based power generation, and multiple battery storage technologies",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-other"
-],
-"d": "2026-12-18",
-"doi": "10.1016/j.est.2026.126247",
-"x": "2026-12-18 17:13",
-"tz": "改进的人类记忆优化在光伏、生物质能发电及多种电池储能技术集成可再生能源系统中的应用"
-},
-{
-"id": "10.1002_smll.77186",
-"t": "Symmetric Twin‐Electrode Dynamic Windows via Reversible Bi–Cu Electrodeposition",
-"j": "Small",
-"f": [
-"ec-corr"
-],
-"d": "2026-12-18",
-"doi": "10.1002/smll.77186",
-"x": "2026-12-18 17:13",
-"hb": 1,
-"tz": "对称双电极动态窗通过可逆的Bi–Cu电沉积制备"
-},
-{
-"id": "10.1021_jacs.6c18366",
-"t": "Chromate-Anchored Cr-Doped RuO2 with Boosted Oxygen Evolution Reaction Performance by Proton–Charge Transfer Promotion",
-"j": "Journal of the American Chemical Society",
-"f": [
-"ec-water"
-],
-"d": "2026-12-18",
-"doi": "10.1021/jacs.6c18366",
-"x": "2026-12-18 17:13",
-"hb": 1,
-"tz": "铬锚定的铬掺杂钌氧催化剂通过促进质子-电荷转移提升析氧反应性能"
-},
-{
-"id": "10.1016_j.energy.2026.143582",
-"t": "Selective wavelet decomposition and physics-guided learning for multi-step battery state-of-charge prediction under real-world operating conditions",
-"j": "Energy",
-"f": [
-"ec-other"
-],
-"d": "2026-12-18",
-"doi": "10.1016/j.energy.2026.143582",
-"x": "2026-12-18 17:13",
-"tz": "选择性小波分解与物理引导学习在实际运行条件下的多步电池荷电状态预测"
-},
-{
-"id": "10.1016_j.aca.2026.346709",
-"t": "Quaternized UiO-66-NH2/doped g-C3N4/Polypyrrole Dynamic Interface with Photoelectrochemically Synergistic “Resist-Kill-Release” Antifouling Strategy",
-"j": "Analytica Chimica Acta",
-"f": [
-"ec-other"
-],
-"d": "2026-12-18",
-"doi": "10.1016/j.aca.2026.346709",
-"x": "2026-12-18 17:13",
-"tz": "四氧化六钴-NH2接枝/掺杂g-C3N4/聚吡咯动态界面的光 Electrochem 协同“阻抗-杀灭-释放”抗污染策略"
-},
-{
-"id": "10.1016_j.jallcom.2026.193234",
-"t": "Self-supported Ni/NiWO4 heterostructures with interfacial charge transfer for urea-assisted water electrolysis",
-"j": "Journal of Alloys and Compounds",
-"f": [
-"ec-water"
-],
-"d": "2026-12-18",
-"doi": "10.1016/j.jallcom.2026.193234",
-"x": "2026-12-18 17:13",
-"tz": "界面电荷转移促进尿素辅助水电解的自支撑Ni/NiWO4异质结构"
-},
-{
-"id": "10.1002_smll.77242",
-"t": "Decoupling Proton and Vanadium Ion Transport via Rigid Microporosity‐Microphase Separation Synergy in High‐Performance Flow Battery Membranes",
-"j": "Small",
-"f": [
-"ec-beyond"
-],
-"d": "2026-12-17",
-"doi": "10.1002/smll.77242",
-"x": "2026-12-18 17:13",
-"hb": 1,
-"tz": "通过刚性微孔性-微相分离协同效应解耦质子和钒离子传输的高性能流动电池膜"
 }
 ]
 }

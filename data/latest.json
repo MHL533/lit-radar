@@ -1,6 +1,88 @@
 {
-"updated": "2026-12-27 02:56",
+"updated": "2026-12-27 07:24",
 "papers": [
+{
+"id": "10.1016_j.est.2026.126467",
+"t": "Flexible and resilient microgrid scheduling with battery and electric vehicle energy storage and deferrable demand under renewable variability and grid outages",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-other"
+],
+"d": "2026-12-26",
+"doi": "10.1016/j.est.2026.126467",
+"x": "2026-12-27 06:59"
+},
+{
+"id": "10.1016_j.ijhydene.2026.159397",
+"t": "Integrated First-Principles DFT and SCAPS-1D Device-Level Study of Novel Rb3SI Anti-Perovskite for Photovoltaics and Solar-Driven Hydrogen Production",
+"j": "International Journal of Hydrogen Energy",
+"f": [
+"psc-other"
+],
+"d": "2026-12-26",
+"doi": "10.1016/j.ijhydene.2026.159397",
+"x": "2026-12-27 06:59"
+},
+{
+"id": "10.1002_smll.77286",
+"t": "A Quinone Redox Mediator Enables Dispersed Li 2 CO 3 Deposition for High‐Capacity Li‐CO 2 Batteries",
+"j": "Small",
+"f": [
+"ec-other"
+],
+"d": "2026-12-26",
+"doi": "10.1002/smll.77286",
+"x": "2026-12-27 06:59",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77293",
+"t": "Operando Fiber‐Optic Decoding of Multiscale Chemo‐Mechanical Evolution in Layered H 2 V 3 O 8 Cathodes for Aqueous Zinc‐Ion Batteries",
+"j": "Small",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-26",
+"doi": "10.1002/smll.77293",
+"x": "2026-12-27 06:59",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77301",
+"t": "Aldehyde‐Preserving Electrooxidation of 5‐Hydroxymethylfurfural Under Mild Conditions Enabled by End‐Group Recognition at Fe/Ni Dual Lewis‐Acid Interfaces",
+"j": "Small",
+"f": [
+"ec-other"
+],
+"d": "2026-12-26",
+"doi": "10.1002/smll.77301",
+"x": "2026-12-27 06:59",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77464",
+"t": "Reconstructing Ion Transport Topology in Thick Graphite Electrodes via Ionic Percolation Bridging",
+"j": "Small",
+"f": [
+"ec-other"
+],
+"d": "2026-12-26",
+"doi": "10.1002/smll.77464",
+"x": "2026-12-27 06:59",
+"hb": 1
+},
+{
+"id": "10.1002_smll.77357",
+"t": "Electronic Reconstruction and Morphological Evolution in Se–MoCo LDH With a Proposed Core–Shell‐Like Architecture for Quasi‐Solid‐State Supercapacitors",
+"j": "Small",
+"f": [
+"ec-sc"
+],
+"d": "2026-12-26",
+"doi": "10.1002/smll.77357",
+"x": "2026-12-27 06:59",
+"hb": 1
+},
 {
 "id": "10.1016_j.seppur.2026.141391",
 "t": "Cu-HHTP-based Photothermal/Electrothermal membrane for efficient oil-water separation and high-viscosity crude oil recovery",
@@ -26888,142 +26970,6 @@
 "doi": "10.1016/j.ces.2026.125935",
 "x": "2026-12-20 09:42",
 "tz": "双功能防腐剂的合成及其对电化学机械抛光中Cu/Co的腐蚀抑制与去除速率均衡性能研究"
-},
-{
-"id": "10.1016_j.jece.2026.126315",
-"t": "Solar photocatalytic degradation of triazole fungicides in wastewater treatment plant effluents: Elucidation of transformation products via suspect and non-target screening strategies",
-"j": "Journal of Environmental Chemical Engineering",
-"f": [
-"aop-water"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.jece.2026.126315",
-"x": "2026-12-20 06:31",
-"tz": "污水处理厂出水中三唑类杀菌剂的光催化降解：通过疑似物和非靶向筛查策略阐明转化产物"
-},
-{
-"id": "10.1016_j.est.2026.126361",
-"t": "Steered charging current-based state of charge balancing technique for modular battery pack",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-other"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.est.2026.126361",
-"x": "2026-12-20 06:31",
-"tz": "基于导向充电电流的模块化电池包荷电状态平衡技术"
-},
-{
-"id": "10.1016_j.ijhydene.2026.159307",
-"t": "Interfacial Water Gates O2 Access to a Pt Nanoparticle at the PEMFC Triple-Phase Boundary: DFT-Fitted O2–Pt and Water–Pt Potentials",
-"j": "International Journal of Hydrogen Energy",
-"f": [
-"ec-fc"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.ijhydene.2026.159307",
-"x": "2026-12-20 06:31",
-"tz": "PEMFC三相边界处Pt纳米粒子的界面水门O₂通道：DFT拟合O₂–Pt和水–Pt势能"
-},
-{
-"id": "10.1002_smll.77330",
-"t": "Selective Regulation of Free Amine Enables Oxidative‐Stable Electrolytes for High‐Efficiency Magnesium Metal Batteries",
-"j": "Small",
-"f": [
-"ec-beyond"
-],
-"d": "2026-12-19",
-"doi": "10.1002/smll.77330",
-"x": "2026-12-20 06:31",
-"hb": 1,
-"tz": "选择性调节游离氨基实现高效镁金属电池的氧化稳定电解质"
-},
-{
-"id": "10.1002_smll.77360",
-"t": "Lattice–Matched Heterointerface of RuO 2 and SnO 2 for Active and Robust Acidic Oxygen Evolution Through Oxide Path Mechanism",
-"j": "Small",
-"f": [
-"ec-water"
-],
-"d": "2026-12-19",
-"doi": "10.1002/smll.77360",
-"x": "2026-12-20 06:31",
-"hb": 1,
-"tz": "RuO2和SnO2匹配晶格异质界面：通过氧化物路径机制实现活性和 robust 酸性析氧"
-},
-{
-"id": "10.1002_smll.77313",
-"t": "Modulating High‐Valent IO x Species to Alter Oxygen Evolution Pathways During Iodide Oxidation on CoOOH‐Ni(OH) 2 Nanoclusters",
-"j": "Small",
-"f": [
-"ec-water"
-],
-"d": "2026-12-19",
-"doi": "10.1002/smll.77313",
-"x": "2026-12-20 06:31",
-"hb": 1,
-"tz": "调节高价IOx物种以改变CoOOH-Ni(OH)2纳米簇上碘化物氧化的氧演化路径"
-},
-{
-"id": "10.1002_adfm.79985",
-"t": "Nanoarchitected Hydrogel Membranes With Tri‐Continuous Ion Pathways for Antibiofouling Salinity‐Gradient Energy Harvesting (Adv. Funct. Mater. 100/2026)",
-"j": "Advanced Functional Materials",
-"f": [
-"fouling"
-],
-"d": "2026-12-19",
-"doi": "10.1002/adfm.79985",
-"x": "2026-12-20 06:31",
-"tz": "具有三连续离子通道的纳米构建水凝胶膜用于抗生物污染的盐差能量 harvesting (先进功能材料 100/2026)"
-},
-{
-"id": "10.1021_acs.analchem.6c04826",
-"t": "Electrochemical Cytometry Reveals Differential Effects of Fingolimod on Vesicular Storage and Exocytotic Release",
-"j": "Analytical Chemistry",
-"f": [
-"ec-other"
-],
-"d": "2026-12-19",
-"doi": "10.1021/acs.analchem.6c04826",
-"x": "2026-12-20 06:31",
-"hb": 1,
-"tz": "电化学细胞计测揭示芬戈莫德对囊泡储存和外排分泌的不同影响"
-},
-{
-"id": "10.1016_j.apenergy.2026.129628",
-"t": "Data-informed bi-level planning of battery-swapping infrastructure for heavy-duty electric trucks: A single-route case study",
-"j": "Applied Energy",
-"f": [
-"ec-other"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.apenergy.2026.129628",
-"x": "2026-12-20 06:31",
-"tz": "基于数据的电池换电基础设施两级规划：重卡单路线案例研究"
-},
-{
-"id": "10.1016_j.fuel.2026.142815",
-"t": "Construction of a dual-functional electrolyte based on molecular perovskites energetic materials and its electrochemical performance",
-"j": "Fuel",
-"f": [
-"ec-other"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.fuel.2026.142815",
-"x": "2026-12-20 06:31",
-"tz": "基于分子钙钛矿能量材料的双功能电解质构建及其电化学性能"
-},
-{
-"id": "10.1016_j.fuel.2026.142820",
-"t": "Operando parent-phase-selective Ru segregation in Ru-doped Co(OH)2/Co3O4 hybrids for durable alkaline hydrogen production via overall water splitting",
-"j": "Fuel",
-"f": [
-"ec-water"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.fuel.2026.142820",
-"x": "2026-12-20 06:31",
-"tz": "Operando原位调控Ru物种选择性析出在Ru掺杂Co(OH)2/Co3O4杂化物中实现持久碱性制氢全水解"
 }
 ]
 }

@@ -1,6 +1,231 @@
 {
-"updated": "2026-12-26 11:18",
+"updated": "2026-12-26 16:34",
 "papers": [
+{
+"id": "10.1016_j.rineng.2026.114945",
+"t": "Electrochemical Degradation Modelling and Machine Learning Assisted Evaluation of Lanthanum-Doped Nickel-Cobalt Ferrite Supercapacitor Electrodes",
+"j": "Results in Engineering",
+"f": [
+"ec-sc",
+"ec-env"
+],
+"d": "2026-12-26",
+"doi": "10.1016/j.rineng.2026.114945",
+"x": "2026-12-26 15:48"
+},
+{
+"id": "10.1016_j.cej.2026.185561",
+"t": "Interfacial microenvironment engineering for selective and stable seawater electrolysis: From catalyst-electrolyte interfaces to device architectures",
+"j": "Chemical Engineering Journal",
+"f": [
+"ec-water"
+],
+"d": "2026-12-26",
+"doi": "10.1016/j.cej.2026.185561",
+"x": "2026-12-26 15:48"
+},
+{
+"id": "10.1002_adma.202508165",
+"t": "Renaissance of Metal Hydrides in Lithium Batteries: Perspectives, Challenges, and Opportunities",
+"j": "Advanced Materials",
+"f": [
+"ec-li"
+],
+"d": "2026-12-25",
+"doi": "10.1002/adma.202508165",
+"x": "2026-12-26 15:48",
+"hb": 1
+},
+{
+"id": "10.1002_adma.76254",
+"t": "Entropy‐Driven Coordination–Structure Coupling in High‐Entropy Prussian Blue Analogue Cathodes for Ultralong‐Lived Aqueous Sodium‐Ion Hybrid Capacitors",
+"j": "Advanced Materials",
+"f": [
+"ec-beyond",
+"ec-sc"
+],
+"d": "2026-12-25",
+"doi": "10.1002/adma.76254",
+"x": "2026-12-26 15:48",
+"hb": 1
+},
+{
+"id": "10.1002_adma.75932",
+"t": "Rational Design of Self‐Supported Catalytic Electrodes for Alkaline Water Electrolysis Towards Industrial Applications: A Multiscale Framework from Active‐Site Regulation to Scalable Manufacturing",
+"j": "Advanced Materials",
+"f": [
+"ec-water"
+],
+"d": "2026-12-25",
+"doi": "10.1002/adma.75932",
+"x": "2026-12-26 15:48",
+"hb": 1
+},
+{
+"id": "10.1002_advs.79438",
+"t": "Mesopore‐to‐Macropore Ratio as a Structural Descriptor for Stable, High‐Specific‐Energy Lean‐Electrolyte Lithium‐Oxygen Batteries",
+"j": "Advanced Science",
+"f": [
+"ec-lis"
+],
+"d": "2026-12-25",
+"doi": "10.1002/advs.79438",
+"x": "2026-12-26 15:48",
+"au": [
+"Arghya Dutta",
+"Takashi Kameda",
+"Anna Myojin",
+"Minako Nishioka",
+"Junji Takada",
+"Yuuka Nakajima",
+"Takahiro Morishita",
+"Shôichi Matsuda"
+],
+"hb": 1,
+"a": [
+"National Institute for Materials Science",
+"TOYO Tanso Co., Ltd. (Japan)"
+],
+"kw": [
+"lithium-oxygen batteries",
+"mesoporosity",
+"specific energy",
+"lean electrolyte",
+"discharge capacity",
+"oxygen transport"
+],
+"tp": [
+"Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
+"Electrical and Electronic Engineering"
+]
+},
+{
+"id": "10.1002_advs.79421",
+"t": "Photoresponsive Brookite/Graphene Oxide Lamellar Membranes for Selective Uranium‐Vanadium Separation",
+"j": "Advanced Science",
+"f": [
+"2d-mem"
+],
+"d": "2026-12-25",
+"doi": "10.1002/advs.79421",
+"x": "2026-12-26 15:48",
+"au": [
+"Weifan Xu",
+"Wenbin Liang",
+"Honghong Cao",
+"Hongyan Wan",
+"Yaoling Zhang",
+"Zhan Li"
+],
+"hb": 1,
+"a": [
+"Chinese Academy of Sciences",
+"University of Chinese Academy of Sciences",
+"Qinghai Institute of Salt Lakes",
+"Lanzhou University",
+"Lanzhou University of Finance and Economics"
+],
+"kw": [
+"graphene oxide",
+"brookite",
+"lamellar membranes",
+"photogenerated charge separation",
+"seawater uranium extraction",
+"ion transport selectivity"
+],
+"tp": [
+"Radioactive element chemistry and processing",
+"Inorganic Chemistry"
+]
+},
+{
+"id": "10.1002_advs.79414",
+"t": "Interconnected Cathode–Anode Redox Chemistry Accelerates Cathode Degradation in Aqueous Zinc Batteries",
+"j": "Advanced Science",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-25",
+"doi": "10.1002/advs.79414",
+"x": "2026-12-26 15:48",
+"au": [
+"Kiyeon Sim",
+"Seung Joon Yoo",
+"JunHwa Kwon",
+"Jaehyeon Park",
+"Subin Kim",
+"Enyuan Hu",
+"Seungmin Lee",
+"KwangSup Eom"
+],
+"hb": 1,
+"a": [
+"Gwangju Institute of Science and Technology",
+"Korea Advanced Institute of Science and Technology",
+"Korea Institute of Science and Technology",
+"Brookhaven National Laboratory"
+],
+"kw": [
+"aqueous zinc-ion batteries",
+"vanadium dissolution",
+"cathode degradation",
+"vanadium oxide cathode",
+"capacity retention",
+"zinc anode"
+],
+"tp": [
+"Aqueous and Flow Batteries",
+"Electrical and Electronic Engineering"
+]
+},
+{
+"id": "10.1002_advs.79340",
+"t": "Steric–Electronic Engineering of a Fluorinated Nitrile Solvent Enables Solvation‐Regulated Interphases for Anode‐Free Lithium Metal Batteries",
+"j": "Advanced Science",
+"f": [
+"ec-li"
+],
+"d": "2026-12-25",
+"doi": "10.1002/advs.79340",
+"x": "2026-12-26 15:48",
+"hb": 1
+},
+{
+"id": "10.1002_advs.79388",
+"t": "Regionally Enriched Zn Active Sites on β‐ZnS Enabling S 8 /Li 2 S 8 Shear‐Type Catalysis for High‐Performance Li‐S Batteries",
+"j": "Advanced Science",
+"f": [
+"ec-lis"
+],
+"d": "2026-12-25",
+"doi": "10.1002/advs.79388",
+"x": "2026-12-26 15:48",
+"hb": 1
+},
+{
+"id": "10.1002_advs.79408",
+"t": "Hemicellulose‐First Dissolution Enabling Full‐Component Lignocellulose Recombination Toward Ionic Gel Electrolytes",
+"j": "Advanced Science",
+"f": [
+"ec-other"
+],
+"d": "2026-12-25",
+"doi": "10.1002/advs.79408",
+"x": "2026-12-26 15:48",
+"hb": 1
+},
+{
+"id": "10.1002_advs.79430",
+"t": "Lewis‐Acidic Ternary Mixed‐Oxide Separators for Regulated Anion Transport and Stable Anode‐Free Lithium Batteries",
+"j": "Advanced Science",
+"f": [
+"ec-li"
+],
+"d": "2026-12-25",
+"doi": "10.1002/advs.79430",
+"x": "2026-12-26 15:48",
+"hb": 1
+},
 {
 "id": "10.1016_j.desal.2026.121197",
 "t": "High–performance Li+–Mg2+ separation via a synergistic cation–selective mechanism in an ion–paired nanofiltration membrane",
@@ -26825,159 +27050,6 @@
 "x": "2026-12-19 16:55",
 "hb": 1,
 "tz": "静电门控MOF-in-cMOF纳米流体突触用于类脑学习与感知"
-},
-{
-"id": "10.1021_acsami.6c19311",
-"t": "Robust Buried Interface Stability in Perovskite Solar Cells via Doped Lattice-Matched Bridge Structures",
-"j": "ACS Applied Materials &amp; Interfaces",
-"f": [
-"psc-stab",
-"psc-int"
-],
-"d": "2026-12-21",
-"doi": "10.1021/acsami.6c19311",
-"x": "2026-12-19 14:56",
-"hb": 1,
-"tz": "掺杂晶格匹配桥结构提高钙钛矿太阳能电池埋层界面稳定性"
-},
-{
-"id": "10.1016_j.est.2026.126376",
-"t": "Strategic business model for the integration of battery energy storage systems in the sub-transmission system of Delhi",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-other"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.est.2026.126376",
-"x": "2026-12-19 14:56",
-"tz": "德里次输电系统中电池储能系统集成的策略性商业模式"
-},
-{
-"id": "10.1016_j.est.2026.126347",
-"t": "Layered two-dimensional metal disulfide anodes for K-ion batteries: Mechanisms, performance, and perspectives",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-other"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.est.2026.126347",
-"x": "2026-12-19 14:56",
-"tz": "二维层状金属二硫化物负极用于K离子电池：机制、性能与展望"
-},
-{
-"id": "10.1016_j.est.2026.126440",
-"t": "Zn2+ doping mediated phase structure regulation of α/β-Ni(OH)2 and its supercapacitive performance",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-sc"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.est.2026.126440",
-"x": "2026-12-19 14:56",
-"tz": "Zn2+掺杂调控α/β-Ni(OH)2相结构及其超级电容性能"
-},
-{
-"id": "10.1038_s41467-026-80998-4",
-"t": "Disulfonated stilbene promotes exciton dissociation in cobalt single-atom COFs for photo-fenton-like water decontamination",
-"j": "Nature Communications",
-"f": [
-"sac",
-"cof",
-"aop-water"
-],
-"d": "2026-12-19",
-"doi": "10.1038/s41467-026-80998-4",
-"x": "2026-12-19 14:56",
-"tz": "对二磺基 stilbene 促进钴单原子 COFs 中的激子解离用于类光芬顿水处理"
-},
-{
-"id": "10.1039_d6ta09495c",
-"t": "Structure-Guided Emerging Contaminant Removal by Covalent Organic Framework Membranes",
-"j": "Journal of Materials Chemistry A",
-"f": [
-"2d-mem"
-],
-"d": "2026-12-19",
-"doi": "10.1039/d6ta09495c",
-"x": "2026-12-19 14:56",
-"hb": 1,
-"tz": "结构导向共价有机框架膜去除新兴污染物"
-},
-{
-"id": "10.1039_d6ta07245c",
-"t": "Metal Halide Perovskites: From Material Design to Electrochemical Energy Conversion and Storage",
-"j": "Journal of Materials Chemistry A",
-"f": [
-"ec-other"
-],
-"d": "2026-12-19",
-"doi": "10.1039/d6ta07245c",
-"x": "2026-12-19 14:56",
-"hb": 1,
-"tz": "金属卤化物钙钛矿：从材料设计到电化学能量转换与存储"
-},
-{
-"id": "10.1016_j.apenergy.2026.129611",
-"t": "Load-dependent coupling of lateral Pt allocation and operating conditions governs power–thermal trade-offs in PEM fuel cells",
-"j": "Applied Energy",
-"f": [
-"ec-fc"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.apenergy.2026.129611",
-"x": "2026-12-19 14:56",
-"tz": "负载依赖的Pt分配侧向分布与运行条件的耦合决定了PEM燃料电池的功率-热管理权衡"
-},
-{
-"id": "10.1016_j.apenergy.2026.129594",
-"t": "Cloud-edge collaborative diagnosis of battery internal short circuits using simulation-assisted semi-supervised broad learning",
-"j": "Applied Energy",
-"f": [
-"ec-other"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.apenergy.2026.129594",
-"x": "2026-12-19 14:56",
-"tz": "基于模拟辅助半监督广学习的电池内部短路云边协同诊断方法"
-},
-{
-"id": "10.1016_j.enconman.2026.122540",
-"t": "Optimal configuration design and assembly strategy for fast charged parallel-connected lithium-ion batteries based on integrated uncertainty and sensitivity analysis",
-"j": "Energy Conversion and Management",
-"f": [
-"ec-li"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.enconman.2026.122540",
-"x": "2026-12-19 14:56",
-"tz": "基于集成不确定性与灵敏度分析的并联连接锂离子电池最优配置设计与组装策略"
-},
-{
-"id": "10.1002_smll.77270",
-"t": "Electrochemical‐Kinetics‐Regulated CoNi‐LDH With H‐Vacancy Related Local Environments for Coupled H + and NH 4 + Storage",
-"j": "Small",
-"f": [
-"ec-other"
-],
-"d": "2026-12-18",
-"doi": "10.1002/smll.77270",
-"x": "2026-12-19 14:56",
-"hb": 1,
-"tz": "电化学动力学调控的CoNi-LDH及其与H空位相关局部环境在耦合H⁺和NH₄⁺存储中的应用"
-},
-{
-"id": "10.1002_inf2.70209",
-"t": "Challenge‐driven progress in scalable solution processing of perovskite for commercialization of perovskite/silicon tandem solar cells",
-"j": "InfoMat",
-"f": [
-"psc-tandem",
-"psc-module"
-],
-"d": "2026-12-18",
-"doi": "10.1002/inf2.70209",
-"x": "2026-12-19 14:56",
-"hb": 1,
-"tz": "面向挑战的可扩展溶液加工钙钛矿进展及其在钙钛矿/硅叠层太阳能电池商业化中的应用"
 }
 ]
 }

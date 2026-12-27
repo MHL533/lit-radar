@@ -1,6 +1,72 @@
 {
-"updated": "2026-12-27 07:24",
+"updated": "2026-12-27 10:48",
 "papers": [
+{
+"id": "10.1016_j.seppur.2026.141428",
+"t": "Core-Shell confinement-enhanced synergistic CuCo bimetallic activation of PMS for selective degradation of electron-deficient pollutants",
+"j": "Separation and Purification Technology",
+"f": [
+"aop-water"
+],
+"d": "2026-12-26",
+"doi": "10.1016/j.seppur.2026.141428",
+"x": "2026-12-27 10:17"
+},
+{
+"id": "10.1016_j.cej.2026.185838",
+"t": "Dual-crosslinked bio-based epoxy coating with robust interfacial adhesion and corrosion resistance",
+"j": "Chemical Engineering Journal",
+"f": [
+"ec-corr"
+],
+"d": "2026-12-26",
+"doi": "10.1016/j.cej.2026.185838",
+"x": "2026-12-27 10:17"
+},
+{
+"id": "10.1016_j.cej.2026.185725",
+"t": "Chitosan polymer-coated bimetallic 13× molecular sieve: A high-efficiency platform for synergistic removal of bioaerosols and volatile organic compounds from wastewater treatment plants",
+"j": "Chemical Engineering Journal",
+"f": [
+"aop-gas"
+],
+"d": "2026-12-26",
+"doi": "10.1016/j.cej.2026.185725",
+"x": "2026-12-27 10:17"
+},
+{
+"id": "10.1016_j.apcatb.2026.127971",
+"t": "Asymmetric Br–oxygen vacancy pairs reconcile C(sp3)-H activation and intermediate desorption in photocatalytic aromatic VOC mineralization",
+"j": "Applied Catalysis B: Environment and Energy",
+"f": [
+"aop-gas"
+],
+"d": "2026-12-26",
+"doi": "10.1016/j.apcatb.2026.127971",
+"x": "2026-12-27 10:17"
+},
+{
+"id": "10.1016_j.esci.2026.100695",
+"t": "A dynamic hydrogen-bonded and disulfide-enabled binder for self-healing lithium–sulfur batteries",
+"j": "eScience",
+"f": [
+"ec-lis"
+],
+"d": "2026-12-26",
+"doi": "10.1016/j.esci.2026.100695",
+"x": "2026-12-27 10:17"
+},
+{
+"id": "10.1016_j.snb.2026.141486",
+"t": "Rapid Electrochemical Detection of Hazardous Aurelia spp. via a TMSD–CHA Cascade Reaction Enabling the Safeguarding of Coastal Nuclear Power Plants",
+"j": "Sensors and Actuators B: Chemical",
+"f": [
+"ec-sensor"
+],
+"d": "2026-12-26",
+"doi": "10.1016/j.snb.2026.141486",
+"x": "2026-12-27 10:17"
+},
 {
 "id": "10.1016_j.est.2026.126467",
 "t": "Flexible and resilient microgrid scheduling with battery and electric vehicle energy storage and deferrable demand under renewable variability and grid outages",
@@ -26801,175 +26867,6 @@
 "doi": "10.1016/j.ijhydene.2026.159148",
 "x": "2026-12-20 15:04",
 "tz": "嵌入PDEs的柔性运行模型：考虑多物理场感知的碱性电解水系统集成岛屿电力-氢能系统"
-},
-{
-"id": "10.1016_j.seppur.2026.141389",
-"t": "CO2-regulated Fe3O4@MoS2/cellulose-gelatin aerogels for integrated adsorption and photo-Fenton-like degradation of organic pollutants",
-"j": "Separation and Purification Technology",
-"f": [
-"aop-water"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.seppur.2026.141389",
-"x": "2026-12-20 09:42",
-"tz": "CO2调控的Fe3O4@MoS2/纤维素-明胶气凝胶用于有机污染物的集成吸附与类光芬顿降解"
-},
-{
-"id": "10.1016_j.cej.2026.185536",
-"t": "Deciphering the impacts of carbamazepine on AnMBR performance and fouling behavior: From process perturbation to functional microbial responses",
-"j": "Chemical Engineering Journal",
-"f": [
-"mbr"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.cej.2026.185536",
-"x": "2026-12-20 09:42",
-"tz": "解析卡马西平对AnMBR性能及污垢行为的影响：从工艺扰动到微生物功能响应"
-},
-{
-"id": "10.1016_j.cej.2026.185577",
-"t": "Wearable sweat sensor arrays with local pH regulation and machine learning-driven pH compensation for in situ monitoring of renal biomarkers",
-"j": "Chemical Engineering Journal",
-"f": [
-"ec-sensor"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.cej.2026.185577",
-"x": "2026-12-20 09:42",
-"tz": "可穿戴汗液传感器阵列及其局部pH调节与机器学习驱动的pH补偿以实现原位监测肾生物标志物"
-},
-{
-"id": "10.1016_j.cej.2026.185491",
-"t": "Sulfonated holey graphene oxide enables multiscale regulation over transport, mechanics, and coordination at dynamic metal anode interfaces",
-"j": "Chemical Engineering Journal",
-"f": [
-"ec-other"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.cej.2026.185491",
-"x": "2026-12-20 09:42",
-"tz": "磺化多孔 graphene oxide 使金属负极界面的传输、力学及配位行为实现多尺度调控"
-},
-{
-"id": "10.1016_j.cej.2026.185628",
-"t": "Ligand-tuned cobalt molecular electrocatalysts for selective nitrate-to-ammonia recovery",
-"j": "Chemical Engineering Journal",
-"f": [
-"ec-other"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.cej.2026.185628",
-"x": "2026-12-20 09:42",
-"tz": "配体调谐的钴分子电催化剂用于选择性硝酸根到氨的回收"
-},
-{
-"id": "10.1016_j.cej.2026.185617",
-"t": "Ultrasound-enhanced peracetic acid activation on few-layer MoS2: Strain-responsive charge transfer and organic radical-singlet oxygen pathways",
-"j": "Chemical Engineering Journal",
-"f": [
-"aop-water"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.cej.2026.185617",
-"x": "2026-12-20 09:42",
-"tz": "超声增强过醋酸在少层MoS2上的活化：应变响应电荷转移及有机自由基-单线态氧途径"
-},
-{
-"id": "10.1016_j.cej.2026.185624",
-"t": "Sequential Ca and Mg recovery from nanofiltration brine: Membrane contactor-mediated selective Ca mineralization and downstream struvite precipitation",
-"j": "Chemical Engineering Journal",
-"f": [
-"pa-nf",
-"mem-process"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.cej.2026.185624",
-"x": "2026-12-20 09:42",
-"tz": "sequential Ca和Mg从纳滤浓缩液中回收：膜接触器介导的选择性Ca矿物化及下游磷酸铵镁沉淀"
-},
-{
-"id": "10.1016_j.envres.2026.126481",
-"t": "Vertical distribution, weathering characteristics, and pollution risks of microplastics in 2-m soil profiles across agricultural systems",
-"j": "Environmental Research",
-"f": [
-"mp"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.envres.2026.126481",
-"x": "2026-12-20 09:42",
-"tz": "农田系统2 cm土层中微塑料的垂直分布、风化特征及污染风险"
-},
-{
-"id": "10.1016_j.jcis.2026.142213",
-"t": "Sn incorporation routes governing low-temperature CO oxidation performance of manganese oxide octahedral molecular sieves catalysts for exhaust from underground diesel vehicles in coal mines",
-"j": "Journal of Colloid and Interface Science",
-"f": [
-"aop-gas"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.jcis.2026.142213",
-"x": "2026-12-20 09:42",
-"tz": "锡掺杂途径对锰氧化八面体分子筛催化剂低温一氧化碳氧化性能的影响——以煤矿地下柴油车辆尾气为对象"
-},
-{
-"id": "10.1016_j.ijhydene.2026.159236",
-"t": "Electronic-Structure Modulation of Reaction-Specific Active Sites in Fe-Ni-MnCo2O4 for Trifunctional Electrocatalysis",
-"j": "International Journal of Hydrogen Energy",
-"f": [
-"ec-other"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.ijhydene.2026.159236",
-"x": "2026-12-20 09:42",
-"tz": "电子结构调控的Fe-Ni-MnCo2O4三功能电催化剂活性位点"
-},
-{
-"id": "10.1002_smll.77134",
-"t": "Silver‐Modulated Copper Dynamics Under Pulsed Tandem Electrochemical CO 2 Reduction (Small 71/2026)",
-"j": "Small",
-"f": [
-"ec-other"
-],
-"d": "2026-12-19",
-"doi": "10.1002/smll.77134",
-"x": "2026-12-20 09:42",
-"tz": "脉冲串联电化学CO2还原中银调控的铜动态"
-},
-{
-"id": "10.1002_smll.77136",
-"t": "EMSI and Alloying Synergistically Enable Selective Electrooxidation of PET‐Derived Ethylene Glycol to Glycolic Acid on PtAu‐Ni(OH) 2 (Small 71/2026)",
-"j": "Small",
-"f": [
-"ec-other"
-],
-"d": "2026-12-19",
-"doi": "10.1002/smll.77136",
-"x": "2026-12-20 09:42",
-"tz": "EMSI和合金化协同促进PtAu-Ni(OH)2电催化选择性氧化对苯二甲酸衍生乙二醇生成甘酸"
-},
-{
-"id": "10.1016_j.bios.2026.119529",
-"t": "Portable temperature-compensated electrochemical sensing system based on bath ball-like SnS2/AuNPs/rGO for ultrasensitive real-time POCT of uric acid",
-"j": "Biosensors and Bioelectronics",
-"f": [
-"ec-sensor"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.bios.2026.119529",
-"x": "2026-12-20 09:42",
-"tz": "便携式温差补偿电化学传感系统：基于浴球状SnS2/AuNPs/rGO复合材料的超灵敏实时尿酸现场快速检测"
-},
-{
-"id": "10.1016_j.ces.2026.125935",
-"t": "Synthesis and inhibition performance of a bifunctional corrosion inhibitor for galvanic corrosion and removal rate equalization of Cu/Co in chemical mechanical polishing",
-"j": "Chemical Engineering Science",
-"f": [
-"ec-corr"
-],
-"d": "2026-12-19",
-"doi": "10.1016/j.ces.2026.125935",
-"x": "2026-12-20 09:42",
-"tz": "双功能防腐剂的合成及其对电化学机械抛光中Cu/Co的腐蚀抑制与去除速率均衡性能研究"
 }
 ]
 }

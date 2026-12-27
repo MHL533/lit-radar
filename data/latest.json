@@ -1,6 +1,121 @@
 {
-"updated": "2026-12-27 10:48",
+"updated": "2026-12-27 16:24",
 "papers": [
+{
+"id": "10.1021_acsami.6c13965",
+"t": "Sulfonated Styrene–Isobutylene–Styrene (S-SIBS)-Based Proton Exchange Membranes for Vanadium Redox Flow Batteries",
+"j": "ACS Applied Materials &amp; Interfaces",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-28",
+"doi": "10.1021/acsami.6c13965",
+"x": "2026-12-27 15:45",
+"hb": 1
+},
+{
+"id": "10.1016_j.est.2026.126492",
+"t": "Lithium zeolite-enabled bilayer architecture for high-performance free-standing sulfur electrodes",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-other"
+],
+"d": "2026-12-27",
+"doi": "10.1016/j.est.2026.126492",
+"x": "2026-12-27 15:45"
+},
+{
+"id": "10.1002_anie-26-24366",
+"t": "Whole‐Cell Sodium‐Inventory Management Enables Long‐Life Anode‐Free Sodium Metal Batteries Operating Over a Wide Temperature Range",
+"j": "Angewandte Chemie International Edition",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-26",
+"doi": "10.1002/anie-26-24366",
+"x": "2026-12-27 15:45",
+"hb": 1
+},
+{
+"id": "10.1002_anie.2561054",
+"t": "Synergistic Buried‐Interface Reinforcement and Crystallization Modulation Enabled by 4‐(Aminomethyl)benzenesulfonamide Acetate for Perovskite Solar Cells and Modules",
+"j": "Angewandte Chemie International Edition",
+"f": [
+"psc-int",
+"psc-module"
+],
+"d": "2026-12-26",
+"doi": "10.1002/anie.2561054",
+"x": "2026-12-27 15:45",
+"hb": 1
+},
+{
+"id": "10.1002_anie.4040281",
+"t": "Molecule Engineering Reinforced Buried Interfacial Contact for Fully Textured Monolithic Perovskite–Silicon Tandem Solar Cells",
+"j": "Angewandte Chemie International Edition",
+"f": [
+"psc-tandem",
+"psc-int"
+],
+"d": "2026-12-26",
+"doi": "10.1002/anie.4040281",
+"x": "2026-12-27 15:45",
+"hb": 1
+},
+{
+"id": "10.1002_anie.3143794",
+"t": "Near‐Ideal Elastic Polymer Electrolyte Enables Li 2 O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries",
+"j": "Angewandte Chemie International Edition",
+"f": [
+"ec-ss"
+],
+"d": "2026-12-26",
+"doi": "10.1002/anie.3143794",
+"x": "2026-12-27 15:45",
+"hb": 1
+},
+{
+"id": "10.1002_anie-26-24458",
+"t": "Molecular Configuration‐Guided Dual‐Interface Regulation for Ah‐Level Aqueous Zinc‐Ion Batteries",
+"j": "Angewandte Chemie International Edition",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-26",
+"doi": "10.1002/anie-26-24458",
+"x": "2026-12-27 15:45",
+"hb": 1
+},
+{
+"id": "10.1016_j.energy.2026.143703",
+"t": "Multi-objective thermodynamic optimization of a double chemical looping natural gas decarbonization system for coproducing H2 and NH3",
+"j": "Energy",
+"f": [
+"cl-other"
+],
+"d": "2026-12-26",
+"doi": "10.1016/j.energy.2026.143703",
+"x": "2026-12-27 15:45",
+"au": [
+"Kangxing Wang",
+"Fanjie Tang",
+"Yuan Zhou",
+"Jiangjiang Wang"
+],
+"a": [],
+"kw": [
+"natural gas decarbonization",
+"ammonia synthesis",
+"hydrogen production",
+"multi-objective optimization",
+"thermodynamic optimization",
+"chemical looping"
+],
+"tp": [
+"Chemical Looping and Thermochemical Processes",
+"Fuel Technology"
+]
+},
 {
 "id": "10.1016_j.seppur.2026.141428",
 "t": "Core-Shell confinement-enhanced synergistic CuCo bimetallic activation of PMS for selective degradation of electron-deficient pollutants",
@@ -26843,30 +26958,6 @@
 "doi": "10.1016/j.ijhydene.2026.159375",
 "x": "2026-12-20 17:02",
 "tz": "生物质化学链模型用于产氢及固碳：Aspen Plus模拟与机器学习代理模型"
-},
-{
-"id": "10.1016_j.est.2026.126408",
-"t": "Competing control of electronic percolation, surface area accessibility, and ionic transport in carbon black cement-based supercapacitors",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-sc"
-],
-"d": "2026-12-20",
-"doi": "10.1016/j.est.2026.126408",
-"x": "2026-12-20 15:04",
-"tz": "碳黑水泥基超级电容器中电子连通性、比表面积可及性和离子传输的竞争调控"
-},
-{
-"id": "10.1016_j.ijhydene.2026.159148",
-"t": "PDEs-embedded flexible operation model for island integrated electricity–hydrogen systems considering multiphysics-aware alkaline electrolysis",
-"j": "International Journal of Hydrogen Energy",
-"f": [
-"ec-water"
-],
-"d": "2026-12-20",
-"doi": "10.1016/j.ijhydene.2026.159148",
-"x": "2026-12-20 15:04",
-"tz": "嵌入PDEs的柔性运行模型：考虑多物理场感知的碱性电解水系统集成岛屿电力-氢能系统"
 }
 ]
 }

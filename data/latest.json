@@ -1,6 +1,18 @@
 {
-"updated": "2026-12-27 16:24",
+"updated": "2026-12-27 18:11",
 "papers": [
+{
+"id": "10.1021_acsenergylett.6c03001",
+"t": "Asymmetric Skeleton-Reinforced Porous Transport Layers: Bulk-to-Interface Engineering for Water Electrolysis",
+"j": "ACS Energy Letters",
+"f": [
+"ec-water"
+],
+"d": "2026-12-26",
+"doi": "10.1021/acsenergylett.6c03001",
+"x": "2026-12-27 17:52",
+"hb": 1
+},
 {
 "id": "10.1021_acsami.6c13965",
 "t": "Sulfonated Styrene–Isobutylene–Styrene (S-SIBS)-Based Proton Exchange Membranes for Vanadium Redox Flow Batteries",
@@ -26908,56 +26920,6 @@
 "x": "2026-12-20 21:46",
 "hb": 1,
 "tz": "青蛙和蛇体内重金属和微塑料的环境及性状相关性"
-},
-{
-"id": "10.1016_j.cej.2026.185526",
-"t": "Modulating the built-in electric field intensity of S-scheme heterojunction and deciphering its correlation with Photoelectrochemical activity for seawater splitting",
-"j": "Chemical Engineering Journal",
-"f": [
-"ec-water"
-],
-"d": "2026-12-20",
-"doi": "10.1016/j.cej.2026.185526",
-"x": "2026-12-20 17:02",
-"tz": "调节S方案异质结的内置电场强度及其与光电化学活性的关系用于海水裂解"
-},
-{
-"id": "10.1016_j.cej.2026.185629",
-"t": "Advancing oxidative carbonylation of alcohols via in situ water removal using Se-catalyzed LTA zeolite membrane reactors",
-"j": "Chemical Engineering Journal",
-"f": [
-"cat-mem",
-"2d-mem"
-],
-"d": "2026-12-20",
-"doi": "10.1016/j.cej.2026.185629",
-"x": "2026-12-20 17:02",
-"tz": "通过Se催化LTA沸石膜反应器原位去除水促进醇的氧化羰基化"
-},
-{
-"id": "10.1016_j.jeurceramsoc.2026.119162",
-"t": "Single-coat formation of the interlayer and top-layer of ceramic ultrafiltration membranes by evaporative stratification of a dual particle size SiO2 sol on porous supports",
-"j": "Journal of the European Ceramic Society",
-"f": [
-"ceramic",
-"uf-mf"
-],
-"d": "2026-12-20",
-"doi": "10.1016/j.jeurceramsoc.2026.119162",
-"x": "2026-12-20 17:02",
-"tz": "双粒径SiO2溶胶蒸发分层沉积于多孔支撑体上的陶瓷超滤膜中间层和顶层单层形成"
-},
-{
-"id": "10.1016_j.ijhydene.2026.159375",
-"t": "Biomass Chemical Looping Modelled for Hydrogen Production with Inherent Carbon Separation: Aspen Plus Simulation and Machine Learning Surrogate",
-"j": "International Journal of Hydrogen Energy",
-"f": [
-"cl-h2"
-],
-"d": "2026-12-20",
-"doi": "10.1016/j.ijhydene.2026.159375",
-"x": "2026-12-20 17:02",
-"tz": "生物质化学链模型用于产氢及固碳：Aspen Plus模拟与机器学习代理模型"
 }
 ]
 }

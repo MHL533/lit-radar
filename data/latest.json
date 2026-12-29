@@ -1,6 +1,485 @@
 {
-"updated": "2026-12-29 13:02",
+"updated": "2026-12-29 17:48",
 "papers": [
+{
+"id": "10.1021_acs.est.6c13146",
+"t": "Nitrogen Transformation and Regulation during Advanced Oxidation Processes for Nitrogenous Organic Compounds: From Molecular Structure to Nitrogen Fate",
+"j": "Environmental Science & Technology",
+"f": [
+"aop-water"
+],
+"d": "2026-12-29",
+"doi": "10.1021/acs.est.6c13146",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1016_j.est.2026.126475",
+"t": "Hierarchically structured Ce-doped NiO nanoflakes for high-performance supercapacitor electrodes",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-sc"
+],
+"d": "2026-12-29",
+"doi": "10.1016/j.est.2026.126475",
+"x": "2026-12-29 16:49"
+},
+{
+"id": "10.1016_j.est.2026.126594",
+"t": "In-situ polymerization of PEI on nitrogen-doped carbon for high-performance aluminum battery cathodes",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-other"
+],
+"d": "2026-12-29",
+"doi": "10.1016/j.est.2026.126594",
+"x": "2026-12-29 16:49"
+},
+{
+"id": "10.1021_acsami.6c22101",
+"t": "Gradient Core–Shell h-BN@mesoporous-SiO2@PVDC Filler for Waterborne Acrylic Coatings with Long-Term Corrosion Protection and Thermal Management",
+"j": "ACS Applied Materials &amp; Interfaces",
+"f": [
+"ec-corr"
+],
+"d": "2026-12-29",
+"doi": "10.1021/acsami.6c22101",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1021_acsami.6c22678",
+"t": "Interfacial Engineering of a CoFe Metal-Organic Framework via Room-Temperature Coordination Reconstruction for PMS Activation",
+"j": "ACS Applied Materials &amp; Interfaces",
+"f": [
+"mof",
+"aop-water"
+],
+"d": "2026-12-29",
+"doi": "10.1021/acsami.6c22678",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1016_j.fuel.2026.142887",
+"t": "Three-dimensional CFD modeling of an alkaline water electrolyzer cell: Fully coupled two-phase flow, dissolved-gas transport, and interphase mass and heat transfer",
+"j": "Fuel",
+"f": [
+"ec-water"
+],
+"d": "2026-12-29",
+"doi": "10.1016/j.fuel.2026.142887",
+"x": "2026-12-29 16:49"
+},
+{
+"id": "10.1016_j.ijdrr.2026.106653",
+"t": "How Much Do Exposure and Vulnerability Change Urban Flood Intervention Priorities? Evidence from Greater Abidjan, Côte d’Ivoire",
+"j": "International Journal of Disaster Risk Reduction",
+"f": [
+"flood"
+],
+"d": "2026-12-29",
+"doi": "10.1016/j.ijdrr.2026.106653",
+"x": "2026-12-29 16:49"
+},
+{
+"id": "10.1016_j.jenvman.2026.131745",
+"t": "Photocatalytic activation of persulfate by Fe-doped BiOCl for mixed organic pollutant degradation: the overlooked interaction between oxygen and persulfate",
+"j": "Journal of Environmental Management",
+"f": [
+"aop-water"
+],
+"d": "2026-12-29",
+"doi": "10.1016/j.jenvman.2026.131745",
+"x": "2026-12-29 16:49"
+},
+{
+"id": "10.1021_acsami.6c22442",
+"t": "Al2O3 Interlayer Promotes Hole Transfer in Nitrogen-Doped Carbon Quantum Dots-Assisted Hematite Photoanode towards Enhanced Photoelectrochemical Water Oxidation",
+"j": "ACS Applied Materials &amp; Interfaces",
+"f": [
+"ec-water"
+],
+"d": "2026-12-29",
+"doi": "10.1021/acsami.6c22442",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1016_j.desal.2026.121185",
+"t": "Techno-economic optimization of two-zone electrodialysis for brackish-water desalination",
+"j": "Desalination",
+"f": [
+"iem-ed",
+"mem-process"
+],
+"d": "2026-12-29",
+"doi": "10.1016/j.desal.2026.121185",
+"x": "2026-12-29 16:49"
+},
+{
+"id": "10.1016_j.jece.2026.126398",
+"t": "UV aging alters 17β-estradiol and benzophenone-3 adsorption by biodegradable microplastics: Polymer- and contaminant-dependent responses",
+"j": "Journal of Environmental Chemical Engineering",
+"f": [
+"mp"
+],
+"d": "2026-12-29",
+"doi": "10.1016/j.jece.2026.126398",
+"x": "2026-12-29 16:49"
+},
+{
+"id": "10.1021_acsami.6c18321",
+"t": "Toward Affordable Real-World Energy Storage: All-Weather, High-Voltage Flexible Sodium-Ion Supercapacitors Enabled by a Synergistic Electrode-Electrolyte Design",
+"j": "ACS Applied Materials &amp; Interfaces",
+"f": [
+"ec-sc"
+],
+"d": "2026-12-29",
+"doi": "10.1021/acsami.6c18321",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1016_j.jhazmat.2026.144659",
+"t": "Scale-dependent performance of in-situ deposited MnOx in single-chamber microbial electrolysis cells for efficient inorganic nitrogen conversion from actual mine-tailing wastewater",
+"j": "Journal of Hazardous Materials",
+"f": [
+"ec-water",
+"ec-env"
+],
+"d": "2026-12-29",
+"doi": "10.1016/j.jhazmat.2026.144659",
+"x": "2026-12-29 16:49"
+},
+{
+"id": "10.1016_j.colsurfa.2026.142682",
+"t": "Optimization of hydrogen evolution performance of stainless steel mesh cathode in microbial electrolysis cell and its effect on phosphorus recovery",
+"j": "Colloids and Surfaces A: Physicochemical and Engineering Aspects",
+"f": [
+"ec-water",
+"ec-env"
+],
+"d": "2026-12-29",
+"doi": "10.1016/j.colsurfa.2026.142682",
+"x": "2026-12-29 16:49"
+},
+{
+"id": "10.1021_acscatal.6c07602",
+"t": "Size-Dependent Nitrate Electroreduction Reveals Active Sites on Ru Nanocatalysts",
+"j": "ACS Catalysis",
+"f": [
+"ec-n"
+],
+"d": "2026-12-29",
+"doi": "10.1021/acscatal.6c07602",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1016_j.desal.2026.121218",
+"t": "The synergistic removal effects and mechanism from real coal-gasification gray water by coupling pulse electrocoagulation/Fenton-like with chemical precipitation",
+"j": "Desalination",
+"f": [
+"aop-water",
+"ec-env"
+],
+"d": "2026-12-29",
+"doi": "10.1016/j.desal.2026.121218",
+"x": "2026-12-29 16:49"
+},
+{
+"id": "10.1016_j.bios.2026.119551",
+"t": "Dual-functional nanoconfinement-enabled synergistically amplified electrochemiluminescence in a metal-organic framework for sensitive immunoassay",
+"j": "Biosensors and Bioelectronics",
+"f": [
+"ec-sensor"
+],
+"d": "2026-12-29",
+"doi": "10.1016/j.bios.2026.119551",
+"x": "2026-12-29 16:49"
+},
+{
+"id": "10.1016_j.seppur.2026.141513",
+"t": "Alkaline microenvironment-mediated in situ electrodeposition of CoAl-LDH on carbon membrane for enhanced sulfamethoxazole removal from water via peroxymonosulfate activation",
+"j": "Separation and Purification Technology",
+"f": [
+"cat-mem",
+"aop-water",
+"ec-corr"
+],
+"d": "2026-12-29",
+"doi": "10.1016/j.seppur.2026.141513",
+"x": "2026-12-29 16:49"
+},
+{
+"id": "10.1002_adfm.80536",
+"t": "Interfacial Interaction‐Enabled Dual‐Recognition Molecularly Imprinted Nano‐Bio Interfaces for Dual‐Axis Phenotypic Profiling of Circulating Tumor Cells",
+"j": "Advanced Functional Materials",
+"f": [
+"mip-other"
+],
+"d": "2026-12-29",
+"doi": "10.1002/adfm.80536",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1002_aenm.72024",
+"t": "Novel Salt/Polymer Composite Mg‐Ion Solid‐State Electrolyte for Safe, Low‐Cost, and Long‐Cycle‐Life Magnesium–Liquid Sulfur Batteries",
+"j": "Advanced Energy Materials",
+"f": [
+"ec-ss"
+],
+"d": "2026-12-28",
+"doi": "10.1002/aenm.72024",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1002_aenm.72020",
+"t": "Self‐Assembled Molecules with O/N Dual‐Site Passivation Toward Efficient and Stable Perovskite/Silicon Tandem Solar Cells",
+"j": "Advanced Energy Materials",
+"f": [
+"psc-tandem",
+"psc-stab",
+"psc-int"
+],
+"d": "2026-12-28",
+"doi": "10.1002/aenm.72020",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1002_aenm.72012",
+"t": "Oxygen‐Vacancy‐Mediated Regulation of Lattice Hydroxyls−Iodine Species Interactions for Highly Reversible Four‐Electron Aqueous Zinc−Iodine Batteries",
+"j": "Advanced Energy Materials",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-28",
+"doi": "10.1002/aenm.72012",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1002_aenm.72025",
+"t": "Co‐Regulating Solvation Chemistry and Anion Reactivity in Ether‐based Electrolytes Toward Durable High‐Voltage Li Metal Batteries",
+"j": "Advanced Energy Materials",
+"f": [
+"ec-li"
+],
+"d": "2026-12-28",
+"doi": "10.1002/aenm.72025",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1002_aenm.72016",
+"t": "Hydrogel Electrolytes for Regulating Coupled Ion Transport and Interfacial Reactions in Aqueous Zn‐I 2 Batteries",
+"j": "Advanced Energy Materials",
+"f": [
+"ec-ss"
+],
+"d": "2026-12-28",
+"doi": "10.1002/aenm.72016",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1002_aenm.72028",
+"t": "Dendrite‐Free Lithium Deposition Enabled by Intelligent Gel Interphase",
+"j": "Advanced Energy Materials",
+"f": [
+"ec-li"
+],
+"d": "2026-12-28",
+"doi": "10.1002/aenm.72028",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1002_aenm.72009",
+"t": "Functional Pectin‐Mediated Dynamic Interfacial Regulation for Stable Li‐Rich Cathodes",
+"j": "Advanced Energy Materials",
+"f": [
+"ec-li"
+],
+"d": "2026-12-28",
+"doi": "10.1002/aenm.72009",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1002_aenm.72013",
+"t": "Thermodynamic Impurity Regulation Enables High‐Fidelity Regeneration of Layered Cathodes",
+"j": "Advanced Energy Materials",
+"f": [
+"ec-other"
+],
+"d": "2026-12-28",
+"doi": "10.1002/aenm.72013",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1002_aenm.72014",
+"t": "An Ultrathin Self‐Assembled Silver Interlayer for Inorganic‐Rich Interphase in Anode‐Free Lithium Metal Batteries",
+"j": "Advanced Energy Materials",
+"f": [
+"ec-li"
+],
+"d": "2026-12-28",
+"doi": "10.1002/aenm.72014",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1002_aenm.72036",
+"t": "Electrochemically Programmed Retention of Alloy‐Derived Li‐Rich Phases Suppresses Crack‐Mediated Transport Failure in All‐Solid‐State Silicon Anodes",
+"j": "Advanced Energy Materials",
+"f": [
+"ec-li",
+"ec-ss"
+],
+"d": "2026-12-28",
+"doi": "10.1002/aenm.72036",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1021_acsenergylett.6c02889",
+"t": "Kinetic-Mismatch-Driven Sodium Plating in Commercial Sodium-Ion Batteries: Operando Probing and Mitigation Strategies",
+"j": "ACS Energy Letters",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-28",
+"doi": "10.1021/acsenergylett.6c02889",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.80432",
+"t": "Solvation‐Tailored Ether‐Based Electrolyte for Low‐Temperature and High‐Voltage Lithium Metal Batteries",
+"j": "Advanced Functional Materials",
+"f": [
+"ec-li"
+],
+"d": "2026-12-28",
+"doi": "10.1002/adfm.80432",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.80385",
+"t": "Porous Diamond Frameworks: Recent Advances in Synthesis, Properties, and Thermal and Electrochemical Applications",
+"j": "Advanced Functional Materials",
+"f": [
+"ec-other"
+],
+"d": "2026-12-28",
+"doi": "10.1002/adfm.80385",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.80417",
+"t": "Ligand Geometry‐Driven Electric Double Layer Switching for Capacitive–Faradaic Current Partitioning",
+"j": "Advanced Functional Materials",
+"f": [
+"ec-other"
+],
+"d": "2026-12-28",
+"doi": "10.1002/adfm.80417",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.80502",
+"t": "Energy‐Band Engineered Quasi‐High‐Entropy SEI for Durable Anode‐Free Lithium Metal Batteries",
+"j": "Advanced Functional Materials",
+"f": [
+"ec-li"
+],
+"d": "2026-12-28",
+"doi": "10.1002/adfm.80502",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.80478",
+"t": "Asymmetrically Engineered Nonprecious Single‐Atom Catalysts to Improve Oxygen Reduction Reaction",
+"j": "Advanced Functional Materials",
+"f": [
+"ec-fc"
+],
+"d": "2026-12-28",
+"doi": "10.1002/adfm.80478",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.80458",
+"t": "Engineering Edge‐Sulfur and Hierarchical Nanochannels for Spatially Confined Fenton Oxidation Toward Sustainable Water Decontamination",
+"j": "Advanced Functional Materials",
+"f": [
+"aop-water"
+],
+"d": "2026-12-28",
+"doi": "10.1002/adfm.80458",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.80560",
+"t": "3D Periodic Cathode Scaffolds Enable Durable Aqueous Ni‐Zn Micro‐Batteries",
+"j": "Advanced Functional Materials",
+"f": [
+"ec-other"
+],
+"d": "2026-12-28",
+"doi": "10.1002/adfm.80560",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.80498",
+"t": "Molecular‐Diversity‐Enabled Hierarchical Electrolyte Engineering for Low‐Temperature Aqueous Zinc‐Ion Batteries",
+"j": "Advanced Functional Materials",
+"f": [
+"ec-beyond"
+],
+"d": "2026-12-28",
+"doi": "10.1002/adfm.80498",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.80426",
+"t": "Recent Development and Prospects of Polyarylpiperidinium Anion Exchange Membranes in Hydrogen Energy Applications",
+"j": "Advanced Functional Materials",
+"f": [
+"iem-ed"
+],
+"d": "2026-12-28",
+"doi": "10.1002/adfm.80426",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
+{
+"id": "10.1002_adfm.80486",
+"t": "A Self‐Healing Semi‐Solid Electrolyte With Dynamic Polymer‐Solvation Coupling for Long‐Cycle‐Life Silicon/Graphite Anodes",
+"j": "Advanced Functional Materials",
+"f": [
+"ec-li",
+"ec-ss"
+],
+"d": "2026-12-28",
+"doi": "10.1002/adfm.80486",
+"x": "2026-12-29 16:49",
+"hb": 1
+},
 {
 "id": "10.1016_j.seppur.2026.141494",
 "t": "Electrodialysis for salt purification from high-salinity organic wastewater: Molecular fractionation of dissolved organic matter by size and charge",
@@ -26036,148 +26515,6 @@
 "Renewable Energy, Sustainability and the Environment"
 ],
 "tz": "界面电子耦合工程在抗磷酸酸中毒Pt基氧还原反应催化剂中的应用及其在高温质子交换膜燃料电池中的性能"
-},
-{
-"id": "10.1016_j.marpolbul.2026.120751",
-"t": "Hidden plastic burden in the Black Sea: Characterization and biodegradability assessment of microplastics in Oncorhynchus mykiss (rainbow trout, Turkish salmon) and Dicentrarchus labrax (European seabass)",
-"j": "Marine Pollution Bulletin",
-"f": [
-"mp"
-],
-"d": "2026-12-22",
-"doi": "10.1016/j.marpolbul.2026.120751",
-"x": "2026-12-22 15:56",
-"tz": "黑海中隐藏的塑料负担： Oncorhynchus mykiss 和 Dicentrarchus labrax 中微塑料的特性与生物降解性评估"
-},
-{
-"id": "10.1016_j.est.2026.126313",
-"t": "Adaptive data-physics fusion framework for robust lithium-ion battery state of charge estimation across wide temperature ranges and dynamic load profiles",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-li"
-],
-"d": "2026-12-22",
-"doi": "10.1016/j.est.2026.126313",
-"x": "2026-12-22 15:56",
-"tz": "适应性数据-物理融合框架在宽温区和动态负载条件下实现鲁棒的锂离子电池荷电状态估计"
-},
-{
-"id": "10.1021_jacs.6c21147",
-"t": "Ligand-Induced Electronic Regulation of Cobalt(II) Phthalocyanine Enables Selective Hydroxylamine Electrosynthesis from Flue Gas",
-"j": "Journal of the American Chemical Society",
-"f": [
-"ec-synth"
-],
-"d": "2026-12-22",
-"doi": "10.1021/jacs.6c21147",
-"x": "2026-12-22 15:56",
-"hb": 1,
-"tz": "配体诱导的电子调控使钴(II)酞菁实现烟气选择性羟胺电合成"
-},
-{
-"id": "10.1021_jacs.6c22322",
-"t": "Elucidating Moist Air-Induced Degradation of Sodium Iron Sulfate Cathode for Sodium-Ion Batteries",
-"j": "Journal of the American Chemical Society",
-"f": [
-"ec-beyond"
-],
-"d": "2026-12-22",
-"doi": "10.1021/jacs.6c22322",
-"x": "2026-12-22 15:56",
-"hb": 1,
-"tz": "阐明湿空气诱导的硫酸钠铁阴极在钠离子电池中的降解机理"
-},
-{
-"id": "10.1021_jacs.6c17796",
-"t": "Engineering Reaction-Derived Cathode Interphases for Thermally Resilient Sodium–Sulfur Batteries",
-"j": "Journal of the American Chemical Society",
-"f": [
-"ec-lis"
-],
-"d": "2026-12-22",
-"doi": "10.1021/jacs.6c17796",
-"x": "2026-12-22 15:56",
-"hb": 1,
-"tz": "工程反应衍生的正极界面以实现热稳定钠-硫电池"
-},
-{
-"id": "10.1039_d6ta09350g",
-"t": "Intramolecular D/A Heterojunctions Enable Efficient Exciton Dissociation of Intramolecular Charge-Transfer States for Near-Infrared Hydrogen Evolution at 805 nm",
-"j": "Journal of Materials Chemistry A",
-"f": [
-"ec-water"
-],
-"d": "2026-12-22",
-"doi": "10.1039/d6ta09350g",
-"x": "2026-12-22 15:56",
-"hb": 1,
-"tz": "分子内D/A异质结促进近红外区805 nm处高效电荷转移态激子解离"
-},
-{
-"id": "10.1039_d6ta07420k",
-"t": "Nature-Derived Materials-Based Nanofluidic Membranes in Advancing Sustainable Blue Energy Technologies: State-of-the-Art, Computational Insights, and Opportunities.",
-"j": "Journal of Materials Chemistry A",
-"f": [
-"osmotic-energy",
-"mem-model"
-],
-"d": "2026-12-22",
-"doi": "10.1039/d6ta07420k",
-"x": "2026-12-22 15:56",
-"hb": 1,
-"tz": "自然界衍生材料为基础的纳米流控膜在可持续蓝色能源技术中的进展：现状、计算洞察与机遇"
-},
-{
-"id": "10.1039_d6ta08910k",
-"t": "Understanding the effects of moisture-exposed precursors on the electrochemical performance of argyrodite Li 6 PS 5 Cl solid electrolytes for all-solid-state lithium batteries",
-"j": "Journal of Materials Chemistry A",
-"f": [
-"ec-li",
-"ec-ss"
-],
-"d": "2026-12-22",
-"doi": "10.1039/d6ta08910k",
-"x": "2026-12-22 15:56",
-"hb": 1,
-"tz": "Moisture-Exposed Precursors对钙钛矿Li6PS5Cl固态电解质电化学性能的影响研究"
-},
-{
-"id": "10.1016_j.apenergy.2026.129537",
-"t": "Degradation-aware model predictive control of second-life batteries for PV-integrated buildings under day-ahead pricing",
-"j": "Applied Energy",
-"f": [
-"ec-other"
-],
-"d": "2026-12-22",
-"doi": "10.1016/j.apenergy.2026.129537",
-"x": "2026-12-22 15:56",
-"tz": "考虑退化的模型预测控制在日前定价下集成光伏建筑的废旧电池管理"
-},
-{
-"id": "10.1039_d6gc04327e",
-"t": "Polyethylene Terephthalate Upcycling Through Electrochemical and Photoelectrochemical Systems for Sustainable Chemical Production",
-"j": "Green Chemistry",
-"f": [
-"ec-other"
-],
-"d": "2026-12-22",
-"doi": "10.1039/d6gc04327e",
-"x": "2026-12-22 15:56",
-"hb": 1,
-"tz": "通过电化学和光电化学系统实现聚对苯二甲酸乙二酯的循环利用以促进可持续化学生产"
-},
-{
-"id": "10.1002_cjoc.70834",
-"t": "D‐A Type Cathode Interlayer Material Enables High‐Voltage and High‐Efficiency Organic Photovoltaics through Multiple Interactions",
-"j": "Chinese Journal of Chemistry",
-"f": [
-"ec-other"
-],
-"d": "2026-12-21",
-"doi": "10.1002/cjoc.70834",
-"x": "2026-12-22 15:56",
-"hb": 1,
-"tz": "D-A型正极中间层材料通过多重相互作用实现高电压和高效率有机光伏器件"
 }
 ]
 }

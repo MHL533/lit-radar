@@ -1,6 +1,79 @@
 {
-"updated": "2026-12-31 11:51",
+"updated": "2026-12-31 17:06",
 "papers": [
+{
+"id": "10.1016_j.est.2026.126624",
+"t": "Coupled electrochemical and mechanical regulation by TiO2 enables durable polyaniline cathodes for quasi-solid zinc-ion batteries",
+"j": "Journal of Energy Storage",
+"f": [
+"ec-ss",
+"ec-beyond"
+],
+"d": "2026-12-31",
+"doi": "10.1016/j.est.2026.126624",
+"x": "2026-12-31 16:34"
+},
+{
+"id": "10.1021_acsami.6c21064",
+"t": "Rethinking Membrane Wetting: Surfactant-Driven Wettability Switch for Diverse Emulsion Separation",
+"j": "ACS Applied Materials &amp; Interfaces",
+"f": [
+"oil-water",
+"fouling"
+],
+"d": "2026-12-31",
+"doi": "10.1021/acsami.6c21064",
+"x": "2026-12-31 16:34",
+"hb": 1
+},
+{
+"id": "10.1039_d6ta10684f",
+"t": "Quantifying Electrochemical Reconstruction Kinetics in Transition-Metal Oxygen Evolution Electrocatalysts",
+"j": "Journal of Materials Chemistry A",
+"f": [
+"ec-water"
+],
+"d": "2026-12-31",
+"doi": "10.1039/d6ta10684f",
+"x": "2026-12-31 16:34",
+"hb": 1
+},
+{
+"id": "10.1016_j.wasman.2026.116090",
+"t": "Understanding the feedstock paradox: tracing microplastics in diverse composts and their potential transfer to agroecosystems",
+"j": "Waste Management",
+"f": [
+"mp"
+],
+"d": "2026-12-31",
+"doi": "10.1016/j.wasman.2026.116090",
+"x": "2026-12-31 16:34"
+},
+{
+"id": "10.1002_adma.76333",
+"t": "Electronic‐Structure Learning Enables Complementary Dual‐Site Catalysis for CO 2 ‐to‐Ethanol Electroreduction",
+"j": "Advanced Materials",
+"f": [
+"ec-other"
+],
+"d": "2026-12-30",
+"doi": "10.1002/adma.76333",
+"x": "2026-12-31 16:34",
+"hb": 1
+},
+{
+"id": "10.1002_adma.76343",
+"t": "Electrically Driven Ionic Redistribution Stabilizes Perovskite/Silicon Tandems",
+"j": "Advanced Materials",
+"f": [
+"psc-tandem",
+"psc-stab"
+],
+"d": "2026-12-30",
+"doi": "10.1002/adma.76343",
+"x": "2026-12-31 16:34",
+"hb": 1
+},
 {
 "id": "10.1016_j.cej.2026.185956",
 "t": "Surface-confined Ni/Fe catalytic ceramic membranes for enhanced NaClO chemical cleaning",
@@ -26183,245 +26256,6 @@
 "x": "2026-12-24 17:58",
 "hb": 1,
 "tz": "卤功能化COF基凝胶聚合物电解质用于准固态锂金属电池"
-},
-{
-"id": "10.1021_acs.est.6c15315",
-"t": "Tailoring Polyamide Nanofiltration Membranes for Selective Ion Separation and Endocrine-Disrupting Compounds Removal: Mechanistic Insights into Distinct Transport Behaviors",
-"j": "Environmental Science & Technology",
-"f": [
-"pa-nf"
-],
-"d": "2026-12-24",
-"doi": "10.1021/acs.est.6c15315",
-"x": "2026-12-24 15:51",
-"hb": 1,
-"tz": "tailor 调整"
-},
-{
-"id": "10.1016_j.est.2026.126401",
-"t": "Activation-driven capacity enhancement in dual redox-active disulfide polymers for lithium-organic batteries",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-other"
-],
-"d": "2026-12-24",
-"doi": "10.1016/j.est.2026.126401",
-"x": "2026-12-24 15:51",
-"tz": "激活驱动的双红氧化硫聚合物在锂有机电池中的容量提升"
-},
-{
-"id": "10.1016_j.est.2026.126536",
-"t": "Bio-inspired tortoise-shell channel for liquid cooling of high-rate lithium-ion batteries: Design and numerical analysis",
-"j": "Journal of Energy Storage",
-"f": [
-"ec-li"
-],
-"d": "2026-12-24",
-"doi": "10.1016/j.est.2026.126536",
-"x": "2026-12-24 15:51",
-"tz": "受启发的龟壳通道设计用于高功率锂离子电池的液体冷却：数值分析"
-},
-{
-"id": "10.1016_j.ijhydene.2026.159410",
-"t": "Synergistic Morphological and Electronic Engineering of Hydrangea-Like CoS2/MoS2 Heterostructures with Sulfur Vacancies for High-Efficiency Overall Water Splitting",
-"j": "International Journal of Hydrogen Energy",
-"f": [
-"ec-water"
-],
-"d": "2026-12-24",
-"doi": "10.1016/j.ijhydene.2026.159410",
-"x": "2026-12-24 15:51",
-"tz": "hydrangea-like CoS2/MoS2 异质结构中硫空位的协同形貌与电子工程及其在高效整体水裂解中的应用"
-},
-{
-"id": "10.1016_j.ijhydene.2026.159416",
-"t": "Investigating the Influence of Minor Si Alloying on Cr Evaporation and Area Specific Resistance in Fe–Cr Alloys for SOFC Applications",
-"j": "International Journal of Hydrogen Energy",
-"f": [
-"ec-fc"
-],
-"d": "2026-12-24",
-"doi": "10.1016/j.ijhydene.2026.159416",
-"x": "2026-12-24 15:51",
-"tz": "研究微量Si合金化对Fe–Cr合金中Cr蒸发及面积特定电阻的影响及其在SOFC应用中的作用"
-},
-{
-"id": "10.1039_d6ta08620a",
-"t": "Directing Z-Scheme Hole Extraction to Suppress CdS Photocorrosion, Achieving Durable Photocatalytic Hydrogen Evolution with Enhanced Activity",
-"j": "Journal of Materials Chemistry A",
-"f": [
-"ec-corr"
-],
-"d": "2026-12-24",
-"doi": "10.1039/d6ta08620a",
-"x": "2026-12-24 15:51",
-"hb": 1,
-"tz": "引导Z型方案空穴提取以抑制CdS光腐蚀，实现具有增强活性的持久光催化产氢"
-},
-{
-"id": "10.1021_acsnano.6c18381",
-"t": "Spatiotemporal Integration of Transmembrane Translocation and Intracellular Processing Drives Dynamic Behaviors in Programmable Artificial Cells",
-"j": "ACS Nano",
-"f": [
-"mem-process"
-],
-"d": "2026-12-24",
-"doi": "10.1021/acsnano.6c18381",
-"x": "2026-12-24 15:51",
-"hb": 1,
-"tz": "时空整合的跨膜转运与细胞内处理驱动可编程人工细胞的动力学行为"
-},
-{
-"id": "10.1016_j.enconman.2026.122554",
-"t": "Performance assessment of concentrated solar heat and power (CSHP) plant, solar PV-driven water electrolysis, and hydrogen storage to support continuous pyrolysis oil-based sustainable aviation fuel (SAF) production",
-"j": "Energy Conversion and Management",
-"f": [
-"ec-water"
-],
-"d": "2026-12-24",
-"doi": "10.1016/j.enconman.2026.122554",
-"x": "2026-12-24 15:51",
-"tz": "集中太阳能热与电力（CSHP）系统的性能评估及其驱动的水电解制氢与氢储能支持连续热解油基可持续航空燃料（SAF）生产"
-},
-{
-"id": "10.1016_j.compositesa.2026.110566",
-"t": "Polypyrrole derived nitrogen-doped graphene quantum dots/polypyrrole composites for high energy density supercapacitor applications",
-"j": "Composites Part A: Applied Science and Manufacturing",
-"f": [
-"ec-sc"
-],
-"d": "2026-12-24",
-"doi": "10.1016/j.compositesa.2026.110566",
-"x": "2026-12-24 15:51",
-"tz": "聚吡咯衍生氮掺杂石墨量子点/聚吡咯复合材料在高能量密度超级电容器中的应用"
-},
-{
-"id": "10.1016_j.corsci.2026.114515",
-"t": "Corrosion evolution and antifouling behavior of porous Cu derived from dealloyed Cu-Fe laser cladding layers during static artificial seawater immersion",
-"j": "Corrosion Science",
-"f": [
-"ec-corr"
-],
-"d": "2026-12-24",
-"doi": "10.1016/j.corsci.2026.114515",
-"x": "2026-12-24 15:51",
-"tz": "多孔铜腐蚀演变及其在静态人工海水中浸没过程中的防污行为"
-},
-{
-"id": "10.1039_d6ta08970d",
-"t": "Monodisperse MnOx nanoreactors with controlled morphology for superior capacitive deionization",
-"j": "Journal of Materials Chemistry A",
-"f": [
-"ec-env"
-],
-"d": "2026-12-24",
-"doi": "10.1039/d6ta08970d",
-"x": "2026-12-24 15:51",
-"hb": 1,
-"tz": "可控形貌的单分散MnOx纳米反应器用于高性能电容去离子"
-},
-{
-"id": "10.1016_j.colsurfa.2026.142656",
-"t": "Layer-by-layer Assembly of Conductive Network/Photosystem II Protein for Efficient Bio-photoelectrochemical Systems",
-"j": "Colloids and Surfaces A: Physicochemical and Engineering Aspects",
-"f": [
-"ec-other"
-],
-"d": "2026-12-24",
-"doi": "10.1016/j.colsurfa.2026.142656",
-"x": "2026-12-24 15:51",
-"tz": "导电网络/光系统II蛋白逐层组装高效生物光电系统"
-},
-{
-"id": "10.1016_j.jallcom.2026.193257",
-"t": "Dynamic reconstruction of Fe/S co-regulated nickel molybdate toward lattice oxygen mediated oxygen evolution electrocatalysis",
-"j": "Journal of Alloys and Compounds",
-"f": [
-"ec-water"
-],
-"d": "2026-12-24",
-"doi": "10.1016/j.jallcom.2026.193257",
-"x": "2026-12-24 15:51",
-"tz": "动态重构Fe/S共调控镍钼酸盐 toward 晶格氧介导的析氧电催化"
-},
-{
-"id": "10.1002_anie-26-23378",
-"t": "Backbone Sequence Regularity in Conjugated Terpolymers Governs Electrochemical Transistor Performance and Synaptic Plasticity",
-"j": "Angewandte Chemie International Edition",
-"f": [
-"ec-other"
-],
-"d": "2026-12-23",
-"doi": "10.1002/anie-26-23378",
-"x": "2026-12-24 15:51",
-"hb": 1,
-"tz": "共轭三元共聚物主链序列规律性 governs 电化学晶体管性能和突触可塑性"
-},
-{
-"id": "10.1002_anie.6833307",
-"t": "Supramolecular Anion Recognition Coupled With Solvation Topology Enables Self‐Healing Sulfide‐Based Solid‐State Lithium Metal Batteries",
-"j": "Angewandte Chemie International Edition",
-"f": [
-"ec-li",
-"ec-ss"
-],
-"d": "2026-12-23",
-"doi": "10.1002/anie.6833307",
-"x": "2026-12-24 15:51",
-"hb": 1,
-"tz": "超分子阴离子识别结合溶剂化拓扑结构实现自愈型硫基固态锂金属电池"
-},
-{
-"id": "10.1002_anie.1091528",
-"t": "Bioinspired Metal–Nonmetal Dual‐Site Catalyst Drives Ultrahigh‐Sensitive Electrochemical Detection of Uric Acid",
-"j": "Angewandte Chemie International Edition",
-"f": [
-"ec-sensor"
-],
-"d": "2026-12-23",
-"doi": "10.1002/anie.1091528",
-"x": "2026-12-24 15:51",
-"hb": 1,
-"tz": "生物启发的金属-非金属双位点催化剂驱动尿酸超高度灵敏电化学检测"
-},
-{
-"id": "10.1002_anie-26-24010",
-"t": "Atomically Dispersed Ruthenium Sites Regulate Metal–Sulfur Interactions for Boosted Sulfion Electrooxidation",
-"j": "Angewandte Chemie International Edition",
-"f": [
-"ec-other"
-],
-"d": "2026-12-23",
-"doi": "10.1002/anie-26-24010",
-"x": "2026-12-24 15:51",
-"hb": 1,
-"tz": "原子分散的钌位点调控金属-硫相互作用以增强硫离子电氧化"
-},
-{
-"id": "10.1002_anie.7484503",
-"t": "Dynamic Regulation of Nickel Electrocatalysts via Atomic Phosphorus Bond Switching for Hydrogen Oxidation Reaction",
-"j": "Angewandte Chemie International Edition",
-"f": [
-"ec-fc"
-],
-"d": "2026-12-23",
-"doi": "10.1002/anie.7484503",
-"x": "2026-12-24 15:51",
-"hb": 1,
-"tz": "通过原子磷键切换动态调节镍电催化剂用于析氢反应"
-},
-{
-"id": "10.1021_acscatal.6c07617",
-"t": "Dynamic Fe–O Coordination and the Stability of Ru Single Atoms on Facet-Engineered Fe2O3 during Soot Oxidation",
-"j": "ACS Catalysis",
-"f": [
-"aop-gas"
-],
-"d": "2026-12-23",
-"doi": "10.1021/acscatal.6c07617",
-"x": "2026-12-24 15:51",
-"hb": 1,
-"tz": "动态Fe–O配位及facet工程化Fe2O3上单原子Ru的稳定性在炭黑氧化过程中的表现"
 }
 ]
 }

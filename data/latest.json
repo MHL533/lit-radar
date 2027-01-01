@@ -1,6 +1,30 @@
 {
-"updated": "2027-01-02 02:10",
+"updated": "2027-01-02 05:10",
 "papers": [
+{
+"id": "10.1021_acs.analchem.6c06159",
+"t": "Machine Learning-Enabled Rapid Determination of Ion-Annihilation Rate Constants from Electrochemiluminescence Transients",
+"j": "Analytical Chemistry",
+"f": [
+"ec-sensor"
+],
+"d": "2027-01-01",
+"doi": "10.1021/acs.analchem.6c06159",
+"x": "2027-01-02 04:59",
+"hb": 1
+},
+{
+"id": "10.1021_acs.analchem.6c07615",
+"t": "Aptamer-Regulated Complementary DNA Strand Release Drives CHA−CRISPR/Cas12a Cascade Amplification for ECL/FL Dual-Mode Detection of Respiratory Syncytial Virus with Ir(III)-Integrated Magnetic Luminescent Microspheres",
+"j": "Analytical Chemistry",
+"f": [
+"ec-sensor"
+],
+"d": "2027-01-01",
+"doi": "10.1021/acs.analchem.6c07615",
+"x": "2027-01-02 04:59",
+"hb": 1
+},
 {
 "id": "10.1021_acs.inorgchem.6c04654",
 "t": "Surface-Growing AgCl Layer on Cobalt Phosphide Nanoarray Enables Durable Alkaline Seawater Electrolysis",
@@ -25394,31 +25418,6 @@
 "doi": "10.1109/tie.2026.3762188",
 "x": "2026-12-26 07:33",
 "tz": "基于电-机械双域特征融合的锂离子电池早期内部短路诊断"
-},
-{
-"id": "10.1016_j.seta.2026.105755",
-"t": "An SCR–PWM hybrid rectifier for large-scale industrial water electrolysis: modeling, coordinated control, field validation on an 18-MW-rated platform and technical assessment",
-"j": "Sustainable Energy Technologies and Assessments",
-"f": [
-"ec-water"
-],
-"d": "2026-12-25",
-"doi": "10.1016/j.seta.2026.105755",
-"x": "2026-12-26 03:27",
-"tz": "一种用于大规模工业水电解的SCR-PWM混合整流器：建模、协调控制、18 MW级平台现场验证及技术评估"
-},
-{
-"id": "10.1021_acs.langmuir.6c06022",
-"t": "Crystalline Growth of TiO2 Thin Films on Nanoflakes/Nanorods Arrays by Atomic Layer Deposition and Photoelectrochemical Properties",
-"j": "Langmuir",
-"f": [
-"ec-other"
-],
-"d": "2026-12-25",
-"doi": "10.1021/acs.langmuir.6c06022",
-"x": "2026-12-26 03:27",
-"hb": 1,
-"tz": "TiO2晶态薄膜在纳米片/纳米棒阵列上的沉积及其光 Electro化学性能"
 }
 ]
 }

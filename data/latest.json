@@ -1,6 +1,17 @@
 {
-"updated": "2027-01-02 05:10",
+"updated": "2027-01-02 11:22",
 "papers": [
+{
+"id": "10.1016_j.desal.2026.121212",
+"t": "Polyimides of intrinsic microporosity membranes for water desalination: Molecular insights into reverse osmosis performance and pressure-induced compaction",
+"j": "Desalination",
+"f": [
+"ro-fo"
+],
+"d": "2027-01-01",
+"doi": "10.1016/j.desal.2026.121212",
+"x": "2027-01-02 11:07"
+},
 {
 "id": "10.1021_acs.analchem.6c06159",
 "t": "Machine Learning-Enabled Rapid Determination of Ion-Annihilation Rate Constants from Electrochemiluminescence Transients",
@@ -25336,166 +25347,6 @@
 "x": "2026-12-26 15:48",
 "hb": 1,
 "tz": "Lewis酸性三元混合氧化物隔膜用于调控阴离子传输及稳定无负极锂离子电池"
-},
-{
-"id": "10.1016_j.desal.2026.121197",
-"t": "High–performance Li+–Mg2+ separation via a synergistic cation–selective mechanism in an ion–paired nanofiltration membrane",
-"j": "Desalination",
-"f": [
-"pa-nf"
-],
-"d": "2026-12-25",
-"doi": "10.1016/j.desal.2026.121197",
-"x": "2026-12-26 10:47",
-"tz": "高性能Li+–Mg2+分离：离子配对纳滤膜中的协同阳离子选择机制"
-},
-{
-"id": "10.1016_j.jcis.2026.142271",
-"t": "Co-regulating zinc ion solvation and interfacial water activity for dendrite-free aqueous zinc batteries",
-"j": "Journal of Colloid and Interface Science",
-"f": [
-"ec-beyond"
-],
-"d": "2026-12-25",
-"doi": "10.1016/j.jcis.2026.142271",
-"x": "2026-12-26 10:47",
-"tz": "调控锌离子溶vation和界面水活化以实现无枝晶水系锌电池"
-},
-{
-"id": "10.1016_j.jcis.2026.142270",
-"t": "Chemical foaming reconstructs wood cell walls for high-entropy alloy electrocatalysis toward alkaline hydrogen evolution",
-"j": "Journal of Colloid and Interface Science",
-"f": [
-"ec-water"
-],
-"d": "2026-12-25",
-"doi": "10.1016/j.jcis.2026.142270",
-"x": "2026-12-26 10:47",
-"tz": "化学发泡重构木质细胞壁以实现高熵合金电催化剂在碱性析氢中的应用"
-},
-{
-"id": "10.1016_j.jcis.2026.142262",
-"t": "Spider-web-like N,S-codoped CoNiFe carbon nanofibers with optimized d-band center for efficient bifunctional oxygen electrocatalysis",
-"j": "Journal of Colloid and Interface Science",
-"f": [
-"ec-other"
-],
-"d": "2026-12-25",
-"doi": "10.1016/j.jcis.2026.142262",
-"x": "2026-12-26 10:47",
-"tz": "蜘蛛网状N,S共掺CoNiFe碳纳米纤维优化d带中心高效双功能氧电催化"
-},
-{
-"id": "10.1016_j.corsci.2026.114504",
-"t": "Temperature effect on the corrosion behavior of NiCu low alloy steel in near-saturated and supersaturated compacted GMZ bentonite for high-level nuclear waste disposal",
-"j": "Corrosion Science",
-"f": [
-"ec-corr"
-],
-"d": "2026-12-25",
-"doi": "10.1016/j.corsci.2026.114504",
-"x": "2026-12-26 10:47",
-"tz": "温度对低合金钢NiCu在饱和和过饱和致密GMZ膨润土中腐蚀行为的影响"
-},
-{
-"id": "10.1016_j.jhydrol.2026.137098",
-"t": "HydroSTG-Flood: Hydrology-enhanced spatiotemporal graph learning for daily damaging-flood susceptibility",
-"j": "Journal of Hydrology",
-"f": [
-"flood"
-],
-"d": "2026-12-25",
-"doi": "10.1016/j.jhydrol.2026.137098",
-"x": "2026-12-26 10:47",
-"tz": "水文增强时空图学习：每日损毁性洪水易发性评估"
-},
-{
-"id": "10.1016_j.colsurfa.2026.142663",
-"t": "Expanded interlayer spacing of vanadium disulfide nanoflowers on a conductive carbon cloth scaffold for high-performance aqueous zinc-ion batteries",
-"j": "Colloids and Surfaces A: Physicochemical and Engineering Aspects",
-"f": [
-"ec-beyond"
-],
-"d": "2026-12-25",
-"doi": "10.1016/j.colsurfa.2026.142663",
-"x": "2026-12-26 10:47",
-"tz": "导电碳布支架上钒硫化物纳米花的层间距扩展用于高性能水系锌离子电池"
-},
-{
-"id": "10.1002_advs.79446",
-"t": "Microwave‐Driven Construction of Hollow CoS x /WS 2 Heterostructures on N, S Co‐Doped Carbon for Efficient Anion Exchange Membrane Water Electrolysis",
-"j": "Advanced Science",
-"f": [
-"ec-water"
-],
-"d": "2026-12-25",
-"doi": "10.1002/advs.79446",
-"x": "2026-12-26 10:47",
-"hb": 1,
-"tz": "微波驱动构建N、S共掺杂碳上的空心CoSx/WS2异质结构用于高效阴离子交换膜水电解"
-},
-{
-"id": "10.1002_advs.77815",
-"t": "Donor‐Linker‐Driven Electronic Modulation of Metal‐Cluster Nodes in MNC‐COF for Highly Efficient and Selective Bifunctional Electroreduction of NO 3 − and CO 2",
-"j": "Advanced Science",
-"f": [
-"ec-n"
-],
-"d": "2026-12-25",
-"doi": "10.1002/advs.77815",
-"x": "2026-12-26 10:47",
-"hb": 1,
-"tz": "供体-连接体驱动的金属簇节点电子调控实现高效选择性NO₃⁻和CO₂的双功能电还原"
-},
-{
-"id": "10.1002_advs.79449",
-"t": "Polar‐Correlation Reconstruction for Field‐Efficient Capacitive Energy Storage",
-"j": "Advanced Science",
-"f": [
-"ec-sc"
-],
-"d": "2026-12-25",
-"doi": "10.1002/advs.79449",
-"x": "2026-12-26 10:47",
-"hb": 1,
-"tz": "极性相关重构实现场效电容储能"
-},
-{
-"id": "10.1016_j.saa.2026.129406",
-"t": "A novel fluorescent sensing platform based on carbon quantum dot-embedded molecularly imprinted polymers for folic acid detection",
-"j": "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy",
-"f": [
-"mip-sensor"
-],
-"d": "2026-12-25",
-"doi": "10.1016/j.saa.2026.129406",
-"x": "2026-12-26 10:47",
-"tz": "一种基于碳量子点嵌入分子印迹聚合物的新型荧光传感平台用于叶酸检测"
-},
-{
-"id": "10.1021_acs.analchem.6c07640",
-"t": "Electrochemical Biosensor Based on Insect Sclerotization-Inspired Antifouling Film and Multifunctional Peptides: Highly Efficient Detection of Serum Annexin A1",
-"j": "Analytical Chemistry",
-"f": [
-"ec-sensor"
-],
-"d": "2026-12-25",
-"doi": "10.1021/acs.analchem.6c07640",
-"x": "2026-12-26 07:33",
-"hb": 1,
-"tz": "基于昆虫 sclerotization 抗污染启发的多功能肽薄膜的电化学生物传感器：高效检测血清 Annexin A1"
-},
-{
-"id": "10.1109_tie.2026.3762188",
-"t": "Early Internal Short Circuit Diagnosis for Lithium-Ion Batteries Based on Electro-Mechanical Dual-Domain Feature Fusion",
-"j": "IEEE Transactions on Industrial Electronics",
-"f": [
-"ec-li"
-],
-"d": "2026-12-25",
-"doi": "10.1109/tie.2026.3762188",
-"x": "2026-12-26 07:33",
-"tz": "基于电-机械双域特征融合的锂离子电池早期内部短路诊断"
 }
 ]
 }
